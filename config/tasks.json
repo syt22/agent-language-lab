@@ -696,5 +696,5 @@
       "known_limitations": "Fixed local image/cache availability required; language review manual; Base/Gold evidence external."
     }
   ],
-  "selection_source": "/data2/shiyutang/SWE-B-M/implementation_pilot/planning/ten_task_set_v1/tasks.proposed.json"
+  "selection_source": "archive://implementation_pilot/planning/ten_task_set_v1/tasks.proposed.json"
 }

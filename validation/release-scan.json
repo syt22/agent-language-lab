@@ -1,0 +1,39 @@
+{
+  "files_scanned": 382,
+  "issues": [],
+  "largest": [
+    [
+      225165,
+      "migration/sources.json"
+    ],
+    [
+      53290,
+      "experiments/four-task-ac-unlimited-20261208-v1/original-manifest.json"
+    ],
+    [
+      45282,
+      "scripts/run_agent.py"
+    ],
+    [
+      43412,
+      "archive/manifests/ten_task_execution_manifest.v1.json"
+    ],
+    [
+      40224,
+      "tools/task_materials/src/swe_task_materials/core.py"
+    ],
+    [
+      38802,
+      "experiments/four-task-ac-unlimited-20261208-v1/results.csv"
+    ],
+    [
+      34337,
+      "config/tasks.json"
+    ],
+    [
+      32272,
+      "environments/axios__axios-5316/supplement/web-streams-polyfill/types/ponyfill.d.ts"
+    ]
+  ],
+  "scope": "tracked file content; no secret matched values printed"
+}
