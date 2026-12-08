@@ -1,0 +1,381 @@
+This is mini-swe-agent version 2.4.6.
+Check the v2 migration guide at https://klieret.short.gy/mini-v2-migration
+Loading global config from 
+'<CLEAN_CHECKOUT>/validation/local/empty-global/.env'
+usage: run_agent.py [-h] --run-dir RUN_DIR --instance-id INSTANCE_ID
+                    [--agent-config AGENT_CONFIG] [--mock | --real]
+                    [--allow-real-model] [--runtime-policy RUNTIME_POLICY]
+                    [--implementation-language IMPLEMENTATION_LANGUAGE]
+                    [--action-mode {text,native}]
+
+options:
+  -h, --help            show this help message and exit
+  --run-dir RUN_DIR
+  --instance-id INSTANCE_ID
+  --agent-config AGENT_CONFIG
+  --mock
+  --real
+  --allow-real-model
+  --runtime-policy RUNTIME_POLICY
+  --implementation-language IMPLEMENTATION_LANGUAGE
+  --action-mode {text,native}
+This is mini-swe-agent version 2.4.6.
+Check the v2 migration guide at https://klieret.short.gy/mini-v2-migration
+Loading global config from 
+'<CLEAN_CHECKOUT>/validation/local/empty-global/.env'
+PASS historical ambiguity rejection / outer-only migration / body bytes Unicode dollars backticks / production recovery snapshots parse records / C version capture
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+{
+  "instance_id": "caddyserver__caddy-6051",
+  "mode": "real",
+  "status": "agent_error",
+  "patch": "<CLEAN_CHECKOUT>/runs/fixture-constructor-error/caddyserver__caddy-6051/export/candidate.patch",
+  "evaluation": null,
+  "real_model_requests": 0
+}
+unlimited/deadline fixtures passed; all mock usage is synthetic
+PASS legacy legal actions / budget / time / API errors / persistence; real API=0 Docker=0 historical execution=0
+This is mini-swe-agent version 2.4.6.
+Check the v2 migration guide at https://klieret.short.gy/mini-v2-migration
+Loading global config from 
+'<CLEAN_CHECKOUT>/validation/local/empty-global/.env'
+PASS policy allowlist, original config bytes, >500k production loop, normal submission, record-only threshold/reset, finite JSON
+unlimited/deadline fixtures passed; all mock usage is synthetic
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+{
+  "instance_id": "caddyserver__caddy-6051",
+  "mode": "real",
+  "status": "agent_error",
+  "patch": "<CLEAN_CHECKOUT>/runs/fixture-constructor-error/caddyserver__caddy-6051/export/candidate.patch",
+  "evaluation": null,
+  "real_model_requests": 0
+}
+PASS retained deadline, late response suppression, command deadline, retry, format, API error/save/cleanup fixtures
+This is mini-swe-agent version 2.4.6.
+Check the v2 migration guide at https://klieret.short.gy/mini-v2-migration
+Loading global config from 
+'<CLEAN_CHECKOUT>/validation/local/empty-global/.env'
+explicit design/state offline fixtures passed; synthetic usage only
+This is mini-swe-agent version 2.4.6.
+Check the v2 migration guide at https://klieret.short.gy/mini-v2-migration
+Loading global config from 
+'<CLEAN_CHECKOUT>/validation/local/empty-global/.env'
+self-analysis-c offline fixtures passed; synthetic usage only; no model/container/task tests
+This is mini-swe-agent version 2.4.6.
+Check the v2 migration guide at https://klieret.short.gy/mini-v2-migration
+Loading global config from 
+'<CLEAN_CHECKOUT>/validation/local/empty-global/.env'
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+{
+  "instance_id": "jqlang__jq-2919",
+  "mode": "real",
+  "status": "Submitted",
+  "patch": "/tmp/language-lab-fixtures-avwtf7gy/entry/final5-mock-C/jqlang__jq-2919/export/candidate.patch",
+  "evaluation": "passed",
+  "real_model_requests": 1
+}
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+{
+  "instance_id": "jqlang__jq-2919",
+  "mode": "real",
+  "status": "Submitted",
+  "patch": "/tmp/language-lab-fixtures-avwtf7gy/entry/final5-mock-Rust/jqlang__jq-2919/export/candidate.patch",
+  "evaluation": "passed",
+  "real_model_requests": 1
+}
+{
+  "instance_id": "jqlang__jq-2919",
+  "mode": "real",
+  "status": "agent_error",
+  "patch": "/tmp/language-lab-fixtures-avwtf7gy/entry/final5-mock-Rust-snapshot-fail/jqlang__jq-2919/export/candidate.patch",
+  "evaluation": "passed",
+  "real_model_requests": 0
+}
+production canonical entry Mock passed
+[
+  {
+    "scenario": "positive",
+    "expected_export": true,
+    "error": null,
+    "passed": true
+  },
+  {
+    "scenario": "tracked",
+    "expected_export": true,
+    "error": null,
+    "passed": true
+  },
+  {
+    "scenario": "staged",
+    "expected_export": true,
+    "error": null,
+    "passed": true
+  },
+  {
+    "scenario": "symlink",
+    "expected_export": false,
+    "error": "generated-output exception rejected: [{'path': 'packages/docusaurus-theme-classic/lib/index.js', 'source': 'packages/docusaurus-theme-classic/src/index.ts', 'action': 'reject', 'reason': 'source/output regular text check failed: (\\'node\\', \\'-e\\', \"const fs=require(\\'fs\\');for(const p of process.argv.slice(1)){const s=fs.lstatSync(p);if(!s.isFile()||s.isSymbolicLink()||s.size>10000000)throw Error(\\'not bounded regular file: \\'+p);const b=fs.readFileSync(p);if(b.includes(0)||!Buffer.from(b.toString(\\'utf8\\')).equals(b))throw Error(\\'binary/non-UTF8 file: \\'+p)}\", \\'/tmp/tmp1rne7vy9/repo/packages/docusaurus-theme-classic/lib/index.js\\', \\'/tmp/tmp1rne7vy9/repo/packages/docusaurus-theme-classic/src/index.ts\\'): AssertionError()'}]",
+    "passed": true
+  },
+  {
+    "scenario": "binary",
+    "expected_export": false,
+    "error": "generated-output exception rejected: [{'path': 'packages/docusaurus-theme-classic/lib/index.js', 'source': 'packages/docusaurus-theme-classic/src/index.ts', 'action': 'reject', 'reason': 'source/output regular text check failed: (\\'node\\', \\'-e\\', \"const fs=require(\\'fs\\');for(const p of process.argv.slice(1)){const s=fs.lstatSync(p);if(!s.isFile()||s.isSymbolicLink()||s.size>10000000)throw Error(\\'not bounded regular file: \\'+p);const b=fs.readFileSync(p);if(b.includes(0)||!Buffer.from(b.toString(\\'utf8\\')).equals(b))throw Error(\\'binary/non-UTF8 file: \\'+p)}\", \\'/tmp/tmpfu0h906p/repo/packages/docusaurus-theme-classic/lib/index.js\\', \\'/tmp/tmpfu0h906p/repo/packages/docusaurus-theme-classic/src/index.ts\\'): AssertionError()'}]",
+    "passed": true
+  },
+  {
+    "scenario": "missing_source",
+    "expected_export": false,
+    "error": "generated-output exception rejected: [{'path': 'packages/docusaurus-theme-classic/lib/index.js', 'source': 'packages/docusaurus-theme-classic/src/index.ts', 'action': 'reject', 'reason': 'source/output regular text check failed: (\\'node\\', \\'-e\\', \"const fs=require(\\'fs\\');for(const p of process.argv.slice(1)){const s=fs.lstatSync(p);if(!s.isFile()||s.isSymbolicLink()||s.size>10000000)throw Error(\\'not bounded regular file: \\'+p);const b=fs.readFileSync(p);if(b.includes(0)||!Buffer.from(b.toString(\\'utf8\\')).equals(b))throw Error(\\'binary/non-UTF8 file: \\'+p)}\", \\'/tmp/tmpc94f0vyn/repo/packages/docusaurus-theme-classic/lib/index.js\\', \\'/tmp/tmpc94f0vyn/repo/packages/docusaurus-theme-classic/src/index.ts\\'): AssertionError()'}]",
+    "passed": true
+  },
+  {
+    "scenario": "root_config",
+    "expected_export": false,
+    "error": "generated-output exception rejected: [{'path': 'packages/docusaurus-theme-classic/lib/index.js', 'source': 'packages/docusaurus-theme-classic/src/index.ts', 'action': 'reject', 'reason': 'build-input identity changed or unconfirmed: package.json'}]",
+    "passed": true
+  },
+  {
+    "scenario": "admin_script",
+    "expected_export": false,
+    "error": "generated-output exception rejected: [{'path': 'packages/docusaurus-theme-classic/lib/index.js', 'source': 'packages/docusaurus-theme-classic/src/index.ts', 'action': 'reject', 'reason': 'build-input identity changed or unconfirmed: admin/scripts/copyUntypedFiles.js'}]",
+    "passed": true
+  },
+  {
+    "scenario": "upstream_config",
+    "expected_export": false,
+    "error": "generated-output exception rejected: [{'path': 'packages/docusaurus-theme-classic/lib/index.js', 'source': 'packages/docusaurus-theme-classic/src/index.ts', 'action': 'reject', 'reason': 'build-input identity changed or unconfirmed: tsconfig.json'}]",
+    "passed": true
+  },
+  {
+    "scenario": "unknown_ignored",
+    "expected_export": false,
+    "error": "generated-output exception rejected: [{'path': 'packages/docusaurus-theme-classic/lib/index.js', 'source': 'packages/docusaurus-theme-classic/src/index.ts', 'action': 'reject', 'reason': 'build-input identity changed or unconfirmed: packages/docusaurus-theme-classic/lib/handwritten.js'}]",
+    "passed": true
+  }
+]
+usage: swe-feature-screening [-h] [--config CONFIG]
+                             {doctor,inspect-input,plan,run,aggregate,validate-run}
+                             ...
+
+positional arguments:
+  {doctor,inspect-input,plan,run,aggregate,validate-run}
+
+options:
+  -h, --help            show this help message and exit
+  --config CONFIG
+usage: swe-task-materials [-h] [--config CONFIG]
+                          {doctor,select-tasks,plan,extract,collect,collect-batch,aggregate,validate-run}
+                          ...
+
+positional arguments:
+  {doctor,select-tasks,plan,extract,collect,collect-batch,aggregate,validate-run}
+
+options:
+  -h, --help            show this help message and exit
+  --config CONFIG
+usage: swe-multilang-feasibility [-h] [--config CONFIG]
+                                 {doctor,snapshot,import-evidence,plan,build-evidence,analyze,aggregate,validate-run}
+                                 ...
+
+positional arguments:
+  {doctor,snapshot,import-evidence,plan,build-evidence,analyze,aggregate,validate-run}
+
+options:
+  -h, --help            show this help message and exit
+  --config CONFIG
+PASS portable core: models=0 Docker=0; A/B/C, snapshots, exceptions, export negatives, 32 result identities

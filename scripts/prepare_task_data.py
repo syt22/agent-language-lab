@@ -19,5 +19,9 @@ for t in tasks:
         blob=blobs[name].encode()
         if hashlib.sha256(blob).hexdigest()!=source['sha256']:raise ValueError('material checksum mismatch: '+t['instance_id']+'/'+name)
     dest=a.output/t['instance_id'];dest.mkdir(parents=True,exist_ok=False)
-    for name,value in blobs.items():(dest/name).write_text(value)
+    for name,value in blobs.items():
+        (dest/name).write_text(value)
+        for source in t['sources'].values():
+            if source.get('path') and Path(source['path']).name==name:
+                q=a.output/source['path'];q.parent.mkdir(parents=True,exist_ok=True);q.write_text(value)
 print('Extracted verified text/patches. Supply hash-matching task_record.json from the fixed collection record, then run verify_data.py; no fallback is permitted.')
