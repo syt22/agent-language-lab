@@ -1,0 +1,362 @@
+[
+  {
+    "relative_path": "caddyserver__caddy-6051/problem_statement/problem_statement.md",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/caddyserver__caddy-6051/problem_statement.md",
+    "sha256": "c8aa91f461a0bf20567dfeb9fb5a87c249e4cf5361ac8a5a4decd954f0594143",
+    "audience": "metadata"
+  },
+  {
+    "relative_path": "caddyserver__caddy-6051/gold_patch/gold.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/caddyserver__caddy-6051/gold.patch",
+    "sha256": "65538536ebeb5adb690005aa44f4e5bc117912be79f0f8f997acdb584c5a02b2",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "caddyserver__caddy-6051/test_patch/test.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/caddyserver__caddy-6051/test.patch",
+    "sha256": "3050b9b9f89af9b2ceb2015081b37877500d25e0896af344a4f9fe7c0815044e",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "caddyserver__caddy-6051/evaluation_script/eval_script.sh",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/caddyserver__caddy-6051/eval_script.sh",
+    "sha256": "75809dc6a2c8d09db9fadb15b8074e772da2cc67af19a54c8ef3571480a806b2",
+    "audience": "evaluator_only"
+  },
+  {
+    "relative_path": "caddyserver__caddy-6051/test_lists/task_record.json",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/caddyserver__caddy-6051/task_record.json",
+    "sha256": "f4165801a00c4324732d8e1fb498e307be2c6b5cfc9bd6580763c78ce653e836",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "caddyserver__caddy-6051/analysis/unified_results.jsonl",
+    "source_path": "archive://research-source/multilang_feasibility/aggregate/screening-completion-20261201/unified_results.jsonl",
+    "sha256": "f4986af732e13427a0d0c3681e81501375669d6d891a66a85a7ef9877a79a17d",
+    "audience": "researcher_only"
+  },
+  {
+    "relative_path": "uutils__coreutils-6377/problem_statement/problem_statement.md",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/uutils__coreutils-6377/problem_statement.md",
+    "sha256": "6665620b3685bb37274231f9521a63b08c73992c6b781df5c16f6dd5dd45f2c5",
+    "audience": "metadata"
+  },
+  {
+    "relative_path": "uutils__coreutils-6377/gold_patch/gold.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/uutils__coreutils-6377/gold.patch",
+    "sha256": "8f6fc2ae48564b8b1a8dcf9afe94fb827a8cb6dc1ae7bf0e0ffd2f053034cabe",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "uutils__coreutils-6377/test_patch/test.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/uutils__coreutils-6377/test.patch",
+    "sha256": "0b3014c03871fc53d42abcd9b03774fd797d153b646cb21fc46cc59b0d66cb61",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "uutils__coreutils-6377/evaluation_script/eval_script.sh",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/uutils__coreutils-6377/eval_script.sh",
+    "sha256": "ec26136096eb73c8229a70e33ea83ef7bd171efb6efcffa56553bbd7d38bd8ee",
+    "audience": "evaluator_only"
+  },
+  {
+    "relative_path": "uutils__coreutils-6377/test_lists/task_record.json",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/uutils__coreutils-6377/task_record.json",
+    "sha256": "6ef863a041deefb52e6586edfe863917f85d6cf3c005af34e12504b0c2d6c0b9",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "uutils__coreutils-6377/analysis/unified_results.jsonl",
+    "source_path": "archive://research-source/multilang_feasibility/aggregate/screening-completion-20261201/unified_results.jsonl",
+    "sha256": "f4986af732e13427a0d0c3681e81501375669d6d891a66a85a7ef9877a79a17d",
+    "audience": "researcher_only"
+  },
+  {
+    "relative_path": "google__gson-2024/problem_statement/problem_statement.md",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/google__gson-2024/problem_statement.md",
+    "sha256": "7b3a51f7d20d0f976a698f108bb44ea498fc2b3587c6c30cf86c7f7dfbba8b50",
+    "audience": "metadata"
+  },
+  {
+    "relative_path": "google__gson-2024/gold_patch/gold.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/google__gson-2024/gold.patch",
+    "sha256": "49c1cb078bfb3efc733bd9e9e90b2f6a6f9bf31039c47cde8de929230ec0e5bb",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "google__gson-2024/test_patch/test.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/google__gson-2024/test.patch",
+    "sha256": "fd87a27ae75c93a951fc731884480b6b2abd162509843641a4d660fcae2f530c",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "google__gson-2024/evaluation_script/eval_script.sh",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/google__gson-2024/eval_script.sh",
+    "sha256": "b45d4e582751d24557396b0a663dbebbdda9e831e000177ac09f9baea1a84de4",
+    "audience": "evaluator_only"
+  },
+  {
+    "relative_path": "google__gson-2024/test_lists/task_record.json",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/google__gson-2024/task_record.json",
+    "sha256": "2985389223d86ae95941decac858a8139edf1633bdb91b81e47bc51a6de65a12",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "google__gson-2024/analysis/unified_results.jsonl",
+    "source_path": "archive://research-source/multilang_feasibility/aggregate/screening-completion-20261201/unified_results.jsonl",
+    "sha256": "f4986af732e13427a0d0c3681e81501375669d6d891a66a85a7ef9877a79a17d",
+    "audience": "researcher_only"
+  },
+  {
+    "relative_path": "axios__axios-5316/problem_statement/problem_statement.md",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/axios__axios-5316/problem_statement.md",
+    "sha256": "38b0a0cecc18528c658fd2a013a02b7ab1cd9e1d40d7a97a7a0c5ba3ac20b0bc",
+    "audience": "agent"
+  },
+  {
+    "relative_path": "axios__axios-5316/gold_patch/gold.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/axios__axios-5316/gold.patch",
+    "sha256": "9964d25dcca678755b13dfbd56389d30e5e10287bfb949ae176629e06ca18e62",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "axios__axios-5316/test_patch/test.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/axios__axios-5316/test.patch",
+    "sha256": "2cd54d173c5f156d09458faeec216c7771c9521c04727deedbfbbd89ecceca9d",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "axios__axios-5316/evaluation_script/eval_script.sh",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/axios__axios-5316/eval_script.sh",
+    "sha256": "b40f0996dc686f21d6c8d2424d2c3adee4a9d0bcac38a52d673f79dfe65d2362",
+    "audience": "evaluator_only"
+  },
+  {
+    "relative_path": "axios__axios-5316/test_lists/task_record.json",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/axios__axios-5316/task_record.json",
+    "sha256": "5640a33a10e877829372f49c95d6e7466ee72ea1aa97fb275f8512739a7d0560",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "axios__axios-5316/analysis/analysis_result.json",
+    "source_path": "archive://research-source/multilang_feasibility/runs/tools-v020-revalidation-20261201/cases/axios__axios-5316/analysis_result.json",
+    "sha256": "95b1619b74426402a674d2af6489b1226da823bbdb0dc3be9ab25a3141a103b4",
+    "audience": "researcher_only"
+  },
+  {
+    "relative_path": "fluent__fluentd-3641/problem_statement/problem_statement.md",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/fluent__fluentd-3641/problem_statement.md",
+    "sha256": "13187b5d3551d91f119371c939406edfa014635ea722852b550bb621337e02be",
+    "audience": "agent"
+  },
+  {
+    "relative_path": "fluent__fluentd-3641/gold_patch/gold.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/fluent__fluentd-3641/gold.patch",
+    "sha256": "d26571c0d2d5c9e9baa771d650bbe3b0a228d754f80f19d78a4fe310d929f6be",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "fluent__fluentd-3641/test_patch/test.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/fluent__fluentd-3641/test.patch",
+    "sha256": "5e62d32e6700e81daeb6fdc07a9ef28e781959c1eacfa07310bb7369c232ae72",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "fluent__fluentd-3641/evaluation_script/eval_script.sh",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/fluent__fluentd-3641/eval_script.sh",
+    "sha256": "8dabe16cf94330b89f5dcd390c2cfd44d6b6549e407c2b489080ef5d4b2639d2",
+    "audience": "evaluator_only"
+  },
+  {
+    "relative_path": "fluent__fluentd-3641/test_lists/task_record.json",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/fluent__fluentd-3641/task_record.json",
+    "sha256": "d00bb2caa2ee95d5d29e177b049b2175c7610680a56cc0f94b2c0f970fdd6ed6",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "fluent__fluentd-3641/analysis/analysis_result.json",
+    "source_path": "archive://research-source/multilang_feasibility/runs/tools-v020-revalidation-20261201/cases/fluent__fluentd-3641/analysis_result.json",
+    "sha256": "c60a0518ad4b0857ee5afebe1497317a5181a1e944713731f2751abe82730e66",
+    "audience": "researcher_only"
+  },
+  {
+    "relative_path": "jqlang__jq-2919/problem_statement/problem_statement.md",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/problem_statement.md",
+    "sha256": "93cd68e27a3147a0b52eb7e12985f61ad78c0424ab4af9686bc309c6adf51b1f",
+    "audience": "agent"
+  },
+  {
+    "relative_path": "jqlang__jq-2919/gold_patch/gold.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/gold.patch",
+    "sha256": "03b9a1520f9ed85585e26a1913ff1ad1d9a1e6c207e4fea6112d11ed2d156f54",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "jqlang__jq-2919/test_patch/test.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/test.patch",
+    "sha256": "1afca9c7dfc0bf8d9be65fe7a899fc872c95211ae1969346a41ae6021136bb3a",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "jqlang__jq-2919/evaluation_script/eval_script.sh",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/eval_script.sh",
+    "sha256": "06dced07a6e7be9222d1c20e6c76bf15734d18d201614e2bc5d90674c54b21dd",
+    "audience": "evaluator_only"
+  },
+  {
+    "relative_path": "jqlang__jq-2919/test_lists/task_record.json",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/task_record.json",
+    "sha256": "04ede2b515f13bc847a8e039aa41219d279eeab05777fa74358c28104a0b5f91",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "jqlang__jq-2919/analysis/analysis_result.json",
+    "source_path": "archive://research-source/multilang_feasibility/runs/tools-v020-revalidation-20261201/cases/jqlang__jq-2919/analysis_result.json",
+    "sha256": "938cf5799088f03951ab48e7a7324a55264f1c0adff59d216fd641d0995d0bfe",
+    "audience": "researcher_only"
+  },
+  {
+    "relative_path": "sharkdp__bat-1892/problem_statement/problem_statement.md",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/sharkdp__bat-1892/problem_statement.md",
+    "sha256": "d25880dcd765b90dc00fa2832bfa872410fba678e06a7a3cc8d71489010d122c",
+    "audience": "agent"
+  },
+  {
+    "relative_path": "sharkdp__bat-1892/gold_patch/gold.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/sharkdp__bat-1892/gold.patch",
+    "sha256": "0dcab87a1e788331f83977ab8a1f57002ab6adda336e2a579ce5c1334ff61cca",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "sharkdp__bat-1892/test_patch/test.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/sharkdp__bat-1892/test.patch",
+    "sha256": "122442b2c98d7309aa219c1cd0f879b9b1f5bc4a492cf89fdd750402165cbe73",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "sharkdp__bat-1892/evaluation_script/eval_script.sh",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/sharkdp__bat-1892/eval_script.sh",
+    "sha256": "92bc4f31a52edaefaa4990da6e6f760fac3b1be713db55219e5586b4f6e43e1e",
+    "audience": "evaluator_only"
+  },
+  {
+    "relative_path": "sharkdp__bat-1892/test_lists/task_record.json",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/sharkdp__bat-1892/task_record.json",
+    "sha256": "040498605c5563785b86b69634112fc6e9f83fa3f3c7257f3d2f741a112369bd",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "sharkdp__bat-1892/analysis/analysis_result.json",
+    "source_path": "archive://research-source/multilang_feasibility/runs/budget-supplement-20261201T091650/cases/sharkdp__bat-1892/analysis_result.json",
+    "sha256": "1e3bfd33c433879c979fa05782a902ec168760102e49c7af5fd7bd49f863403f",
+    "audience": "researcher_only"
+  },
+  {
+    "relative_path": "facebook__docusaurus-9183/problem_statement/problem_statement.md",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/facebook__docusaurus-9183/problem_statement.md",
+    "sha256": "513dc0ea120662123e5c0a6160c122d708a97b925d32c328f1127f8c152f2834",
+    "audience": "agent"
+  },
+  {
+    "relative_path": "facebook__docusaurus-9183/gold_patch/gold.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/facebook__docusaurus-9183/gold.patch",
+    "sha256": "3f4e1289d46607c4ef7a8a2eee2638af3c13ed84d3f68a3e0e3fe29928bd45bf",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "facebook__docusaurus-9183/test_patch/test.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/facebook__docusaurus-9183/test.patch",
+    "sha256": "a459c4ae2d8b4691888538f71ccc1edd2571a6e47555bd5deac876fb09031615",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "facebook__docusaurus-9183/evaluation_script/eval_script.sh",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/facebook__docusaurus-9183/eval_script.sh",
+    "sha256": "1a3bc7d93a1fbfcd98bde1c4d4a80dabbf1e795eba87c1f924854f191d30cd45",
+    "audience": "evaluator_only"
+  },
+  {
+    "relative_path": "facebook__docusaurus-9183/test_lists/task_record.json",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/facebook__docusaurus-9183/task_record.json",
+    "sha256": "12b4c670041cc55831c9f312ad611e4efebbdcf066b3adc9f9e09f7ac4238e76",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "facebook__docusaurus-9183/analysis/analysis_result.json",
+    "source_path": "archive://research-source/multilang_feasibility/runs/tools-v020-revalidation-20261201/cases/facebook__docusaurus-9183/analysis_result.json",
+    "sha256": "b55d8e191ca5db104047c8f65a32345a4ba9df71d7d633de023aaf50f85d4222",
+    "audience": "researcher_only"
+  },
+  {
+    "relative_path": "preactjs__preact-4152/problem_statement/problem_statement.md",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/preactjs__preact-4152/problem_statement.md",
+    "sha256": "1f1bf4f4ae2a13e12324e89a3ecd8f768d7234d4fd4c867661507eaabc205f6f",
+    "audience": "agent"
+  },
+  {
+    "relative_path": "preactjs__preact-4152/gold_patch/gold.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/preactjs__preact-4152/gold.patch",
+    "sha256": "0356ace9fd3ba5e602b543c468e5a4314f78d912fd3cb51d72168a6967465687",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "preactjs__preact-4152/test_patch/test.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/preactjs__preact-4152/test.patch",
+    "sha256": "ccc7edec55657d8cb7d61e23d8342ae9c58b6f316777a67dccfa5a4547729296",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "preactjs__preact-4152/evaluation_script/eval_script.sh",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/preactjs__preact-4152/eval_script.sh",
+    "sha256": "5c4621fc588cb4fdd02d9b9b48976eacacfc7b9f8a176ee18e3f2d558b705ca3",
+    "audience": "evaluator_only"
+  },
+  {
+    "relative_path": "preactjs__preact-4152/test_lists/task_record.json",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/preactjs__preact-4152/task_record.json",
+    "sha256": "8642ef19398ceb0c59bc4ddcd98c61428f3589c59c0e274361f1da5cea8db350",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "preactjs__preact-4152/analysis/analysis_result.json",
+    "source_path": "archive://research-source/multilang_feasibility/runs/tools-v020-revalidation-20261201/cases/preactjs__preact-4152/analysis_result.json",
+    "sha256": "705d5329608d28ff5f2d46a66e0c094bc44ff842fc865af4a4d64b2f326e91c1",
+    "audience": "researcher_only"
+  },
+  {
+    "relative_path": "rubocop__rubocop-13653/problem_statement/problem_statement.md",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/rubocop__rubocop-13653/problem_statement.md",
+    "sha256": "08f3695568363febb3db6b2345642da72dace5aafdddc0b6eaeaac9b4f8ad719",
+    "audience": "agent"
+  },
+  {
+    "relative_path": "rubocop__rubocop-13653/gold_patch/gold.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/rubocop__rubocop-13653/gold.patch",
+    "sha256": "b0abe19de5ad6a480ad7b33cf8379d3c5de24000f864d18b24c382d65202850d",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "rubocop__rubocop-13653/test_patch/test.patch",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/rubocop__rubocop-13653/test.patch",
+    "sha256": "cb38a2aa75125caeeb839a35085bbae63d9b997b7d644d22893e3eb9cfb6d93c",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "rubocop__rubocop-13653/evaluation_script/eval_script.sh",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/rubocop__rubocop-13653/eval_script.sh",
+    "sha256": "ca7b6349ab3e2b426a36c93c3232b3579fc86d241128e5353e8cd1ab77eeb2f5",
+    "audience": "evaluator_only"
+  },
+  {
+    "relative_path": "rubocop__rubocop-13653/test_lists/task_record.json",
+    "source_path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/rubocop__rubocop-13653/task_record.json",
+    "sha256": "b5dc26ee1e36632834d4aa1261212c69871cd3c809a8d1e7cb4e69617f90c1d0",
+    "audience": "researcher_and_evaluator_only"
+  },
+  {
+    "relative_path": "rubocop__rubocop-13653/analysis/analysis_result.json",
+    "source_path": "archive://research-source/multilang_feasibility/runs/tools-v020-revalidation-20261201/cases/rubocop__rubocop-13653/analysis_result.json",
+    "sha256": "273a5587908eef42094c1325101beb9c954ae8af9f6fc7631548d457759e4211",
+    "audience": "researcher_only"
+  }
+]

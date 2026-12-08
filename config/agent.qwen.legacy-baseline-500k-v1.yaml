@@ -1,0 +1,23 @@
+provider: "openai"
+base_url: "https://cn-beijing.maas.qianwenaiapi.com/compatible-mode/v1"
+api_mode: "chat_completions"
+model: "qwen3.7-plus"
+api_key_env: "LAB_API_KEY"
+api_key_file: ""
+
+limits:
+  max_steps: 0
+  command_timeout_seconds: 300
+  request_timeout_seconds: 300
+  total_runtime_seconds: 3600
+  max_total_tokens: 500000
+  max_retries: 2
+  retry_backoff_seconds: 1
+
+agent:
+  max_consecutive_format_errors: 2
+  output_token_limit: 8192
+
+# Explicitly pinned default workflow; B remains opt-in via its separate config.
+workflow:
+  mode: legacy

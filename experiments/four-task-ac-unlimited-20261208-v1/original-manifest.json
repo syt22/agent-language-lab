@@ -1,0 +1,1227 @@
+{
+  "round": "four-task-ac-unlimited-20261208-v1",
+  "conditions": [
+    {
+      "condition": "jq-A-C-1",
+      "arm": "A",
+      "language": "C",
+      "language_role": "native",
+      "repeat": 1,
+      "instance_id": "jqlang__jq-2919",
+      "short": "jq"
+    },
+    {
+      "condition": "bat-A-Rust-1",
+      "arm": "A",
+      "language": "Rust",
+      "language_role": "native",
+      "repeat": 1,
+      "instance_id": "sharkdp__bat-1892",
+      "short": "bat"
+    },
+    {
+      "condition": "coreutils-A-Rust-1",
+      "arm": "A",
+      "language": "Rust",
+      "language_role": "native",
+      "repeat": 1,
+      "instance_id": "uutils__coreutils-6377",
+      "short": "coreutils"
+    },
+    {
+      "condition": "gson-A-Java-1",
+      "arm": "A",
+      "language": "Java",
+      "language_role": "native",
+      "repeat": 1,
+      "instance_id": "google__gson-2024",
+      "short": "gson"
+    },
+    {
+      "condition": "jq-C-C-1",
+      "arm": "C",
+      "language": "C",
+      "language_role": "native",
+      "repeat": 1,
+      "instance_id": "jqlang__jq-2919",
+      "short": "jq"
+    },
+    {
+      "condition": "bat-C-Rust-1",
+      "arm": "C",
+      "language": "Rust",
+      "language_role": "native",
+      "repeat": 1,
+      "instance_id": "sharkdp__bat-1892",
+      "short": "bat"
+    },
+    {
+      "condition": "coreutils-C-Rust-1",
+      "arm": "C",
+      "language": "Rust",
+      "language_role": "native",
+      "repeat": 1,
+      "instance_id": "uutils__coreutils-6377",
+      "short": "coreutils"
+    },
+    {
+      "condition": "gson-C-Java-1",
+      "arm": "C",
+      "language": "Java",
+      "language_role": "native",
+      "repeat": 1,
+      "instance_id": "google__gson-2024",
+      "short": "gson"
+    },
+    {
+      "condition": "jq-C-Rust-1",
+      "arm": "C",
+      "language": "Rust",
+      "language_role": "alternative",
+      "repeat": 1,
+      "instance_id": "jqlang__jq-2919",
+      "short": "jq"
+    },
+    {
+      "condition": "bat-C-C-1",
+      "arm": "C",
+      "language": "C",
+      "language_role": "alternative",
+      "repeat": 1,
+      "instance_id": "sharkdp__bat-1892",
+      "short": "bat"
+    },
+    {
+      "condition": "coreutils-C-C-1",
+      "arm": "C",
+      "language": "C",
+      "language_role": "alternative",
+      "repeat": 1,
+      "instance_id": "uutils__coreutils-6377",
+      "short": "coreutils"
+    },
+    {
+      "condition": "gson-C-Kotlin-1",
+      "arm": "C",
+      "language": "Kotlin",
+      "language_role": "alternative",
+      "repeat": 1,
+      "instance_id": "google__gson-2024",
+      "short": "gson"
+    },
+    {
+      "condition": "jq-A-Rust-1",
+      "arm": "A",
+      "language": "Rust",
+      "language_role": "alternative",
+      "repeat": 1,
+      "instance_id": "jqlang__jq-2919",
+      "short": "jq"
+    },
+    {
+      "condition": "bat-A-C-1",
+      "arm": "A",
+      "language": "C",
+      "language_role": "alternative",
+      "repeat": 1,
+      "instance_id": "sharkdp__bat-1892",
+      "short": "bat"
+    },
+    {
+      "condition": "coreutils-A-C-1",
+      "arm": "A",
+      "language": "C",
+      "language_role": "alternative",
+      "repeat": 1,
+      "instance_id": "uutils__coreutils-6377",
+      "short": "coreutils"
+    },
+    {
+      "condition": "gson-A-Kotlin-1",
+      "arm": "A",
+      "language": "Kotlin",
+      "language_role": "alternative",
+      "repeat": 1,
+      "instance_id": "google__gson-2024",
+      "short": "gson"
+    },
+    {
+      "condition": "jq-C-C-2",
+      "arm": "C",
+      "language": "C",
+      "language_role": "native",
+      "repeat": 2,
+      "instance_id": "jqlang__jq-2919",
+      "short": "jq"
+    },
+    {
+      "condition": "bat-C-Rust-2",
+      "arm": "C",
+      "language": "Rust",
+      "language_role": "native",
+      "repeat": 2,
+      "instance_id": "sharkdp__bat-1892",
+      "short": "bat"
+    },
+    {
+      "condition": "coreutils-C-Rust-2",
+      "arm": "C",
+      "language": "Rust",
+      "language_role": "native",
+      "repeat": 2,
+      "instance_id": "uutils__coreutils-6377",
+      "short": "coreutils"
+    },
+    {
+      "condition": "gson-C-Java-2",
+      "arm": "C",
+      "language": "Java",
+      "language_role": "native",
+      "repeat": 2,
+      "instance_id": "google__gson-2024",
+      "short": "gson"
+    },
+    {
+      "condition": "jq-A-C-2",
+      "arm": "A",
+      "language": "C",
+      "language_role": "native",
+      "repeat": 2,
+      "instance_id": "jqlang__jq-2919",
+      "short": "jq"
+    },
+    {
+      "condition": "bat-A-Rust-2",
+      "arm": "A",
+      "language": "Rust",
+      "language_role": "native",
+      "repeat": 2,
+      "instance_id": "sharkdp__bat-1892",
+      "short": "bat"
+    },
+    {
+      "condition": "coreutils-A-Rust-2",
+      "arm": "A",
+      "language": "Rust",
+      "language_role": "native",
+      "repeat": 2,
+      "instance_id": "uutils__coreutils-6377",
+      "short": "coreutils"
+    },
+    {
+      "condition": "gson-A-Java-2",
+      "arm": "A",
+      "language": "Java",
+      "language_role": "native",
+      "repeat": 2,
+      "instance_id": "google__gson-2024",
+      "short": "gson"
+    },
+    {
+      "condition": "jq-A-Rust-2",
+      "arm": "A",
+      "language": "Rust",
+      "language_role": "alternative",
+      "repeat": 2,
+      "instance_id": "jqlang__jq-2919",
+      "short": "jq"
+    },
+    {
+      "condition": "bat-A-C-2",
+      "arm": "A",
+      "language": "C",
+      "language_role": "alternative",
+      "repeat": 2,
+      "instance_id": "sharkdp__bat-1892",
+      "short": "bat"
+    },
+    {
+      "condition": "coreutils-A-C-2",
+      "arm": "A",
+      "language": "C",
+      "language_role": "alternative",
+      "repeat": 2,
+      "instance_id": "uutils__coreutils-6377",
+      "short": "coreutils"
+    },
+    {
+      "condition": "gson-A-Kotlin-2",
+      "arm": "A",
+      "language": "Kotlin",
+      "language_role": "alternative",
+      "repeat": 2,
+      "instance_id": "google__gson-2024",
+      "short": "gson"
+    },
+    {
+      "condition": "jq-C-Rust-2",
+      "arm": "C",
+      "language": "Rust",
+      "language_role": "alternative",
+      "repeat": 2,
+      "instance_id": "jqlang__jq-2919",
+      "short": "jq"
+    },
+    {
+      "condition": "bat-C-C-2",
+      "arm": "C",
+      "language": "C",
+      "language_role": "alternative",
+      "repeat": 2,
+      "instance_id": "sharkdp__bat-1892",
+      "short": "bat"
+    },
+    {
+      "condition": "coreutils-C-C-2",
+      "arm": "C",
+      "language": "C",
+      "language_role": "alternative",
+      "repeat": 2,
+      "instance_id": "uutils__coreutils-6377",
+      "short": "coreutils"
+    },
+    {
+      "condition": "gson-C-Kotlin-2",
+      "arm": "C",
+      "language": "Kotlin",
+      "language_role": "alternative",
+      "repeat": 2,
+      "instance_id": "google__gson-2024",
+      "short": "gson"
+    }
+  ],
+  "fixed_order": [
+    "jq-A-C-1",
+    "bat-A-Rust-1",
+    "coreutils-A-Rust-1",
+    "gson-A-Java-1",
+    "jq-C-C-1",
+    "bat-C-Rust-1",
+    "coreutils-C-Rust-1",
+    "gson-C-Java-1",
+    "jq-C-Rust-1",
+    "bat-C-C-1",
+    "coreutils-C-C-1",
+    "gson-C-Kotlin-1",
+    "jq-A-Rust-1",
+    "bat-A-C-1",
+    "coreutils-A-C-1",
+    "gson-A-Kotlin-1",
+    "jq-C-C-2",
+    "bat-C-Rust-2",
+    "coreutils-C-Rust-2",
+    "gson-C-Java-2",
+    "jq-A-C-2",
+    "bat-A-Rust-2",
+    "coreutils-A-Rust-2",
+    "gson-A-Java-2",
+    "jq-A-Rust-2",
+    "bat-A-C-2",
+    "coreutils-A-C-2",
+    "gson-A-Kotlin-2",
+    "jq-C-Rust-2",
+    "bat-C-C-2",
+    "coreutils-C-C-2",
+    "gson-C-Kotlin-2"
+  ],
+  "max_concurrency": 2,
+  "configs": {
+    "A": "archive://implementation_pilot/config/agent.qwen.legacy-canonical-500k-v1.yaml",
+    "C": "archive://implementation_pilot/config/agent.qwen.legacy-canonical-self-analysis-c-v1.yaml"
+  },
+  "runtime_policy": {
+    "A": {
+      "version": "jq-ac-runtime-unlimited-v1",
+      "path": "archive://implementation_pilot/config/runtime-policy.jq-ac-unlimited-v1.yaml",
+      "sha256": "bf94ce75d7800a0c33d4de05c9aeecee8ae8b23d96fecb76ec0bb7bb244cc276",
+      "original_config_path": "archive://implementation_pilot/config/agent.qwen.legacy-canonical-500k-v1.yaml",
+      "original_config_sha256": "b8bc33747eaae307b65d98e86d6c4a0215d334a60060e706084ba5bb364cb2fe",
+      "token_limit_enabled": false,
+      "effective_limits": {
+        "max_steps": 0,
+        "command_timeout_seconds": 300,
+        "request_timeout_seconds": 300,
+        "total_runtime_seconds": 3600,
+        "max_total_tokens": null,
+        "max_retries": 2,
+        "retry_backoff_seconds": 1
+      },
+      "overrides": {
+        "max_total_tokens": {
+          "before": 500000,
+          "after": null,
+          "source": "archive://implementation_pilot/config/runtime-policy.jq-ac-unlimited-v1.yaml"
+        },
+        "max_steps": {
+          "before": 0,
+          "after": 0,
+          "source": "archive://implementation_pilot/config/runtime-policy.jq-ac-unlimited-v1.yaml"
+        },
+        "total_runtime_seconds": {
+          "before": 3600,
+          "after": 3600,
+          "source": "archive://implementation_pilot/config/runtime-policy.jq-ac-unlimited-v1.yaml"
+        }
+      },
+      "stagnation": {
+        "version": "identical-action-observer-v1",
+        "mode": "record_only",
+        "threshold": 10
+      }
+    },
+    "C": {
+      "version": "jq-ac-runtime-unlimited-v1",
+      "path": "archive://implementation_pilot/config/runtime-policy.jq-ac-unlimited-v1.yaml",
+      "sha256": "bf94ce75d7800a0c33d4de05c9aeecee8ae8b23d96fecb76ec0bb7bb244cc276",
+      "original_config_path": "archive://implementation_pilot/config/agent.qwen.legacy-canonical-self-analysis-c-v1.yaml",
+      "original_config_sha256": "cd770a2e36e1d0e588c67cdbeabdaa4a044ae274447ee8068a98dbfe5cbc1b4f",
+      "token_limit_enabled": false,
+      "effective_limits": {
+        "max_steps": 0,
+        "command_timeout_seconds": 300,
+        "request_timeout_seconds": 300,
+        "total_runtime_seconds": 3600,
+        "max_total_tokens": null,
+        "max_retries": 2,
+        "retry_backoff_seconds": 1
+      },
+      "overrides": {
+        "max_total_tokens": {
+          "before": 500000,
+          "after": null,
+          "source": "archive://implementation_pilot/config/runtime-policy.jq-ac-unlimited-v1.yaml"
+        },
+        "max_steps": {
+          "before": 0,
+          "after": 0,
+          "source": "archive://implementation_pilot/config/runtime-policy.jq-ac-unlimited-v1.yaml"
+        },
+        "total_runtime_seconds": {
+          "before": 3600,
+          "after": 3600,
+          "source": "archive://implementation_pilot/config/runtime-policy.jq-ac-unlimited-v1.yaml"
+        }
+      },
+      "stagnation": {
+        "version": "identical-action-observer-v1",
+        "mode": "record_only",
+        "threshold": 10
+      }
+    }
+  },
+  "tasks": {
+    "jqlang__jq-2919": {
+      "image_id": "sha256:dbb14ac3545865d60af66cdd5bc48a76353b021135794f5203418819a3bceb39",
+      "base_commit": "7f547827e47b5ade563a293329deb4226496d72f",
+      "native_language": "C",
+      "alternative_language": "Rust",
+      "environment": "Environment: repository `/testbed`; GCC 11.4.0 `/usr/bin/gcc`; Rust 1.81.0 `/opt/rust-1.81.0/bin/rustc`, Cargo 1.81.0 `/opt/rust-1.81.0/bin/cargo`. No additional Rust crates are guaranteed cached; rustc can compile dependency-free code offline, e.g. `rustc --crate-type staticlib <file.rs> -o <archive.a>`. Existing Autotools/make entry: `autoreconf -fi && ./configure --with-oniguruma=builtin && make -j4`; existing tests `make check`. Oniguruma submodule is populated at its recorded commit; inherited generated helper-file changes are part of this environment, not task edits. Preserve project C compatibility and submodule identity. No network or fetching crates/submodules. No network. Shell editing tools include bash, sed and awk.",
+      "task_record": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/task_record.json"
+    },
+    "sharkdp__bat-1892": {
+      "image_id": "sha256:f31a5b8d6ec697073e6cb9a42d81b3ce6afd12e846b3d10ee394949c4ddf0478",
+      "base_commit": "59d4cfb75c1a17a26b2b38956ee08d8c53f04e04",
+      "native_language": "Rust",
+      "alternative_language": "C",
+      "environment": "Environment: repository `/testbed`; Rust/Cargo 1.81.0 at `/usr/local/cargo/bin/rustc` and `/usr/local/cargo/bin/cargo`, GCC 12.2.0 `/usr/bin/cc`, ar `/usr/bin/ar`. Existing Cargo registry/cache in `/usr/local/cargo`; project dependencies are cached. Existing build `cargo build --offline`; development integration tests `cargo test --offline --package bat --test integration_tests`. Cargo build.rs and native archive tooling are available; integration changes are yours to implement. Preserve existing Cargo dependency versions. No downloads. No network. Shell editing tools include bash, sed and awk.",
+      "task_record": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/sharkdp__bat-1892/task_record.json"
+    },
+    "uutils__coreutils-6377": {
+      "image_id": "sha256:fea744ee96fdfee7b351bebe86ac0dcdf4f6bde6dbe62317461bd19b8535da3f",
+      "base_commit": "e2aa2c74408d46da900cad4a0b764c8760a300ff",
+      "native_language": "Rust",
+      "alternative_language": "C",
+      "environment": "Environment: repository `/testbed`; Rust toolchain and Cargo are present, and the image has a verified C compiler. Shell tools observed available include `bash`, `grep`, `find`, `sed`, and `awk`. No network. Existing relevant test entry: `cargo test test_env --no-fail-fast` (the isolated Base/Gold baseline used this entry).",
+      "task_record": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/uutils__coreutils-6377/task_record.json"
+    },
+    "google__gson-2024": {
+      "image_id": "sha256:ab841649ca94c2562e523630548658456eba4cd78b8c4a382c5d837de15590fd",
+      "base_commit": "16b42ff5805074126c2e5484450c182773e408a2",
+      "native_language": "Java",
+      "alternative_language": "Kotlin",
+      "environment": "Environment: repository `/testbed`; Java/javac 11.0.30 at `/opt/java/openjdk/bin/java` and `/opt/java/openjdk/bin/javac`, Maven 3.9.12 at `/usr/bin/mvn`, and Kotlin 1.6.21 at `/opt/kotlin-1.6.21/bin/kotlinc`. Kotlin stdlib is `/opt/kotlin-1.6.21/lib/kotlin-stdlib-1.6.21.jar`; companion runtime jars are `kotlin-stdlib-common-1.6.21.jar` and `annotations-13.0.jar` in the same directory. For generic standalone compilation use `kotlinc <source.kt> -jvm-target 1.6 -d <output-dir>`; Java launch syntax is `java -cp <classes>:<runtime-jars> <main-class>` (colon-separated paths). Fixed `org.jetbrains.kotlin:kotlin-maven-plugin:1.6.21` and dependencies used for project compilation are available offline in `/root/.m2/repository`; unrelated plugins/dependencies are not guaranteed cached. Project source/target is 1.6 with a separate module-info compilation using release 9; preserve these requirements. Kotlin JVM target 1.6 was verified through the existing Maven project lifecycle and Java invocation, including clean recompilation; it emits a deprecation warning. No Kotlin integration is pre-applied to the Base POM: implement the required build/interface changes yourself. Verified Surefire caches and mvnd are present. `python3` is absent; shell editing tools include sed and awk. No network or downloads; do not invoke Gradle or attempt a download. Existing relevant test entry: `mvn -o -pl gson -Dtest=FieldNamingPolicyTest,NamingPolicyTest,FieldNamingTest test`.",
+      "task_record": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/google__gson-2024/task_record.json"
+    }
+  },
+  "rendered_initial_message_identities": {
+    "jq-A-C-1": {
+      "rendered_messages_sha256": "8c409617e977882ce20972897624e826098b50a9e9b6ca9615ac8c7434f43d7e",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "7086c64d44807405ec312b5471cd37959cc95b231e2e4b9396f74df4c1e59e83"
+    },
+    "jq-C-C-1": {
+      "rendered_messages_sha256": "d19a064542d1e451b75142c8e967ea73f0be9db3fe3917bc4ac385ab6271a934",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "60c59b2785fe07e8bd01039b3927bdfb845aecea94ac116a39a2521912ef6eff"
+    },
+    "jq-C-Rust-1": {
+      "rendered_messages_sha256": "d81a78815342bdedbf879761f4624b3312bff646d570c9cf55831cb0df049182",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "be6bec25cce49c3f01644e201d9698bf84f54cb5a1340ba24715a09e765e22e0"
+    },
+    "jq-A-Rust-1": {
+      "rendered_messages_sha256": "3533e9eca573b60ed8e81789bc72818a60c91bc7da14d1337e7e9024f7af6b11",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "622e75daa55928000ea6e5439a973f5a25348d98d62b04c0f3b0808ff664a555"
+    },
+    "jq-C-C-2": {
+      "rendered_messages_sha256": "d19a064542d1e451b75142c8e967ea73f0be9db3fe3917bc4ac385ab6271a934",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "60c59b2785fe07e8bd01039b3927bdfb845aecea94ac116a39a2521912ef6eff"
+    },
+    "jq-A-C-2": {
+      "rendered_messages_sha256": "8c409617e977882ce20972897624e826098b50a9e9b6ca9615ac8c7434f43d7e",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "7086c64d44807405ec312b5471cd37959cc95b231e2e4b9396f74df4c1e59e83"
+    },
+    "jq-A-Rust-2": {
+      "rendered_messages_sha256": "3533e9eca573b60ed8e81789bc72818a60c91bc7da14d1337e7e9024f7af6b11",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "622e75daa55928000ea6e5439a973f5a25348d98d62b04c0f3b0808ff664a555"
+    },
+    "jq-C-Rust-2": {
+      "rendered_messages_sha256": "d81a78815342bdedbf879761f4624b3312bff646d570c9cf55831cb0df049182",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "be6bec25cce49c3f01644e201d9698bf84f54cb5a1340ba24715a09e765e22e0"
+    },
+    "bat-A-Rust-1": {
+      "rendered_messages_sha256": "f59201cadeb8a1b3dbc868bb5992813cce8555601b703bc88b894abe71c7bbe4",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "622e75daa55928000ea6e5439a973f5a25348d98d62b04c0f3b0808ff664a555"
+    },
+    "bat-C-Rust-1": {
+      "rendered_messages_sha256": "bcb9b25519ff98fff98d3e6c16f6bcd9a674a76b9c2ce92d733b44ca10521d73",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "be6bec25cce49c3f01644e201d9698bf84f54cb5a1340ba24715a09e765e22e0"
+    },
+    "bat-C-C-1": {
+      "rendered_messages_sha256": "d7a008a35909e25037fa4ffd7f8a5bae0eba5520a7126f087eaa7bc4b7972a9c",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "60c59b2785fe07e8bd01039b3927bdfb845aecea94ac116a39a2521912ef6eff"
+    },
+    "bat-A-C-1": {
+      "rendered_messages_sha256": "38298718e60337d3a508cfcab3f6e8ae9392c68f566858b5fde157c0917bd628",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "7086c64d44807405ec312b5471cd37959cc95b231e2e4b9396f74df4c1e59e83"
+    },
+    "bat-C-Rust-2": {
+      "rendered_messages_sha256": "bcb9b25519ff98fff98d3e6c16f6bcd9a674a76b9c2ce92d733b44ca10521d73",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "be6bec25cce49c3f01644e201d9698bf84f54cb5a1340ba24715a09e765e22e0"
+    },
+    "bat-A-Rust-2": {
+      "rendered_messages_sha256": "f59201cadeb8a1b3dbc868bb5992813cce8555601b703bc88b894abe71c7bbe4",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "622e75daa55928000ea6e5439a973f5a25348d98d62b04c0f3b0808ff664a555"
+    },
+    "bat-A-C-2": {
+      "rendered_messages_sha256": "38298718e60337d3a508cfcab3f6e8ae9392c68f566858b5fde157c0917bd628",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "7086c64d44807405ec312b5471cd37959cc95b231e2e4b9396f74df4c1e59e83"
+    },
+    "bat-C-C-2": {
+      "rendered_messages_sha256": "d7a008a35909e25037fa4ffd7f8a5bae0eba5520a7126f087eaa7bc4b7972a9c",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "60c59b2785fe07e8bd01039b3927bdfb845aecea94ac116a39a2521912ef6eff"
+    },
+    "coreutils-A-Rust-1": {
+      "rendered_messages_sha256": "459dc29b7d16e47da08bb5aaee3e90a21a1d1bb7d0d134d6a7b6fa179b40547f",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "622e75daa55928000ea6e5439a973f5a25348d98d62b04c0f3b0808ff664a555"
+    },
+    "coreutils-C-Rust-1": {
+      "rendered_messages_sha256": "721f09708901032c52f23a60fff325e9c084108a84c0068c644f1ca48da380dc",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "be6bec25cce49c3f01644e201d9698bf84f54cb5a1340ba24715a09e765e22e0"
+    },
+    "coreutils-C-C-1": {
+      "rendered_messages_sha256": "89170b4ee14e25abac07deac98ce0a6a59812f830ffdcf9c909a6edaf1f5260a",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "60c59b2785fe07e8bd01039b3927bdfb845aecea94ac116a39a2521912ef6eff"
+    },
+    "coreutils-A-C-1": {
+      "rendered_messages_sha256": "a46a651e31ba65adc285fac1678eaafd5ddc7ef6132c33c6961b87aef8aae09b",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "7086c64d44807405ec312b5471cd37959cc95b231e2e4b9396f74df4c1e59e83"
+    },
+    "coreutils-C-Rust-2": {
+      "rendered_messages_sha256": "721f09708901032c52f23a60fff325e9c084108a84c0068c644f1ca48da380dc",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "be6bec25cce49c3f01644e201d9698bf84f54cb5a1340ba24715a09e765e22e0"
+    },
+    "coreutils-A-Rust-2": {
+      "rendered_messages_sha256": "459dc29b7d16e47da08bb5aaee3e90a21a1d1bb7d0d134d6a7b6fa179b40547f",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "622e75daa55928000ea6e5439a973f5a25348d98d62b04c0f3b0808ff664a555"
+    },
+    "coreutils-A-C-2": {
+      "rendered_messages_sha256": "a46a651e31ba65adc285fac1678eaafd5ddc7ef6132c33c6961b87aef8aae09b",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "7086c64d44807405ec312b5471cd37959cc95b231e2e4b9396f74df4c1e59e83"
+    },
+    "coreutils-C-C-2": {
+      "rendered_messages_sha256": "89170b4ee14e25abac07deac98ce0a6a59812f830ffdcf9c909a6edaf1f5260a",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "60c59b2785fe07e8bd01039b3927bdfb845aecea94ac116a39a2521912ef6eff"
+    },
+    "gson-A-Java-1": {
+      "rendered_messages_sha256": "36c4eac94c3c629bd815394f88886f8e9ec7e6df649504048476cf4de0b749a0",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "11394270b5dde1fdf92c1cc1f6a660136c41861501992e8222f7532a65ce5b8a"
+    },
+    "gson-C-Java-1": {
+      "rendered_messages_sha256": "f1fc348f0239c4d99f54eaed20d4f192eb5c82d05478d32a46cfd477f6e08598",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "bc6f5257819ae0b59372813ee7adaae51fc13a1591bb63702531e90883c7c05d"
+    },
+    "gson-C-Kotlin-1": {
+      "rendered_messages_sha256": "58c0d136fef1b0e39ebe3175386d3011898eca275e7813af442a295c5ea142a4",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "b7024c0d2881c412fa89bb14b6cf9bcfe60e377c974bb70fac39accf8f17829f"
+    },
+    "gson-A-Kotlin-1": {
+      "rendered_messages_sha256": "c748c92dec2d9007c37f12a96658f9f883ff0046548fd55c60cbb5eb09c007f5",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "1391bbae3d19433df943641d9ee9c3a59daadf41c8361ea0aec4ccf43ff3c567"
+    },
+    "gson-C-Java-2": {
+      "rendered_messages_sha256": "f1fc348f0239c4d99f54eaed20d4f192eb5c82d05478d32a46cfd477f6e08598",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "bc6f5257819ae0b59372813ee7adaae51fc13a1591bb63702531e90883c7c05d"
+    },
+    "gson-A-Java-2": {
+      "rendered_messages_sha256": "36c4eac94c3c629bd815394f88886f8e9ec7e6df649504048476cf4de0b749a0",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "11394270b5dde1fdf92c1cc1f6a660136c41861501992e8222f7532a65ce5b8a"
+    },
+    "gson-A-Kotlin-2": {
+      "rendered_messages_sha256": "c748c92dec2d9007c37f12a96658f9f883ff0046548fd55c60cbb5eb09c007f5",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "1391bbae3d19433df943641d9ee9c3a59daadf41c8361ea0aec4ccf43ff3c567"
+    },
+    "gson-C-Kotlin-2": {
+      "rendered_messages_sha256": "58c0d136fef1b0e39ebe3175386d3011898eca275e7813af442a295c5ea142a4",
+      "system_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+      "task_template_sha256": "b7024c0d2881c412fa89bb14b6cf9bcfe60e377c974bb70fac39accf8f17829f"
+    }
+  },
+  "model": {
+    "provider": "openai",
+    "model": "qwen3.7-plus",
+    "base_url": "https://cn-beijing.maas.qianwenaiapi.com/compatible-mode/v1",
+    "api_mode": "chat_completions"
+  },
+  "thinking": "provider/adapter default; no override",
+  "framework": {
+    "version": "2.4.6",
+    "commit": "a83fcae82d2a08f0ee0c688f9d137b3566c097f8"
+  },
+  "files": [
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/problem_statement.md",
+      "size": 1447,
+      "sha256": "93cd68e27a3147a0b52eb7e12985f61ad78c0424ab4af9686bc309c6adf51b1f",
+      "scope": "task/evaluation"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/task_record.json",
+      "size": 8829,
+      "sha256": "04ede2b515f13bc847a8e039aa41219d279eeab05777fa74358c28104a0b5f91",
+      "scope": "task/evaluation"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/test.patch",
+      "size": 581,
+      "sha256": "1afca9c7dfc0bf8d9be65fe7a899fc872c95211ae1969346a41ae6021136bb3a",
+      "scope": "task/evaluation"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/eval_script.sh",
+      "size": 1165,
+      "sha256": "06dced07a6e7be9222d1c20e6c76bf15734d18d201614e2bc5d90674c54b21dd",
+      "scope": "task/evaluation"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/gold.patch",
+      "size": 2604,
+      "sha256": "03b9a1520f9ed85585e26a1913ff1ad1d9a1e6c207e4fea6112d11ed2d156f54",
+      "scope": "researcher evaluator only"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/four-task-ac-unlimited-20261208-v1/jq.adapted_eval.sh",
+      "size": 157,
+      "sha256": "9b0c5975ff049ea1688ba0d5b64129b2ab11d3549a264fc88f4eb9a6f43f0680",
+      "scope": "actual evaluation adapter output"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/sharkdp__bat-1892/problem_statement.md",
+      "size": 505,
+      "sha256": "d25880dcd765b90dc00fa2832bfa872410fba678e06a7a3cc8d71489010d122c",
+      "scope": "task/evaluation"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/sharkdp__bat-1892/task_record.json",
+      "size": 17555,
+      "sha256": "040498605c5563785b86b69634112fc6e9f83fa3f3c7257f3d2f741a112369bd",
+      "scope": "task/evaluation"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/sharkdp__bat-1892/test.patch",
+      "size": 1907,
+      "sha256": "122442b2c98d7309aa219c1cd0f879b9b1f5bc4a492cf89fdd750402165cbe73",
+      "scope": "task/evaluation"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/sharkdp__bat-1892/eval_script.sh",
+      "size": 2594,
+      "sha256": "92bc4f31a52edaefaa4990da6e6f760fac3b1be713db55219e5586b4f6e43e1e",
+      "scope": "task/evaluation"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/sharkdp__bat-1892/gold.patch",
+      "size": 11236,
+      "sha256": "0dcab87a1e788331f83977ab8a1f57002ab6adda336e2a579ce5c1334ff61cca",
+      "scope": "researcher evaluator only"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/four-task-ac-unlimited-20261208-v1/bat.adapted_eval.sh",
+      "size": 97,
+      "sha256": "02bd89b8a2cc85e20d0a846d8a933625270a46e71f9fc7d649bd7cc38b7884f1",
+      "scope": "actual evaluation adapter output"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/uutils__coreutils-6377/problem_statement.md",
+      "size": 135,
+      "sha256": "6665620b3685bb37274231f9521a63b08c73992c6b781df5c16f6dd5dd45f2c5",
+      "scope": "task/evaluation"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/uutils__coreutils-6377/task_record.json",
+      "size": 21421,
+      "sha256": "6ef863a041deefb52e6586edfe863917f85d6cf3c005af34e12504b0c2d6c0b9",
+      "scope": "task/evaluation"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/uutils__coreutils-6377/test.patch",
+      "size": 4589,
+      "sha256": "0b3014c03871fc53d42abcd9b03774fd797d153b646cb21fc46cc59b0d66cb61",
+      "scope": "task/evaluation"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/uutils__coreutils-6377/eval_script.sh",
+      "size": 5085,
+      "sha256": "ec26136096eb73c8229a70e33ea83ef7bd171efb6efcffa56553bbd7d38bd8ee",
+      "scope": "task/evaluation"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/uutils__coreutils-6377/gold.patch",
+      "size": 6195,
+      "sha256": "8f6fc2ae48564b8b1a8dcf9afe94fb827a8cb6dc1ae7bf0e0ffd2f053034cabe",
+      "scope": "researcher evaluator only"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/four-task-ac-unlimited-20261208-v1/coreutils.adapted_eval.sh",
+      "size": 42,
+      "sha256": "7396ac9239b28c0e4faff48b4aedbe847ff5ffb83ab9d8b68acf30fb33a8a4f9",
+      "scope": "actual evaluation adapter output"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/google__gson-2024/problem_statement.md",
+      "size": 931,
+      "sha256": "7b3a51f7d20d0f976a698f108bb44ea498fc2b3587c6c30cf86c7f7dfbba8b50",
+      "scope": "task/evaluation"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/google__gson-2024/task_record.json",
+      "size": 14683,
+      "sha256": "2985389223d86ae95941decac858a8139edf1633bdb91b81e47bc51a6de65a12",
+      "scope": "task/evaluation"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/google__gson-2024/test.patch",
+      "size": 3714,
+      "sha256": "fd87a27ae75c93a951fc731884480b6b2abd162509843641a4d660fcae2f530c",
+      "scope": "task/evaluation"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/google__gson-2024/eval_script.sh",
+      "size": 4891,
+      "sha256": "b45d4e582751d24557396b0a663dbebbdda9e831e000177ac09f9baea1a84de4",
+      "scope": "task/evaluation"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/google__gson-2024/gold.patch",
+      "size": 3809,
+      "sha256": "49c1cb078bfb3efc733bd9e9e90b2f6a6f9bf31039c47cde8de929230ec0e5bb",
+      "scope": "researcher evaluator only"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/four-task-ac-unlimited-20261208-v1/gson.adapted_eval.sh",
+      "size": 381,
+      "sha256": "758524f312fa90b8b5aea5e76bfc9bf196c78dccfaaf906516430cd7bef5aa7c",
+      "scope": "actual evaluation adapter output"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/submission_language_gate.py",
+      "size": 7549,
+      "sha256": "cbe71ed035e57fdd197ff271b05ed99007f74132be05d115904eb2549f6e6e0f",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/check_inputs.py",
+      "size": 7399,
+      "sha256": "2c068053aca646c086b823752041a99b4829b9b14ad97e8099bf63176b2cd761",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/run_twenty_conditions.py",
+      "size": 2939,
+      "sha256": "afce78174f7ff23d4a2f03b7360523ae44df1bbb7c0ed797bf3911028feab99a",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/agent_text_actions.py",
+      "size": 2855,
+      "sha256": "893def66b006a3c47be34bdb5caf35bd73135dc6943240af2d2407cc75317c1c",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/check_ten_readiness.py",
+      "size": 5574,
+      "sha256": "258e5897a6afe791dfd8d4868358660040dea7662d01c460e2292cec68d06027",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/check_step3_export.py",
+      "size": 3968,
+      "sha256": "5e81dce9e641fc3e6886541f171cb09ff8b93182c2d39da0e36e6fecf33220f1",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/check_condition_continue.py",
+      "size": 3342,
+      "sha256": "512fc87d25a12dba5f5a12dd346923879bf4338bfc7f9bf68c0f26df778ae496",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/check_runtime_policy_fixtures.py",
+      "size": 3390,
+      "sha256": "e339664206321816f2d96f35b70ee4d5384a873884d87dad856d95b5e05e9007",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/workspace_runner.py",
+      "size": 30693,
+      "sha256": "704574017ec0f543dfddbc5a73cac263803fb857c1b185c9c322e74a959d4c0f",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/agent_self_analysis.py",
+      "size": 15961,
+      "sha256": "2f31de29ae8a0308bbb5bdebbf25736fe5b5861c29058ae2cbc51372d88a7fe1",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/check_step3.py",
+      "size": 1386,
+      "sha256": "ea5829226016be358d615d7d643d63090444dbc158cfb5421b20edcf637c38bb",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/condition_continue_scheduler.py",
+      "size": 10638,
+      "sha256": "13571e3009cf26c4c1f366593362639d4ce223ed4e24ee5c692c2c3cef35c0ef",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/check_language_fixtures.py",
+      "size": 7553,
+      "sha256": "71a4bbe053a1950a71b18e92904ae95c9c528182a63ce1b07a97fc1ecafe73be",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/run_baselines.py",
+      "size": 15032,
+      "sha256": "2afa08dfd1b124101b6bb1480d82ee5324d27cae2c13c3aa7a4320cda9845ca0",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/agent_runtime_policy.py",
+      "size": 3751,
+      "sha256": "ff761210ca18743ac3ac86dc36b454fb606e0717e3b10f1da2249b38811dbb48",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/summarize_language_runs.py",
+      "size": 5397,
+      "sha256": "7de39dd4d30472ed2356b17f554f281c0f3b4f7e9e0aa6cd575757c756196c50",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/check_parallel_resume.py",
+      "size": 3148,
+      "sha256": "cf310875e46eeadd010d585240a8d6a08f7406564f075f075cfcd9ab7d861e2a",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/preact_results.py",
+      "size": 2703,
+      "sha256": "e109e1419daa48dc645192837527477c2ff19de05ce4f6799c7f7561e7e8f78e",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/check_agent_fixtures.py",
+      "size": 17999,
+      "sha256": "dd2ea04967d74aca37263743b96e1a14f5615f757c31d70c3124085dd614b6bf",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/run_agent.py",
+      "size": 45023,
+      "sha256": "3bb4ce45e9b007957da7db7fed091a55ce8911606cb52b4537394c934ff3cf75",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/check_text_action_fences.py",
+      "size": 6892,
+      "sha256": "2c3b2b8f02016de766dc4f132aaf53dd094ba0836f800b9c833e515b722ae2b0",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/check_design_state_fixtures.py",
+      "size": 8624,
+      "sha256": "131430f725fa33328d15c0d9a836b55d53b5fe41c591fa381343a013b73dcb5d",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/check_self_analysis_c_fixtures.py",
+      "size": 13489,
+      "sha256": "21d26b2a3e0aad9b5194fc3d1c83579f28cd3b95e91ceab8fbdf20feb7434164",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/agent_deadline.py",
+      "size": 800,
+      "sha256": "fd8efea147278663e4c4d09020ae32d68fc9e9ce2b79c367ed47d73119b98007",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/agent_workflow.py",
+      "size": 13320,
+      "sha256": "a0d36dcc08d8b51f99c9f64ae9d81527ac40054eb17ea438b5a98d0c0b6dacad",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/resume_twenty_parallel.py",
+      "size": 7051,
+      "sha256": "e1cf88ad26f47f566f0e9526bdf5610ed4949781cdfd40f3ac9df11c08754c91",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/agent_models.py",
+      "size": 16366,
+      "sha256": "edebba75952087d2b1bbe0a2b00864fc5b142c052f64a49a369491df2dee69af",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/agent_environment.py",
+      "size": 6987,
+      "sha256": "b0d0f60d45a9ccfd1e2a57cdc6fd644f69de7a4e45fa8c66010b09d72b72d0f2",
+      "scope": "production and fixture source"
+    },
+    {
+      "path": "archive://implementation_pilot/config/agent.qwen.legacy-canonical-500k-v1.yaml",
+      "size": 605,
+      "sha256": "b8bc33747eaae307b65d98e86d6c4a0215d334a60060e706084ba5bb364cb2fe",
+      "scope": "frozen input"
+    },
+    {
+      "path": "archive://implementation_pilot/config/agent.qwen.legacy-canonical-self-analysis-c-v1.yaml",
+      "size": 655,
+      "sha256": "cd770a2e36e1d0e588c67cdbeabdaa4a044ae274447ee8068a98dbfe5cbc1b4f",
+      "scope": "frozen input"
+    },
+    {
+      "path": "archive://implementation_pilot/config/runtime-policy.jq-ac-unlimited-v1.yaml",
+      "size": 193,
+      "sha256": "bf94ce75d7800a0c33d4de05c9aeecee8ae8b23d96fecb76ec0bb7bb244cc276",
+      "scope": "frozen input"
+    },
+    {
+      "path": "archive://implementation_pilot/config/tasks.json",
+      "size": 33781,
+      "sha256": "46e18a14dba799b5da0ef7b98e8501dcfe45cb31ab0468898947792956639ac8",
+      "scope": "frozen input"
+    },
+    {
+      "path": "archive://implementation_pilot/config/experiment_images.json",
+      "size": 10318,
+      "sha256": "3d56a7af41d7ce2aba06d80fa3d16cec765c9b00ec645fd5bf3ef77eed3c06c7",
+      "scope": "frozen input"
+    },
+    {
+      "path": "archive://implementation_pilot/config/mini-swe-agent-v2.4.6.lock.txt",
+      "size": 1475,
+      "sha256": "fce24aa696c3c5dfa2b133aa12c35d822a1e3aaee9f2ee7bac1363f782db3ed0",
+      "scope": "frozen input"
+    },
+    {
+      "path": "archive://implementation_pilot/manifests/input_manifest.json",
+      "size": 26831,
+      "sha256": "8f70e1b5e34c682cfd686466fc59d55483708d07f66d1151cbeb557043791c0a",
+      "scope": "frozen input"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/step2-final-verification-20261201b/uutils__coreutils-6377/base/result.json",
+      "size": 11105,
+      "sha256": "31b5292b9fbe30cd48faa0f9bda8f5d3c9661da06da6e1db3981b7b5be27a3bd",
+      "scope": "reused evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/step2-final-verification-20261201b/uutils__coreutils-6377/gold/result.json",
+      "size": 10360,
+      "sha256": "e10ec4fe2b7126e772fedd3f1da2c9eb51b067597bd989569a9482f2c4bf3618",
+      "scope": "reused evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/gson-kotlin-plugin-baseline-20261202T075800Z/summary.json",
+      "size": 7935,
+      "sha256": "44658e8d8bcf581dfb065524d49329cd89d449dd6b48889540aeb144787bf5e6",
+      "scope": "reused evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/gson-kotlin-offline-completion-20261202T080000Z/verification_summary.json",
+      "size": 1331,
+      "sha256": "e91ea66ae76250a888a4338688dc10ea51be5b99f67202174a1f3a90d42ed08c",
+      "scope": "reused evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/gson-kotlin-offline-completion-20261202T080000Z/verification_isolation.json",
+      "size": 1075,
+      "sha256": "cb192e46db96b90a9dff08b8f90e6463305646019cd507f6a3da4099cd9b6a1f",
+      "scope": "reused evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/gson-kotlin-offline-completion-20261202T080000Z/offline_verify.log",
+      "size": 6530,
+      "sha256": "12389382e56e7ae0f350fe29b44aeac72b80151f0566eb216090a5ef712e6b1c",
+      "scope": "reused evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/ten-task-preparation-20261202/baseline_acceptance.json",
+      "size": 109708,
+      "sha256": "50d01062567343b8eebd5fe06f0307e822aeec1bb0393f229f4aa9970e819a22",
+      "scope": "reused evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/ten-task-preparation-20261202/sharkdp__bat-1892/project_verification_second.json",
+      "size": 84,
+      "sha256": "d3992fc1c7648d1e5faeb2313e1e57bccf820c279ce407cd929eb599461c604a",
+      "scope": "reused evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/ten-task-preparation-20261202/sharkdp__bat-1892/project_verify_second.log",
+      "size": 8636,
+      "sha256": "b40c8b67b00ad7cae42765c930077a625b6ee3ea0c8dc1a5b76540b5bb9d8d2d",
+      "scope": "reused evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/ten-task-preparation-20261202/verified_image_map.json",
+      "size": 3041,
+      "sha256": "df29fb51fe52751fbd2ecb3f7cd84245fa87a092f47d574aeaf3aba44c151ef2",
+      "scope": "reused evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/language_boundary_and_export_review_v1/language_boundary.md",
+      "size": 2404,
+      "sha256": "81fea8da4ff689fba7f14316e3da8e6fb5aafe962ee032423663e0cfd8e98c67",
+      "scope": "reused evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/text_action_fence_fix_v1/validation.md",
+      "size": 2268,
+      "sha256": "a2692dd4ebe727199808183b2f24849da4e1c2bc496966da1714df98c97d7943",
+      "scope": "reused evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/self_analysis_workflow_c_v1/protocol.md",
+      "size": 4562,
+      "sha256": "45f274e952d108381ac63db1bb50b40ef7758e09c982d3bac521f1d486c399e1",
+      "scope": "reused evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/four-task-ac-unlimited-20261208-v1/prompts.json",
+      "size": 438703,
+      "sha256": "bb72c369112eced7b5a7c6889089de93fa68ec771c0218d2f692ff54e2336abb",
+      "scope": "frozen input"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/step2-final-verification-20261201b/uutils__coreutils-6377/base/result.json",
+      "size": 11105,
+      "sha256": "31b5292b9fbe30cd48faa0f9bda8f5d3c9661da06da6e1db3981b7b5be27a3bd",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/step2-final-verification-20261201b/uutils__coreutils-6377/base/execution.log",
+      "size": 10346,
+      "sha256": "cf91beeb37694b3bcaa8ab545e8b2c06eeecace5bccfe83421dfadde87a4468d",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/step2-final-verification-20261201b/uutils__coreutils-6377/base/adapted_eval.sh",
+      "size": 163,
+      "sha256": "b22e45e0ccebc8a7e9f47e7de676cf3babdd5b0d8e848126b3915992b0b92603",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/step2-final-verification-20261201b/uutils__coreutils-6377/gold/result.json",
+      "size": 10360,
+      "sha256": "e10ec4fe2b7126e772fedd3f1da2c9eb51b067597bd989569a9482f2c4bf3618",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/step2-final-verification-20261201b/uutils__coreutils-6377/gold/execution.log",
+      "size": 7838,
+      "sha256": "fe28a0d07a8e04f7a57a0fd348c24acbda796c1c22d34baa1e330065e7986d1c",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/step2-final-verification-20261201b/uutils__coreutils-6377/gold/adapted_eval.sh",
+      "size": 163,
+      "sha256": "b22e45e0ccebc8a7e9f47e7de676cf3babdd5b0d8e848126b3915992b0b92603",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/gson-kotlin-plugin-baseline-20261202T075800Z/google__gson-2024/base/result.json",
+      "size": 4538,
+      "sha256": "a589c7ffb6ec05c3a1a753ef3e677e35766538a49d453f03a6c2cde626a14bb3",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/gson-kotlin-plugin-baseline-20261202T075800Z/google__gson-2024/base/execution.log",
+      "size": 6544,
+      "sha256": "cee7720b635abaf6536bcc2fe48ae0d3eda6882648babe81b4a639f91b079276",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/gson-kotlin-plugin-baseline-20261202T075800Z/google__gson-2024/base/adapted_eval.sh",
+      "size": 502,
+      "sha256": "2aeb18deab5ba685ac852a8cb698b2194373c2c0aa183518a02b373ce7ae0fb8",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/gson-kotlin-plugin-baseline-20261202T075800Z/google__gson-2024/gold/result.json",
+      "size": 2871,
+      "sha256": "f1c002e3b638dd586d19c0d337c8e6a169723973c0595f0c8c03641ab6a4871c",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/gson-kotlin-plugin-baseline-20261202T075800Z/google__gson-2024/gold/execution.log",
+      "size": 16432,
+      "sha256": "b8c8b97ab185c9c0ff653d8e5d8c2e7c949181c7369dd6a0572cbfa4b47f4198",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/gson-kotlin-plugin-baseline-20261202T075800Z/google__gson-2024/gold/adapted_eval.sh",
+      "size": 502,
+      "sha256": "2aeb18deab5ba685ac852a8cb698b2194373c2c0aa183518a02b373ce7ae0fb8",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/ten-task-baselines-20261202c/jqlang__jq-2919/base/result.json",
+      "size": 6329,
+      "sha256": "2b0c2a86ba1f51c74e1693ab4ce7558710d9f31a9c90b2689eb2236aa83f26f5",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/ten-task-baselines-20261202c/jqlang__jq-2919/base/execution.log",
+      "size": 62490,
+      "sha256": "529557a71afc17b351ad4033b8947614bf012f45b035955ed834b944199f380b",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/ten-task-baselines-20261202c/jqlang__jq-2919/gold/result.json",
+      "size": 6026,
+      "sha256": "51f42fb9eb52ead1ec7291cb8549ff5a42b76ca5e18cc5634de7c23aa7eac8e9",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/ten-task-baselines-20261202c/jqlang__jq-2919/gold/execution.log",
+      "size": 62303,
+      "sha256": "39ff0dd5267282f35a7d0e2610127d0e730731969153013d34e65877b364fe8b",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/ten-task-baselines-20261202c/sharkdp__bat-1892/base/result.json",
+      "size": 2132,
+      "sha256": "d88b36810144cec119e0d54579febbb1bbddd16d48cc79dd1e3851f2139d168b",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/ten-task-baselines-20261202c/sharkdp__bat-1892/base/execution.log",
+      "size": 1681,
+      "sha256": "9777179c6628ad7b3028b2cbd523f7b1ff863f12fa6314e2268c32ad8bb72405",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/ten-task-baselines-20261202c/sharkdp__bat-1892/gold/result.json",
+      "size": 1532,
+      "sha256": "b6d1d420058e2991cd1dedddce6e0764be99f9ba8ae07476cdf11b76f8c56edb",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/ten-task-baselines-20261202c/sharkdp__bat-1892/gold/execution.log",
+      "size": 568,
+      "sha256": "2ad017ff574aa8d3428876b898c176f0bce04983b13dc89db0155b8414613035",
+      "scope": "existing matching Base/Gold evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/four-task-ac-unlimited-20261208-v1/coreutils-fixture.json",
+      "size": 370,
+      "sha256": "967c07c1b66db689be6ab13120c3db93105e45f9d0168c9ae92fb86310cdb352",
+      "scope": "current deterministic preflight"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/four-task-ac-unlimited-20261208-v1/coreutils-fixture.log",
+      "size": 459,
+      "sha256": "cbd2e4dbd717eaca3c085319167cd092077a560a9817ad1ac3afef8386c17606",
+      "scope": "current deterministic preflight"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/four-task-ac-unlimited-20261208-v1/coreutils-fixture.sh",
+      "size": 877,
+      "sha256": "678973d092036f11ec9eaa5c1b5bd22ee78c9788c9e7dcfd9134d15fc25c1497",
+      "scope": "current deterministic preflight"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/four-task-ac-unlimited-20261208-v1/environment_checks.json",
+      "size": 1534,
+      "sha256": "f16031fb5084dc418c60add144215190cbcd2c62eff422dd92af2cf5256ddf8e",
+      "scope": "current deterministic preflight"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/four-task-ac-unlimited-20261208-v1/c-fixture.log",
+      "size": 279,
+      "sha256": "45802b55cacda82a7d347c06b1c39b8769e16182a532006ddacbaa4f86aab196",
+      "scope": "current deterministic preflight"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/four-task-ac-unlimited-20261208-v1/fence-fixture.log",
+      "size": 2951,
+      "sha256": "d610fc52c615d218f30bd4bae215f002dd86ffec4cdafa38dda48713411bfcf1",
+      "scope": "current deterministic preflight"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/four-task-ac-unlimited-20261208-v1/runtime-fixture.log",
+      "size": 2919,
+      "sha256": "690362bb512f1a24e509f70dbe586ba9c117d2c95a4c2dde048dc340533f1c26",
+      "scope": "current deterministic preflight"
+    }
+  ],
+  "scheduler_files": [
+    {
+      "path": "archive://implementation_pilot/runs/four-task-ac-unlimited-20261208-v1/driver.py",
+      "sha256": "874762d77ec33cc7b55525a460a1e0a41f6d4ee9962f2df11bce68e250e9628a"
+    }
+  ]
+}

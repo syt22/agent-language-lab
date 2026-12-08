@@ -1,0 +1,26 @@
+{
+  "dataset": "SWE-bench/SWE-bench_Multilingual",
+  "official_revision_display": "846e647",
+  "acquisition_method": "downloaded_on_windows_and_uploaded_to_server",
+  "num_tasks": 300,
+  "source_file": "raw/data/test-00000-of-00001.parquet",
+  "source_sha256": "92abca7cb527b41a9f66d03a26ce441ff7319e3a49f985998fd56be4bb9b08b2",
+  "source_size_bytes": 1875846,
+  "columns": [
+    "base_commit",
+    "created_at",
+    "eval_type",
+    "image",
+    "instance_id",
+    "log_parser",
+    "repo",
+    "version",
+    "patch",
+    "test_patch",
+    "eval_script",
+    "problem_statement",
+    "hints_text",
+    "FAIL_TO_PASS",
+    "PASS_TO_PASS"
+  ]
+}

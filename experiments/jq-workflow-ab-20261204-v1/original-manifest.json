@@ -1,0 +1,195 @@
+{
+  "conditions": [
+    [
+      "A",
+      "C",
+      1
+    ],
+    [
+      "B",
+      "C",
+      1
+    ],
+    [
+      "B",
+      "Rust",
+      1
+    ],
+    [
+      "A",
+      "Rust",
+      1
+    ],
+    [
+      "B",
+      "C",
+      2
+    ],
+    [
+      "A",
+      "C",
+      2
+    ],
+    [
+      "A",
+      "Rust",
+      2
+    ],
+    [
+      "B",
+      "Rust",
+      2
+    ]
+  ],
+  "files": [
+    {
+      "path": "archive://implementation_pilot/.venv-agent/lib/python3.12/site-packages/minisweagent/agents/default.py",
+      "sha256": "e8ef8aa365942d739c2ec5cb0879f60f377d2dc2de8ec670aaedf3bafb45a4c2",
+      "size": 8043
+    },
+    {
+      "path": "archive://implementation_pilot/.venv-agent/lib/python3.12/site-packages/minisweagent/models/litellm_model.py",
+      "sha256": "6df4483bcdc9620b2f9d7f8bb1027a7fb9729b739976cbcf1a9d18fb58c48227",
+      "size": 7661
+    },
+    {
+      "path": "archive://implementation_pilot/.venv-agent/lib/python3.12/site-packages/minisweagent/models/litellm_textbased_model.py",
+      "sha256": "395bc9bc4a06c18577e73b21c5465f9d22a6d0cc45b006f3d7c9fdaae399e732",
+      "size": 2114
+    },
+    {
+      "path": "archive://implementation_pilot/config/experiment_images.json",
+      "sha256": "3d56a7af41d7ce2aba06d80fa3d16cec765c9b00ec645fd5bf3ef77eed3c06c7",
+      "size": 10318
+    },
+    {
+      "path": "archive://implementation_pilot/config/tasks.json",
+      "sha256": "46e18a14dba799b5da0ef7b98e8501dcfe45cb31ab0468898947792956639ac8",
+      "size": 33781
+    },
+    {
+      "path": "archive://implementation_pilot/manifests/input_manifest.json",
+      "sha256": "8f70e1b5e34c682cfd686466fc59d55483708d07f66d1151cbeb557043791c0a",
+      "size": 26831
+    },
+    {
+      "path": "archive://implementation_pilot/runs/jq-language-completion-emphasis-20261204-v1/run_emphasis.py",
+      "sha256": "5ee0eb549a5b3dcb3234125496c712c7eb73c661362f067cb5ae69739af5c230",
+      "size": 2427
+    },
+    {
+      "path": "archive://implementation_pilot/runs/jq-workflow-ab-20261204-v1/agent.A.yaml",
+      "sha256": "f3544155c0254b362abdf04926a683522b0dd0b11916b229a861297d84f48a8d",
+      "size": 477
+    },
+    {
+      "path": "archive://implementation_pilot/runs/jq-workflow-ab-20261204-v1/agent.B.yaml",
+      "sha256": "f3a1cec36a795c04ea6cc25ce4b20da96242bc95a75ed4372dd956a05871f399",
+      "size": 518
+    },
+    {
+      "path": "archive://implementation_pilot/runs/jq-workflow-ab-20261204-v1/driver.py",
+      "sha256": "9cd786a06a202ea4b5259c3094c11597e3ed11dffba0d2da965f4ac9c7267f27",
+      "size": 3772
+    },
+    {
+      "path": "archive://implementation_pilot/runs/jq-workflow-ab-20261204-v1/prompt.diff",
+      "sha256": "cc70e4eabbca4cace34f8d240acbf3d344dde8aaea838c03e3bc8f7339427b1d",
+      "size": 5456
+    },
+    {
+      "path": "archive://implementation_pilot/runs/jq-workflow-ab-20261204-v1/prompts.json",
+      "sha256": "a2ebf8363ad0cb709098cfef363761c81c812976cce7427f2c9d2dffa7feb0df",
+      "size": 29649
+    },
+    {
+      "path": "archive://implementation_pilot/runs/jq-workflow-ab-20261204-v1/run_condition.py",
+      "sha256": "b4b2a27d31841d0830179bbcbfb8a29c93641f39826ea38463aa880ae92b9173",
+      "size": 731
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/agent_deadline.py",
+      "sha256": "fd8efea147278663e4c4d09020ae32d68fc9e9ce2b79c367ed47d73119b98007",
+      "size": 800
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/agent_environment.py",
+      "sha256": "ef9309023bf1248253749f461536fae2601a2fe0db5ad23ad285280a3f0ef7aa",
+      "size": 4277
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/agent_models.py",
+      "sha256": "ade52cbc505ccdca59864291394026a75f0c44fe6d5a5d2b327e5fba95fcac91",
+      "size": 15031
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/agent_workflow.py",
+      "sha256": "7fe6cce7d58339c1f0dd3f6227e2cc202c529142dd888c222b06d53828267a4d",
+      "size": 13118
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/run_agent.py",
+      "sha256": "32458f69ea54fcdc98ee51ecfbe9aa7e3a747cc7d09db216b04940833f45661b",
+      "size": 27658
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/run_baselines.py",
+      "sha256": "2afa08dfd1b124101b6bb1480d82ee5324d27cae2c13c3aa7a4320cda9845ca0",
+      "size": 15032
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/workspace_runner.py",
+      "sha256": "f7529deae89b788eea9a96cd471b257fb95b53815bd0a9b0017efd7301ed4dd1",
+      "size": 22132
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/eval_script.sh",
+      "sha256": "06dced07a6e7be9222d1c20e6c76bf15734d18d201614e2bc5d90674c54b21dd",
+      "size": 1165
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/gold.patch",
+      "sha256": "03b9a1520f9ed85585e26a1913ff1ad1d9a1e6c207e4fea6112d11ed2d156f54",
+      "size": 2604
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/problem_statement.md",
+      "sha256": "93cd68e27a3147a0b52eb7e12985f61ad78c0424ab4af9686bc309c6adf51b1f",
+      "size": 1447
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/task_record.json",
+      "sha256": "04ede2b515f13bc847a8e039aa41219d279eeab05777fa74358c28104a0b5f91",
+      "size": 8829
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/test.patch",
+      "sha256": "1afca9c7dfc0bf8d9be65fe7a899fc872c95211ae1969346a41ae6021136bb3a",
+      "size": 581
+    }
+  ],
+  "task": "jqlang__jq-2919",
+  "image": "sha256:dbb14ac3545865d60af66cdd5bc48a76353b021135794f5203418819a3bceb39",
+  "base": "7f547827e47b5ade563a293329deb4226496d72f",
+  "rule": "task-behavior-base-reuse-v1",
+  "max_concurrency": 2,
+  "framework": "mini-SWE-agent 2.4.6",
+  "model": "qwen3.7-plus",
+  "thinking": "unchanged; no explicit thinking parameter in existing runner",
+  "limits": {
+    "max_steps": 0,
+    "command_timeout_seconds": 300,
+    "request_timeout_seconds": 300,
+    "total_runtime_seconds": 3600,
+    "max_total_tokens": 500000,
+    "max_retries": 2,
+    "retry_backoff_seconds": 1
+  },
+  "output_limit": 8192,
+  "prompts": {
+    "A-C": "cddf2f182106cee68d1f7cd7b1acc309bdfe2b2aa44ca197f6b11117dc0e4519",
+    "A-Rust": "37ae02fc8ff46c430c7b4cfb4f7d13e4e427b2cb36062c4fe0d9ad788b802c46",
+    "B-C": "1f17da5431c267da784af62d6807ef59f43b76ee0d89f9d00f2d98e3c8acb11c",
+    "B-Rust": "f022222af3f2fa50f41498d0a94cf0861c7e15b77c7849ef9d2733181e7513d4"
+  }
+}

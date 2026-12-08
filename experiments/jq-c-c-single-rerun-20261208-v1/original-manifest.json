@@ -1,0 +1,442 @@
+{
+  "round": "jq-c-c-single-rerun-20261208-v1",
+  "conditions": [
+    {
+      "arm": "C",
+      "language": "C",
+      "repeat": "rerun-1",
+      "condition": "C-C-rerun-1"
+    }
+  ],
+  "fixed_order": [
+    "C-C-rerun-1"
+  ],
+  "max_concurrency": 1,
+  "entry": "scripts/run_agent.py",
+  "action_mode": "text",
+  "workflow_mode": "legacy",
+  "A_config": "archive://implementation_pilot/config/agent.qwen.legacy-canonical-500k-v1.yaml",
+  "C_config": "archive://implementation_pilot/config/agent.qwen.legacy-canonical-self-analysis-c-v1.yaml",
+  "A_gate_enabled": false,
+  "C_gate_enabled": false,
+  "C_self_analysis_version": "self-analysis-c-v1",
+  "model": {
+    "provider": "openai",
+    "model": "qwen3.7-plus",
+    "base_url": "https://cn-beijing.maas.qianwenaiapi.com/compatible-mode/v1",
+    "api_mode": "chat_completions",
+    "thinking": "adapter/provider default; no override",
+    "api_key_file_configured": true
+  },
+  "limits": {
+    "max_steps": 0,
+    "command_timeout_seconds": 300,
+    "request_timeout_seconds": 300,
+    "total_runtime_seconds": 3600,
+    "max_total_tokens": null,
+    "max_retries": 2,
+    "retry_backoff_seconds": 1
+  },
+  "agent": {
+    "max_consecutive_format_errors": 2,
+    "output_token_limit": 8192
+  },
+  "task": {
+    "instance_id": "jqlang__jq-2919",
+    "image_id": "sha256:dbb14ac3545865d60af66cdd5bc48a76353b021135794f5203418819a3bceb39",
+    "base_commit": "7f547827e47b5ade563a293329deb4226496d72f",
+    "execution_ready": true,
+    "workspace_baseline": {
+      "status": " M modules/oniguruma\n",
+      "full_diff_sha256": "95614532f2c8263c79bfffe3ba858a4d0ec96fa7a5efb56d5da0da9b86d856f1",
+      "evidence": "runs/ten-task-readiness-20261202/jqlang__jq-2919",
+      "submodule_sha256": "ff2d1b96bb12272cb32fc1db1d94f188b8847e4b9d32f7cbbf5a28779efe0817"
+    }
+  },
+  "language_rule": "task-behavior-base-reuse-v1",
+  "framework": {
+    "name": "mini-swe-agent",
+    "version": "2.4.6",
+    "commit": "a83fcae82d2a08f0ee0c688f9d137b3566c097f8"
+  },
+  "rendered_initial_message_identities": {
+    "C-C-rerun-1": {
+      "messages_sha256": "d19a064542d1e451b75142c8e967ea73f0be9db3fe3917bc4ac385ab6271a934"
+    }
+  },
+  "files": [
+    {
+      "path": "archive://implementation_pilot/scripts/agent_text_actions.py",
+      "size": 2855,
+      "sha256": "893def66b006a3c47be34bdb5caf35bd73135dc6943240af2d2407cc75317c1c",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/text_action_fence_fix_v1/protocol.md",
+      "size": 2113,
+      "sha256": "65bce058870748027a994581fcfa2eae52b54a1f39bcdb734c8fdd827190ed8d",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/agent_runtime_policy.py",
+      "size": 3751,
+      "sha256": "ff761210ca18743ac3ac86dc36b454fb606e0717e3b10f1da2249b38811dbb48",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/config/runtime-policy.jq-ac-unlimited-v1.yaml",
+      "size": 193,
+      "sha256": "bf94ce75d7800a0c33d4de05c9aeecee8ae8b23d96fecb76ec0bb7bb244cc276",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/run_agent.py",
+      "size": 45023,
+      "sha256": "3bb4ce45e9b007957da7db7fed091a55ce8911606cb52b4537394c934ff3cf75",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/agent_self_analysis.py",
+      "size": 15961,
+      "sha256": "2f31de29ae8a0308bbb5bdebbf25736fe5b5861c29058ae2cbc51372d88a7fe1",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/agent_models.py",
+      "size": 16366,
+      "sha256": "edebba75952087d2b1bbe0a2b00864fc5b142c052f64a49a369491df2dee69af",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/agent_environment.py",
+      "size": 6987,
+      "sha256": "b0d0f60d45a9ccfd1e2a57cdc6fd644f69de7a4e45fa8c66010b09d72b72d0f2",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/agent_deadline.py",
+      "size": 800,
+      "sha256": "fd8efea147278663e4c4d09020ae32d68fc9e9ce2b79c367ed47d73119b98007",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/workspace_runner.py",
+      "size": 30693,
+      "sha256": "704574017ec0f543dfddbc5a73cac263803fb857c1b185c9c322e74a959d4c0f",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/run_baselines.py",
+      "size": 15032,
+      "sha256": "2afa08dfd1b124101b6bb1480d82ee5324d27cae2c13c3aa7a4320cda9845ca0",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/agent_workflow.py",
+      "size": 13320,
+      "sha256": "a0d36dcc08d8b51f99c9f64ae9d81527ac40054eb17ea438b5a98d0c0b6dacad",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/submission_language_gate.py",
+      "size": 7549,
+      "sha256": "cbe71ed035e57fdd197ff271b05ed99007f74132be05d115904eb2549f6e6e0f",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/config/agent.qwen.legacy-canonical-500k-v1.yaml",
+      "size": 605,
+      "sha256": "b8bc33747eaae307b65d98e86d6c4a0215d334a60060e706084ba5bb364cb2fe",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/config/agent.qwen.legacy-canonical-self-analysis-c-v1.yaml",
+      "size": 655,
+      "sha256": "cd770a2e36e1d0e588c67cdbeabdaa4a044ae274447ee8068a98dbfe5cbc1b4f",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/config/tasks.json",
+      "size": 33781,
+      "sha256": "46e18a14dba799b5da0ef7b98e8501dcfe45cb31ab0468898947792956639ac8",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/config/experiment_images.json",
+      "size": 10318,
+      "sha256": "3d56a7af41d7ce2aba06d80fa3d16cec765c9b00ec645fd5bf3ef77eed3c06c7",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/config/mini-swe-agent-v2.4.6.lock.txt",
+      "size": 1475,
+      "sha256": "fce24aa696c3c5dfa2b133aa12c35d822a1e3aaee9f2ee7bac1363f782db3ed0",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/self_analysis_workflow_c_v1/protocol.md",
+      "size": 4562,
+      "sha256": "45f274e952d108381ac63db1bb50b40ef7758e09c982d3bac521f1d486c399e1",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/self_analysis_workflow_c_v1/identity_and_diff.md",
+      "size": 2385,
+      "sha256": "15a5bec61e0966ecff691ca7f64a9544497904b838f7b1d439889e94d4b65fa0",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/self_analysis_workflow_c_v1/production_changes.patch",
+      "size": 47758,
+      "sha256": "4483056113e91f1d3330a4bb7c65592eb5aa83520604908365ea69400fa264b2",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/language_boundary_and_export_review_v1/language_boundary.md",
+      "size": 2404,
+      "sha256": "81fea8da4ff689fba7f14316e3da8e6fb5aafe962ee032423663e0cfd8e98c67",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/jq-language-completion-emphasis-20261204-v1/language_and_self_check_review.md",
+      "size": 3558,
+      "sha256": "1d1245829ced6e64d210882b50c8d0f841bb10f82afff6e5320ffb4edefe2d44",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/ten-task-preparation-20261202/baseline_acceptance.json",
+      "size": 109708,
+      "sha256": "50d01062567343b8eebd5fe06f0307e822aeec1bb0393f229f4aa9970e819a22",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/ten-task-readiness-20261202/export-v2-jqlang__jq-2919/jqlang__jq-2919/initial-workspace.json",
+      "size": 463,
+      "sha256": "fef9f57358d9b2dde3f799c3f22df342d2ea3ff87ff094f65a426911c1651e50",
+      "scope": "pilot_source_or_prior_evidence"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/problem_statement.md",
+      "size": 1447,
+      "sha256": "93cd68e27a3147a0b52eb7e12985f61ad78c0424ab4af9686bc309c6adf51b1f",
+      "scope": "task_or_evaluation_input"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/test.patch",
+      "size": 581,
+      "sha256": "1afca9c7dfc0bf8d9be65fe7a899fc872c95211ae1969346a41ae6021136bb3a",
+      "scope": "task_or_evaluation_input"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/eval_script.sh",
+      "size": 1165,
+      "sha256": "06dced07a6e7be9222d1c20e6c76bf15734d18d201614e2bc5d90674c54b21dd",
+      "scope": "task_or_evaluation_input"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/task_record.json",
+      "size": 8829,
+      "sha256": "04ede2b515f13bc847a8e039aa41219d279eeab05777fa74358c28104a0b5f91",
+      "scope": "task_or_evaluation_input"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/gold.patch",
+      "size": 2604,
+      "sha256": "03b9a1520f9ed85585e26a1913ff1ad1d9a1e6c207e4fea6112d11ed2d156f54",
+      "scope": "researcher_or_evaluator_identity_only"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/text_action_fence_fix_v1/identity.json",
+      "size": 1017,
+      "sha256": "43f4157ce03c1c6d7c52695086aad0f9c4fd832babd2624d515e41e495791554",
+      "scope": "identity"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/jq-ac-runtime-unlimited-20261207-v1/results.csv",
+      "size": 4093,
+      "sha256": "189fd259e39807c8cc4a980e96f0e4ee8c10e5dfa78f13766a7a2b8e0b5daa6c",
+      "scope": "identity"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/jq-ac-runtime-unlimited-20261207-v1/language_review.md",
+      "size": 2797,
+      "sha256": "12991dc3ce2ad216a33303dbd61de9dd5a6265dc03aae21a1c2d7351fef60057",
+      "scope": "identity"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/jq-ac-runtime-unlimited-20261207-v1/manifest.json",
+      "size": 14034,
+      "sha256": "2f75a6d825f7db128ebbf236deb1eb5ee751208664d0ac7cf343a99a09ab2c78",
+      "scope": "identity"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/jq-ac-runtime-unlimited-20261207-v1/prompts.json",
+      "size": 62686,
+      "sha256": "7240b8a2b5f6efeeb83a81439ca593c6095681fbe6b8780bd834e83c8a2ceae6",
+      "scope": "identity"
+    },
+    {
+      "path": "archive://implementation_pilot/config/agent.qwen.explicit-design-state-v1.yaml",
+      "size": 518,
+      "sha256": "f3a1cec36a795c04ea6cc25ce4b20da96242bc95a75ed4372dd956a05871f399"
+    },
+    {
+      "path": "archive://implementation_pilot/scripts/check_design_state_fixtures.py",
+      "size": 8624,
+      "sha256": "131430f725fa33328d15c0d9a836b55d53b5fe41c591fa381343a013b73dcb5d"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/jq-workflow-ab-design-fix-20261204-v1/conclusion.md",
+      "size": 3844,
+      "sha256": "c0cab3c5023b52ce251563f70b9e2a1bc309e033ac2d465fc51ff016bfede94b"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/jq-workflow-ab-design-fix-20261204-v1/validator.diff",
+      "size": 832,
+      "sha256": "30b16521a8dd3b5a9bb8bd498c29351a0b5f13d8a028e8ed2f3c79614a34f7e6"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/jq-b-aligned-20261208-v1/prompts.json",
+      "size": 75169,
+      "sha256": "d545eb015ff44ef13f4233c08200b3504dd3239e3b8e498ad61cc9f02901742e"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/jq-b-aligned-20261208-v1/offline_b.py",
+      "size": 1101,
+      "sha256": "a97e19f2071c75aa23ffd9c0afb52f7b33484d7e0065f39d90a1bd9c13f71a38"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/jq-b-aligned-20261208-v1/offline-b-final.log",
+      "size": 289,
+      "sha256": "045e6a5a745bf32c5d9e6d198e4b2c46c33993fb3e7e31ddabe373815fdf664f"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/jq-b-aligned-20261208-v1/design-fixture-retry.log",
+      "size": 254,
+      "sha256": "6fe8a83180daea8c4fb9679accceeb3664f48b5fd08eaea4f3d33f0dbbabd308"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/jq-b-aligned-20261208-v1/fence-fixture.log",
+      "size": 2951,
+      "sha256": "d610fc52c615d218f30bd4bae215f002dd86ffec4cdafa38dda48713411bfcf1"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/jq-b-aligned-20261208-v1/runtime-after-wiring.log",
+      "size": 2919,
+      "sha256": "690362bb512f1a24e509f70dbe586ba9c117d2c95a4c2dde048dc340533f1c26"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/jq-b-aligned-20261208-v1/wiring_note.md",
+      "size": 573,
+      "sha256": "997e97f34a532ed2b32f31af5e765044793f9b868a75d2aefb38f1ac76b96ae5"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/jq-b-aligned-20261208-v1/production.diff",
+      "size": 2036,
+      "sha256": "474ad715bd6e371abc33be820e447f6080d3852d45ffb4b21522d46fbf22ed32"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/jq-ac-fence-fixed-20261208-v1/prompts.json",
+      "size": 67542,
+      "sha256": "afb0c8c32f2ef5970396c20402aab692a9cf80d822fdd02fd5c0caea64bc93c1"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/jq-ac-fence-fixed-20261208-v1/results.csv",
+      "size": 3952,
+      "sha256": "89d642dd8697f5b6d86dfc9a8119673e37efccf333f842b098b779ff5332bf8a"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/jq-ac-fence-fixed-20261208-v1/language_review.md",
+      "size": 3302,
+      "sha256": "43411199540eeaf7c8717db6f2a4057c37b1d9fbe14e15786a8c00cdfb503611"
+    },
+    {
+      "path": "archive://implementation_pilot/analysis/jq-ac-fence-fixed-20261208-v1/analysis_quality_review.md",
+      "size": 2232,
+      "sha256": "43a0ef3e05d0bd835dd1a818f5f564224e63ae44f1e138200f00b2ec7c4b674c"
+    },
+    {
+      "path": "archive://implementation_pilot/runs/jq-ac-fence-fixed-20261208-v1/C-C-2/jqlang__jq-2919/agent_result.json",
+      "size": 90091,
+      "sha256": "1cd31653f71320971dbaae2dea5cc010651ffd38289dd31d767dfa5f95b9faa8"
+    }
+  ],
+  "gold_policy": "Gold hash is frozen for researcher/evaluator identity only; never provided to Agent or C control file",
+  "freeze_scope": "Source/config/task/evaluation identity and rendered messages; dynamic run outputs excluded",
+  "runtime_policy": {
+    "path": "archive://implementation_pilot/config/runtime-policy.jq-ac-unlimited-v1.yaml",
+    "sha256": "bf94ce75d7800a0c33d4de05c9aeecee8ae8b23d96fecb76ec0bb7bb244cc276",
+    "token_limit_enabled": false,
+    "stagnation_mode": "record_only",
+    "threshold": 10
+  },
+  "text_action_protocol": {
+    "parser_version": "text-action-fence-v1",
+    "prompt_versions": {
+      "PROMPT_VERSION": "0.6.1-legacy-canonical-fence-v1",
+      "LANGUAGE_PROMPT_VERSION": "0.6.1-legacy-emphasis-delivery-fence-v1",
+      "SELF_ANALYSIS_PROMPT_VERSION": "0.8.1-self-analysis-c-fence-v1"
+    },
+    "system_utf8_sha256": "8b730421d69bf845785c6c265d0683c0e022e01a903450bc81d4f78d68af35d0",
+    "source_sha256": {
+      "scripts/run_agent.py": "3bb4ce45e9b007957da7db7fed091a55ce8911606cb52b4537394c934ff3cf75",
+      "scripts/agent_models.py": "edebba75952087d2b1bbe0a2b00864fc5b142c052f64a49a369491df2dee69af",
+      "scripts/agent_text_actions.py": "893def66b006a3c47be34bdb5caf35bd73135dc6943240af2d2407cc75317c1c",
+      "scripts/check_text_action_fences.py": "2c3b2b8f02016de766dc4f132aaf53dd094ba0836f800b9c833e515b722ae2b0",
+      "scripts/check_self_analysis_c_fixtures.py": "21d26b2a3e0aad9b5194fc3d1c83579f28cd3b95e91ceab8fbdf20feb7434164"
+    },
+    "unchanged_task_language_C_environment_templates": true,
+    "original_A_C_yaml_unchanged": true
+  },
+  "scheduler_files": [
+    {
+      "path": "archive://implementation_pilot/runs/jq-c-c-single-rerun-20261208-v1/driver.py",
+      "sha256": "8f6adac81f8f7db5791a42ddcfc2114513f9e7ec65610a8bd95495d7e4763e01"
+    }
+  ],
+  "B_config": "archive://implementation_pilot/config/agent.qwen.explicit-design-state-v1.yaml",
+  "B_gate_enabled": false,
+  "B_self_analysis_enabled": false,
+  "effective_runtime_policy": {
+    "version": "jq-ac-runtime-unlimited-v1",
+    "path": "archive://implementation_pilot/config/runtime-policy.jq-ac-unlimited-v1.yaml",
+    "sha256": "bf94ce75d7800a0c33d4de05c9aeecee8ae8b23d96fecb76ec0bb7bb244cc276",
+    "original_config_path": "archive://implementation_pilot/config/agent.qwen.legacy-canonical-self-analysis-c-v1.yaml",
+    "original_config_sha256": "cd770a2e36e1d0e588c67cdbeabdaa4a044ae274447ee8068a98dbfe5cbc1b4f",
+    "token_limit_enabled": false,
+    "effective_limits": {
+      "max_steps": 0,
+      "command_timeout_seconds": 300,
+      "request_timeout_seconds": 300,
+      "total_runtime_seconds": 3600,
+      "max_total_tokens": null,
+      "max_retries": 2,
+      "retry_backoff_seconds": 1
+    },
+    "overrides": {
+      "max_total_tokens": {
+        "before": 500000,
+        "after": null,
+        "source": "archive://implementation_pilot/config/runtime-policy.jq-ac-unlimited-v1.yaml"
+      },
+      "max_steps": {
+        "before": 0,
+        "after": 0,
+        "source": "archive://implementation_pilot/config/runtime-policy.jq-ac-unlimited-v1.yaml"
+      },
+      "total_runtime_seconds": {
+        "before": 3600,
+        "after": 3600,
+        "source": "archive://implementation_pilot/config/runtime-policy.jq-ac-unlimited-v1.yaml"
+      }
+    },
+    "stagnation": {
+      "version": "identical-action-observer-v1",
+      "mode": "record_only",
+      "threshold": 10
+    }
+  },
+  "comparison_label": "共同技术设置对齐、分批执行的ABC探索性比较；不是同期随机三组实验。",
+  "rerun_of": "jq-ac-fence-fixed-20261208-v1/C-C-2",
+  "original_statistics_unchanged": true
+}

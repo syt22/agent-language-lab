@@ -1,0 +1,4 @@
+ARG BASE_IMAGE
+FROM ${BASE_IMAGE}
+LABEL org.swe-b-m.implementation-pilot.task="google__gson-2024"
+COPY cache/ /root/.m2/repository/

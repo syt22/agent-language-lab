@@ -1,0 +1,50 @@
+dataset_file: /path/to/private-data
+selected_tasks_file: /path/to/private-data
+readiness_tasks_file: /path/to/private-data
+collection_run_dir: /path/to/private-data
+materials_root: /path/to/private-data
+project_dir: /path/to/private-data
+analysis:
+  concurrency: 1
+  request_timeout_seconds: 900
+  max_retries: 2
+  max_rounds: 4
+  max_tool_calls: 12
+  max_input_characters: 180000 # legacy fallback
+  max_evidence_characters: 180000
+  max_request_characters: 260000
+  max_output_tokens: 3500
+  maximum_repairs: 1
+  tree_max_depth: 5
+  tree_max_entries: 10000
+  excluded_directories: [node_modules, vendor, .git, build, dist, target, generated]
+  language_extensions:
+    .py: Python
+    .pyi: Python
+    .js: JavaScript
+    .jsx: JavaScript/JSX
+    .ts: TypeScript
+    .tsx: TypeScript/TSX
+    .go: Go
+    .rs: Rust
+    .java: Java
+    .kt: Kotlin
+    .c: C
+    .h: C/C++ header
+    .cc: C++
+    .cpp: C++
+    .rb: Ruby
+    .php: PHP
+    .cs: C#
+    .swift: Swift
+    .sh: Shell
+    .sql: SQL
+provider:
+  name: ""
+  base_url: ""
+  api_mode: ""
+  model: ""
+  api_key_file: ""
+  request_timeout_seconds: 900
+  max_retries: 2
+  max_output_tokens: 3500

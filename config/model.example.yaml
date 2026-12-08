@@ -1,0 +1,6 @@
+provider: ""
+base_url: ""
+api_mode: ""
+model: ""
+api_key_env: "LAB_API_KEY"
+api_key_file: ""

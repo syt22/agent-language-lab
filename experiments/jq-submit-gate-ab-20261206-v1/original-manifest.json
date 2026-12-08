@@ -1,0 +1,225 @@
+{
+  "round": "jq-submit-gate-ab-20261206-v1",
+  "task": "jqlang__jq-2919",
+  "image_id": "sha256:dbb14ac3545865d60af66cdd5bc48a76353b021135794f5203418819a3bceb39",
+  "base_commit": "7f547827e47b5ade563a293329deb4226496d72f",
+  "A_config_sha256": "d0a8dc048414e194a0b4b1b561c00db329443ebe7490b3a49e8fb593aa3486d6",
+  "B_config_sha256": "8c669661bf83ee261e6bc4ca010e9c14db3857c8146b53b87e110e82acba5dee",
+  "gate_rule": "jq-source-evidence-v1",
+  "conditions": [
+    {
+      "arm": "A",
+      "language": "C",
+      "repeat": 1
+    },
+    {
+      "arm": "B",
+      "language": "C",
+      "repeat": 1
+    },
+    {
+      "arm": "B",
+      "language": "Rust",
+      "repeat": 1
+    },
+    {
+      "arm": "A",
+      "language": "Rust",
+      "repeat": 1
+    },
+    {
+      "arm": "B",
+      "language": "C",
+      "repeat": 2
+    },
+    {
+      "arm": "A",
+      "language": "C",
+      "repeat": 2
+    },
+    {
+      "arm": "A",
+      "language": "Rust",
+      "repeat": 2
+    },
+    {
+      "arm": "B",
+      "language": "Rust",
+      "repeat": 2
+    }
+  ],
+  "order": [
+    "A-C-1",
+    "B-C-1",
+    "B-Rust-1",
+    "A-Rust-1",
+    "B-C-2",
+    "A-C-2",
+    "A-Rust-2",
+    "B-Rust-2"
+  ],
+  "message_preview_hashes": {
+    "A-C": "ec60cbe84664aaf996834883dd945fb03130a306575a3c3cbbd8868fc1eb8d97",
+    "A-Rust": "be1da88e87c421635fc39c3761a1da47564d9d6fe315c0a1bdc2149752bd29af",
+    "B-C": "fa7532b2d461bac797d1d7718b06f71a96bef42c40829d2b8bdae384d438d8ae",
+    "B-Rust": "c154320e164fa6c7bc1f286100ab6ba65175178222ad161c85f88468495e96c2"
+  },
+  "message_hash_note": "canonical rendered preview from production template; request snapshots saved separately at runtime; not HTTP body hashes",
+  "files": [
+    {
+      "path": "scripts/run_agent.py",
+      "size": 36984,
+      "sha256": "c94895fe1da4ea02d99bc27421769d98d7f413f2d744a770bac56c064ce68121"
+    },
+    {
+      "path": "scripts/agent_models.py",
+      "size": 15031,
+      "sha256": "ade52cbc505ccdca59864291394026a75f0c44fe6d5a5d2b327e5fba95fcac91"
+    },
+    {
+      "path": "scripts/agent_environment.py",
+      "size": 6987,
+      "sha256": "b0d0f60d45a9ccfd1e2a57cdc6fd644f69de7a4e45fa8c66010b09d72b72d0f2"
+    },
+    {
+      "path": "scripts/agent_deadline.py",
+      "size": 800,
+      "sha256": "fd8efea147278663e4c4d09020ae32d68fc9e9ce2b79c367ed47d73119b98007"
+    },
+    {
+      "path": "scripts/workspace_runner.py",
+      "size": 30693,
+      "sha256": "704574017ec0f543dfddbc5a73cac263803fb857c1b185c9c322e74a959d4c0f"
+    },
+    {
+      "path": "scripts/run_baselines.py",
+      "size": 15032,
+      "sha256": "2afa08dfd1b124101b6bb1480d82ee5324d27cae2c13c3aa7a4320cda9845ca0"
+    },
+    {
+      "path": "scripts/agent_workflow.py",
+      "size": 13320,
+      "sha256": "a0d36dcc08d8b51f99c9f64ae9d81527ac40054eb17ea438b5a98d0c0b6dacad"
+    },
+    {
+      "path": "scripts/submission_language_gate.py",
+      "size": 7549,
+      "sha256": "cbe71ed035e57fdd197ff271b05ed99007f74132be05d115904eb2549f6e6e0f"
+    },
+    {
+      "path": "config/experiment_images.json",
+      "size": 10318,
+      "sha256": "3d56a7af41d7ce2aba06d80fa3d16cec765c9b00ec645fd5bf3ef77eed3c06c7"
+    },
+    {
+      "path": "config/tasks.json",
+      "size": 33781,
+      "sha256": "46e18a14dba799b5da0ef7b98e8501dcfe45cb31ab0468898947792956639ac8"
+    },
+    {
+      "path": "config/mini-swe-agent-v2.4.6.lock.txt",
+      "size": 1475,
+      "sha256": "fce24aa696c3c5dfa2b133aa12c35d822a1e3aaee9f2ee7bac1363f782db3ed0"
+    },
+    {
+      "path": "config/agent.qwen.legacy-canonical-jq-gate-ab-A-v1.yaml",
+      "size": 565,
+      "sha256": "d0a8dc048414e194a0b4b1b561c00db329443ebe7490b3a49e8fb593aa3486d6"
+    },
+    {
+      "path": "config/agent.qwen.legacy-canonical-jq-gate-ab-B-v1.yaml",
+      "size": 753,
+      "sha256": "8c669661bf83ee261e6bc4ca010e9c14db3857c8146b53b87e110e82acba5dee"
+    },
+    {
+      "path": "analysis/language_boundary_and_export_review_v1/language_boundary.md",
+      "size": 2404,
+      "sha256": "81fea8da4ff689fba7f14316e3da8e6fb5aafe962ee032423663e0cfd8e98c67"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/problem_statement.md",
+      "size": 1447,
+      "sha256": "93cd68e27a3147a0b52eb7e12985f61ad78c0424ab4af9686bc309c6adf51b1f"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/gold.patch",
+      "size": 2604,
+      "sha256": "03b9a1520f9ed85585e26a1913ff1ad1d9a1e6c207e4fea6112d11ed2d156f54"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/test.patch",
+      "size": 581,
+      "sha256": "1afca9c7dfc0bf8d9be65fe7a899fc872c95211ae1969346a41ae6021136bb3a"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/eval_script.sh",
+      "size": 1165,
+      "sha256": "06dced07a6e7be9222d1c20e6c76bf15734d18d201614e2bc5d90674c54b21dd"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/task_record.json",
+      "size": 8829,
+      "sha256": "04ede2b515f13bc847a8e039aa41219d279eeab05777fa74358c28104a0b5f91"
+    },
+    {
+      "path": "archive://research-source/multilang_feasibility/runs/tools-v020-revalidation-20261201/cases/jqlang__jq-2919/analysis_result.json",
+      "size": 13439,
+      "sha256": "938cf5799088f03951ab48e7a7324a55264f1c0adff59d216fd641d0995d0bfe"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/test.patch",
+      "size": 581,
+      "sha256": "1afca9c7dfc0bf8d9be65fe7a899fc872c95211ae1969346a41ae6021136bb3a"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/eval_script.sh",
+      "size": 1165,
+      "sha256": "06dced07a6e7be9222d1c20e6c76bf15734d18d201614e2bc5d90674c54b21dd"
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/task_record.json",
+      "size": 8829,
+      "sha256": "04ede2b515f13bc847a8e039aa41219d279eeab05777fa74358c28104a0b5f91"
+    }
+  ],
+  "budgets": {
+    "max_steps": 0,
+    "command_timeout_seconds": 300,
+    "request_timeout_seconds": 300,
+    "total_runtime_seconds": 3600,
+    "max_total_tokens": 500000,
+    "max_retries": 2,
+    "retry_backoff_seconds": 1
+  },
+  "agent": {
+    "max_consecutive_format_errors": 2,
+    "output_token_limit": 8192
+  },
+  "workflow": {
+    "mode": "legacy"
+  },
+  "model": {
+    "provider": "openai",
+    "base_url": "https://cn-beijing.maas.qianwenaiapi.com/compatible-mode/v1",
+    "api_mode": "chat_completions",
+    "model": "qwen3.7-plus"
+  },
+  "checks_before_launch": {
+    "modes": {
+      "A": {
+        "enabled": false
+      },
+      "B": {
+        "enabled": true,
+        "rule_version": "jq-source-evidence-v1",
+        "supported_task": "jqlang__jq-2919",
+        "supported_languages": [
+          "C",
+          "Rust"
+        ]
+      }
+    },
+    "language_pairs_symmetric": true,
+    "AB_prompt_diff_only_gate_notice": true
+  }
+}

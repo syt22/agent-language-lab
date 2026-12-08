@@ -1,0 +1,15 @@
+{
+  "prompt_constants_byte_values_equal": [
+    "SYSTEM",
+    "INSTANCE",
+    "LANGUAGE_PREFIX",
+    "LANGUAGE_SELF_CHECK",
+    "LANGUAGE_TEMPLATE",
+    "SELF_ANALYSIS_PROMPT",
+    "TASK_ENVIRONMENTS"
+  ],
+  "upstream_commit": "a83fcae82d2a08f0ee0c688f9d137b3566c097f8",
+  "vendor_python_changes": [],
+  "original_sources_unchanged": true,
+  "source_count": 447
+}

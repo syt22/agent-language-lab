@@ -1,0 +1,167 @@
+{
+  "schema_version": "ten-task-v1",
+  "tasks_file_sha256": "46e18a14dba799b5da0ef7b98e8501dcfe45cb31ab0468898947792956639ac8",
+  "count": 20,
+  "conditions": [
+    {
+      "condition_id": "caddyserver__caddy-6051--go",
+      "instance_id": "caddyserver__caddy-6051",
+      "implementation_language": "Go",
+      "native_language": "Go",
+      "domain": "os_infrastructure",
+      "base_commit": "4181c79a8130a59c40c76437e15265452422ccb1"
+    },
+    {
+      "condition_id": "caddyserver__caddy-6051--c",
+      "instance_id": "caddyserver__caddy-6051",
+      "implementation_language": "C",
+      "native_language": "Go",
+      "domain": "os_infrastructure",
+      "base_commit": "4181c79a8130a59c40c76437e15265452422ccb1"
+    },
+    {
+      "condition_id": "uutils__coreutils-6377--rust",
+      "instance_id": "uutils__coreutils-6377",
+      "implementation_language": "Rust",
+      "native_language": "Rust",
+      "domain": "os_infrastructure",
+      "base_commit": "e2aa2c74408d46da900cad4a0b764c8760a300ff"
+    },
+    {
+      "condition_id": "uutils__coreutils-6377--c",
+      "instance_id": "uutils__coreutils-6377",
+      "implementation_language": "C",
+      "native_language": "Rust",
+      "domain": "os_infrastructure",
+      "base_commit": "e2aa2c74408d46da900cad4a0b764c8760a300ff"
+    },
+    {
+      "condition_id": "google__gson-2024--java",
+      "instance_id": "google__gson-2024",
+      "implementation_language": "Java",
+      "native_language": "Java",
+      "domain": "other",
+      "base_commit": "16b42ff5805074126c2e5484450c182773e408a2"
+    },
+    {
+      "condition_id": "google__gson-2024--kotlin",
+      "instance_id": "google__gson-2024",
+      "implementation_language": "Kotlin",
+      "native_language": "Java",
+      "domain": "other",
+      "base_commit": "16b42ff5805074126c2e5484450c182773e408a2"
+    },
+    {
+      "condition_id": "axios__axios-5316--javascript",
+      "instance_id": "axios__axios-5316",
+      "implementation_language": "JavaScript",
+      "native_language": "JavaScript",
+      "domain": "os_infrastructure",
+      "base_commit": "65e8d1e28ce829f47a837e45129730e541950d3c"
+    },
+    {
+      "condition_id": "axios__axios-5316--typescript",
+      "instance_id": "axios__axios-5316",
+      "implementation_language": "TypeScript",
+      "native_language": "JavaScript",
+      "domain": "os_infrastructure",
+      "base_commit": "65e8d1e28ce829f47a837e45129730e541950d3c"
+    },
+    {
+      "condition_id": "fluent__fluentd-3641--ruby",
+      "instance_id": "fluent__fluentd-3641",
+      "implementation_language": "Ruby",
+      "native_language": "Ruby",
+      "domain": "os_infrastructure",
+      "base_commit": "296f02180749bee4c22605474cd95194b04012d8"
+    },
+    {
+      "condition_id": "fluent__fluentd-3641--c",
+      "instance_id": "fluent__fluentd-3641",
+      "implementation_language": "C",
+      "native_language": "Ruby",
+      "domain": "os_infrastructure",
+      "base_commit": "296f02180749bee4c22605474cd95194b04012d8"
+    },
+    {
+      "condition_id": "jqlang__jq-2919--c",
+      "instance_id": "jqlang__jq-2919",
+      "implementation_language": "C",
+      "native_language": "C",
+      "domain": "os_infrastructure",
+      "base_commit": "7f547827e47b5ade563a293329deb4226496d72f"
+    },
+    {
+      "condition_id": "jqlang__jq-2919--rust",
+      "instance_id": "jqlang__jq-2919",
+      "implementation_language": "Rust",
+      "native_language": "C",
+      "domain": "os_infrastructure",
+      "base_commit": "7f547827e47b5ade563a293329deb4226496d72f"
+    },
+    {
+      "condition_id": "sharkdp__bat-1892--rust",
+      "instance_id": "sharkdp__bat-1892",
+      "implementation_language": "Rust",
+      "native_language": "Rust",
+      "domain": "os_infrastructure",
+      "base_commit": "59d4cfb75c1a17a26b2b38956ee08d8c53f04e04"
+    },
+    {
+      "condition_id": "sharkdp__bat-1892--c",
+      "instance_id": "sharkdp__bat-1892",
+      "implementation_language": "C",
+      "native_language": "Rust",
+      "domain": "os_infrastructure",
+      "base_commit": "59d4cfb75c1a17a26b2b38956ee08d8c53f04e04"
+    },
+    {
+      "condition_id": "facebook__docusaurus-9183--typescript",
+      "instance_id": "facebook__docusaurus-9183",
+      "implementation_language": "TypeScript",
+      "native_language": "TypeScript",
+      "domain": "other",
+      "base_commit": "b96004e77ebfb23e7349fa495d2177008186bd42"
+    },
+    {
+      "condition_id": "facebook__docusaurus-9183--javascript",
+      "instance_id": "facebook__docusaurus-9183",
+      "implementation_language": "JavaScript",
+      "native_language": "TypeScript",
+      "domain": "other",
+      "base_commit": "b96004e77ebfb23e7349fa495d2177008186bd42"
+    },
+    {
+      "condition_id": "preactjs__preact-4152--javascript",
+      "instance_id": "preactjs__preact-4152",
+      "implementation_language": "JavaScript",
+      "native_language": "JavaScript",
+      "domain": "other",
+      "base_commit": "9c5a82efcc3dcbd0035c694817a3022d81264687"
+    },
+    {
+      "condition_id": "preactjs__preact-4152--typescript",
+      "instance_id": "preactjs__preact-4152",
+      "implementation_language": "TypeScript",
+      "native_language": "JavaScript",
+      "domain": "other",
+      "base_commit": "9c5a82efcc3dcbd0035c694817a3022d81264687"
+    },
+    {
+      "condition_id": "rubocop__rubocop-13653--ruby",
+      "instance_id": "rubocop__rubocop-13653",
+      "implementation_language": "Ruby",
+      "native_language": "Ruby",
+      "domain": "other",
+      "base_commit": "34beb4adc7d00bf828031783d860441c1aed659a"
+    },
+    {
+      "condition_id": "rubocop__rubocop-13653--python",
+      "instance_id": "rubocop__rubocop-13653",
+      "implementation_language": "Python",
+      "native_language": "Ruby",
+      "domain": "other",
+      "base_commit": "34beb4adc7d00bf828031783d860441c1aed659a"
+    }
+  ]
+}

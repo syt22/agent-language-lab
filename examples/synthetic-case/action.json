@@ -1,0 +1,5 @@
+{
+  "command": "printf \"marker\\n\" > marker.txt",
+  "source": "response.json",
+  "synthetic": true
+}

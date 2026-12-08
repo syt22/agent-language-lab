@@ -1,0 +1,18 @@
+provider: "deepseek"
+base_url: "https://api.deepseek.com"
+api_mode: "chat_completions"
+model: "deepseek-v4-pro"
+api_key_env: "LAB_API_KEY"
+api_key_file: ""
+
+limits:
+  max_steps: 40
+  command_timeout_seconds: 300
+  total_runtime_seconds: 3600
+  max_total_tokens: 200000
+  max_retries: 2
+  retry_backoff_seconds: 1
+
+agent:
+  max_consecutive_format_errors: 2
+  output_token_limit: 8192

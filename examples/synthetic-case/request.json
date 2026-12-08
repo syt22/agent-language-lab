@@ -1,0 +1,13 @@
+{
+  "kind": "synthetic, no model called",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Return one mswea_bash_command action."
+    },
+    {
+      "role": "user",
+      "content": "Write an unrelated marker file."
+    }
+  ]
+}

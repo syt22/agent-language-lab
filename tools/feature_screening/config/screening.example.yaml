@@ -1,0 +1,21 @@
+input_file: /path/to/private-data
+runs_dir: /path/to/private-data
+provider:
+  name: custom
+  base_url: https://example.com/v1
+  api_mode: responses
+  model: gpt-6.2-sol
+  api_key_file: /path/to/credentials
+  timeout_seconds: 900
+  max_retries: 2
+  max_output_tokens: 2500
+execution:
+  concurrency: 1
+  start_index: 0
+  limit: null
+  resume: true
+  repair_invalid_json: true
+  maximum_repairs: 1
+context:
+  max_input_characters: 300000
+  chunk_characters: 50000

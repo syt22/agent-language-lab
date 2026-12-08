@@ -1,0 +1,15 @@
+dataset_file: /path/to/private-data
+raw_file: /path/to/private-data
+candidate_csv: /path/to/private-data
+review_csv: /path/to/private-data
+project_dir: /path/to/private-data
+selection_count: 40
+collection:
+  mode: image # image, git, auto
+  network_enabled: false
+  timeout_seconds: 900
+  concurrency: 1
+  disk_budget_gb: 100
+  tree_max_depth: 5
+  tree_max_entries: 10000
+  source_url_template: https://github.com/{repo}.git

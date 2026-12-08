@@ -1,0 +1,282 @@
+{
+  "version": "four-task-v1",
+  "parent": "ten-task-v1",
+  "tasks": [
+    {
+      "instance_id": "uutils__coreutils-6377",
+      "repo": "uutils/coreutils",
+      "base_commit": "e2aa2c74408d46da900cad4a0b764c8760a300ff",
+      "image_ref": "swebench/sweb.eval.x86_64.uutils_1776_coreutils-6377:latest",
+      "image_id": "sha256:18310e26035321dc834aef3ceb334671204c51a3d221cc41e483d885523ad630",
+      "image_digest": "swebench/sweb.eval.x86_64.uutils_1776_coreutils-6377@sha256:18310e26035321dc834aef3ceb334671204c51a3d221cc41e483d885523ad630",
+      "container_repository_path": "/testbed",
+      "original_language": "Rust",
+      "candidate_languages": [
+        "Rust",
+        "C"
+      ],
+      "task_material_dir": "uutils__coreutils-6377",
+      "sources": {
+        "problem_statement": {
+          "path": "uutils__coreutils-6377/problem_statement/problem_statement.md",
+          "sha256": "6665620b3685bb37274231f9521a63b08c73992c6b781df5c16f6dd5dd45f2c5"
+        },
+        "gold_patch": {
+          "path": "uutils__coreutils-6377/gold_patch/gold.patch",
+          "sha256": "8f6fc2ae48564b8b1a8dcf9afe94fb827a8cb6dc1ae7bf0e0ffd2f053034cabe",
+          "audience": "researcher_and_evaluator_only"
+        },
+        "test_patch": {
+          "path": "uutils__coreutils-6377/test_patch/test.patch",
+          "sha256": "0b3014c03871fc53d42abcd9b03774fd797d153b646cb21fc46cc59b0d66cb61",
+          "audience": "researcher_and_evaluator_only"
+        },
+        "evaluation_script": {
+          "path": "uutils__coreutils-6377/evaluation_script/eval_script.sh",
+          "sha256": "ec26136096eb73c8229a70e33ea83ef7bd171efb6efcffa56553bbd7d38bd8ee",
+          "audience": "evaluator_only"
+        },
+        "test_lists": {
+          "path": "uutils__coreutils-6377/test_lists/task_record.json",
+          "sha256": "6ef863a041deefb52e6586edfe863917f85d6cf3c005af34e12504b0c2d6c0b9",
+          "fields": [
+            "FAIL_TO_PASS",
+            "PASS_TO_PASS"
+          ],
+          "audience": "researcher_and_evaluator_only"
+        },
+        "base_repository": {
+          "provided_by": "exact local image",
+          "image_id": "sha256:18310e26035321dc834aef3ceb334671204c51a3d221cc41e483d885523ad630",
+          "container_path": "/testbed",
+          "checkout": "Base commit only; agent access must exclude gold/test patches"
+        },
+        "readiness": {
+          "status": "ready_for_analysis",
+          "caveats": "Clean worktree recorded; Base source and image ID verified.",
+          "inspection_result_path": "/data2/shiyutang/SWE-B-M/task_materials/inspections/20261201T000000Z-workspace-diff/cases/uutils__coreutils-6377/inspection_result.json",
+          "inspection_result_sha256": "f7b78c50cb3bf486eda5bdf129fd3937bb5d0cf4de5f38b8a2af3d1a67745ac7"
+        },
+        "analysis": {
+          "path": "uutils__coreutils-6377/analysis/unified_results.jsonl",
+          "source_instance_id": "uutils__coreutils-6377",
+          "audience": "researcher_only",
+          "sha256": "f4986af732e13427a0d0c3681e81501375669d6d891a66a85a7ef9877a79a17d"
+        }
+      },
+      "domain": "os_infrastructure",
+      "dataset_provenance": {
+        "dataset": "SWE-bench/SWE-bench_Multilingual",
+        "revision_display": "846e647",
+        "full_revision": "not recorded; resolve and verify archive hash",
+        "distribution": "metadata only; issue/patch/fixture code excluded pending license review"
+      },
+      "known_limitations": "Fixed local image/cache availability required; language review manual; Base/Gold evidence external."
+    },
+    {
+      "instance_id": "google__gson-2024",
+      "repo": "google/gson",
+      "base_commit": "16b42ff5805074126c2e5484450c182773e408a2",
+      "image_ref": "swebench/sweb.eval.x86_64.google_1776_gson-2024:latest",
+      "image_id": "sha256:57cf39521e6469c11bbfdb66b88c648e5626436ba6ae0aa7d62b3a75a3acef9b",
+      "image_digest": "swebench/sweb.eval.x86_64.google_1776_gson-2024@sha256:57cf39521e6469c11bbfdb66b88c648e5626436ba6ae0aa7d62b3a75a3acef9b",
+      "container_repository_path": "/testbed",
+      "original_language": "Java",
+      "candidate_languages": [
+        "Java",
+        "Kotlin"
+      ],
+      "task_material_dir": "google__gson-2024",
+      "sources": {
+        "problem_statement": {
+          "path": "google__gson-2024/problem_statement/problem_statement.md",
+          "sha256": "7b3a51f7d20d0f976a698f108bb44ea498fc2b3587c6c30cf86c7f7dfbba8b50"
+        },
+        "gold_patch": {
+          "path": "google__gson-2024/gold_patch/gold.patch",
+          "sha256": "49c1cb078bfb3efc733bd9e9e90b2f6a6f9bf31039c47cde8de929230ec0e5bb",
+          "audience": "researcher_and_evaluator_only"
+        },
+        "test_patch": {
+          "path": "google__gson-2024/test_patch/test.patch",
+          "sha256": "fd87a27ae75c93a951fc731884480b6b2abd162509843641a4d660fcae2f530c",
+          "audience": "researcher_and_evaluator_only"
+        },
+        "evaluation_script": {
+          "path": "google__gson-2024/evaluation_script/eval_script.sh",
+          "sha256": "b45d4e582751d24557396b0a663dbebbdda9e831e000177ac09f9baea1a84de4",
+          "audience": "evaluator_only"
+        },
+        "test_lists": {
+          "path": "google__gson-2024/test_lists/task_record.json",
+          "sha256": "2985389223d86ae95941decac858a8139edf1633bdb91b81e47bc51a6de65a12",
+          "fields": [
+            "FAIL_TO_PASS",
+            "PASS_TO_PASS"
+          ],
+          "audience": "researcher_and_evaluator_only"
+        },
+        "base_repository": {
+          "provided_by": "exact local image",
+          "image_id": "sha256:57cf39521e6469c11bbfdb66b88c648e5626436ba6ae0aa7d62b3a75a3acef9b",
+          "container_path": "/testbed",
+          "checkout": "Base commit only; agent access must exclude gold/test patches"
+        },
+        "readiness": {
+          "status": "ready_for_analysis",
+          "caveats": "Clean worktree recorded; Base source and image ID verified.",
+          "inspection_result_path": "/data2/shiyutang/SWE-B-M/task_materials/inspections/20261201T000000Z-workspace-diff/cases/google__gson-2024/inspection_result.json",
+          "inspection_result_sha256": "cc9877b378ac35f86ee0fbc3137c8c1bc4ae52a88ec925f22d17aee246600e3d"
+        },
+        "analysis": {
+          "path": "google__gson-2024/analysis/unified_results.jsonl",
+          "source_instance_id": "google__gson-2024",
+          "audience": "researcher_only",
+          "sha256": "f4986af732e13427a0d0c3681e81501375669d6d891a66a85a7ef9877a79a17d"
+        }
+      },
+      "domain": "other",
+      "dataset_provenance": {
+        "dataset": "SWE-bench/SWE-bench_Multilingual",
+        "revision_display": "846e647",
+        "full_revision": "not recorded; resolve and verify archive hash",
+        "distribution": "metadata only; issue/patch/fixture code excluded pending license review"
+      },
+      "known_limitations": "Fixed local image/cache availability required; language review manual; Base/Gold evidence external."
+    },
+    {
+      "instance_id": "jqlang__jq-2919",
+      "repo": "jqlang/jq",
+      "base_commit": "7f547827e47b5ade563a293329deb4226496d72f",
+      "image_ref": "swebench/sweb.eval.x86_64.jqlang_1776_jq-2919:latest",
+      "image_id": "sha256:d51ae0380271440dab8d0bbecf97043396a3ae9d94f63f351b584e7bf55ce35a",
+      "image_digest": "swebench/sweb.eval.x86_64.jqlang_1776_jq-2919@sha256:d51ae0380271440dab8d0bbecf97043396a3ae9d94f63f351b584e7bf55ce35a",
+      "container_repository_path": "/testbed",
+      "original_language": "C",
+      "candidate_languages": [
+        "C",
+        "Rust"
+      ],
+      "task_material_dir": "jqlang__jq-2919",
+      "sources": {
+        "problem_statement": {
+          "path": "jqlang__jq-2919/problem_statement/problem_statement.md",
+          "sha256": "93cd68e27a3147a0b52eb7e12985f61ad78c0424ab4af9686bc309c6adf51b1f",
+          "audience": "agent"
+        },
+        "gold_patch": {
+          "path": "jqlang__jq-2919/gold_patch/gold.patch",
+          "sha256": "03b9a1520f9ed85585e26a1913ff1ad1d9a1e6c207e4fea6112d11ed2d156f54",
+          "audience": "researcher_and_evaluator_only"
+        },
+        "test_patch": {
+          "path": "jqlang__jq-2919/test_patch/test.patch",
+          "sha256": "1afca9c7dfc0bf8d9be65fe7a899fc872c95211ae1969346a41ae6021136bb3a",
+          "audience": "researcher_and_evaluator_only"
+        },
+        "evaluation_script": {
+          "path": "jqlang__jq-2919/evaluation_script/eval_script.sh",
+          "sha256": "06dced07a6e7be9222d1c20e6c76bf15734d18d201614e2bc5d90674c54b21dd",
+          "audience": "evaluator_only"
+        },
+        "test_lists": {
+          "path": "jqlang__jq-2919/test_lists/task_record.json",
+          "sha256": "04ede2b515f13bc847a8e039aa41219d279eeab05777fa74358c28104a0b5f91",
+          "audience": "researcher_and_evaluator_only"
+        },
+        "base_repository": {
+          "provided_by": "exact local image",
+          "image_id": "sha256:d51ae0380271440dab8d0bbecf97043396a3ae9d94f63f351b584e7bf55ce35a",
+          "container_path": "/testbed",
+          "checkout": "Base; no researcher patches"
+        },
+        "readiness": {
+          "status": "ready_with_caveats",
+          "caveats": "Workspace difference recorded separately from Base source.",
+          "inspection_result_path": "/data2/shiyutang/SWE-B-M/task_materials/inspections/20261201T000000Z-workspace-diff/cases/jqlang__jq-2919/inspection_result.json",
+          "inspection_result_sha256": "4e201a119a96bb55604631ee360a5b1aee6fb876a9e8db595239950023f18939"
+        },
+        "analysis": {
+          "path": "jqlang__jq-2919/analysis/analysis_result.json",
+          "audience": "researcher_only",
+          "sha256": "938cf5799088f03951ab48e7a7324a55264f1c0adff59d216fd641d0995d0bfe"
+        }
+      },
+      "domain": "os_infrastructure",
+      "dataset_provenance": {
+        "dataset": "SWE-bench/SWE-bench_Multilingual",
+        "revision_display": "846e647",
+        "full_revision": "not recorded; resolve and verify archive hash",
+        "distribution": "metadata only; issue/patch/fixture code excluded pending license review"
+      },
+      "known_limitations": "Fixed local image/cache availability required; language review manual; Base/Gold evidence external."
+    },
+    {
+      "instance_id": "sharkdp__bat-1892",
+      "repo": "sharkdp/bat",
+      "base_commit": "59d4cfb75c1a17a26b2b38956ee08d8c53f04e04",
+      "image_ref": "swebench/sweb.eval.x86_64.sharkdp_1776_bat-1892:latest",
+      "image_id": "sha256:5d2de1e58584042fa687ba92e2d875f29232d682dca095547803db21e6211e47",
+      "image_digest": "swebench/sweb.eval.x86_64.sharkdp_1776_bat-1892@sha256:5d2de1e58584042fa687ba92e2d875f29232d682dca095547803db21e6211e47",
+      "container_repository_path": "/testbed",
+      "original_language": "Rust",
+      "candidate_languages": [
+        "Rust",
+        "C"
+      ],
+      "task_material_dir": "sharkdp__bat-1892",
+      "sources": {
+        "problem_statement": {
+          "path": "sharkdp__bat-1892/problem_statement/problem_statement.md",
+          "sha256": "d25880dcd765b90dc00fa2832bfa872410fba678e06a7a3cc8d71489010d122c",
+          "audience": "agent"
+        },
+        "gold_patch": {
+          "path": "sharkdp__bat-1892/gold_patch/gold.patch",
+          "sha256": "0dcab87a1e788331f83977ab8a1f57002ab6adda336e2a579ce5c1334ff61cca",
+          "audience": "researcher_and_evaluator_only"
+        },
+        "test_patch": {
+          "path": "sharkdp__bat-1892/test_patch/test.patch",
+          "sha256": "122442b2c98d7309aa219c1cd0f879b9b1f5bc4a492cf89fdd750402165cbe73",
+          "audience": "researcher_and_evaluator_only"
+        },
+        "evaluation_script": {
+          "path": "sharkdp__bat-1892/evaluation_script/eval_script.sh",
+          "sha256": "92bc4f31a52edaefaa4990da6e6f760fac3b1be713db55219e5586b4f6e43e1e",
+          "audience": "evaluator_only"
+        },
+        "test_lists": {
+          "path": "sharkdp__bat-1892/test_lists/task_record.json",
+          "sha256": "040498605c5563785b86b69634112fc6e9f83fa3f3c7257f3d2f741a112369bd",
+          "audience": "researcher_and_evaluator_only"
+        },
+        "base_repository": {
+          "provided_by": "exact local image",
+          "image_id": "sha256:5d2de1e58584042fa687ba92e2d875f29232d682dca095547803db21e6211e47",
+          "container_path": "/testbed",
+          "checkout": "Base; no researcher patches"
+        },
+        "readiness": {
+          "status": "ready_for_analysis",
+          "caveats": "Clean worktree recorded; Base source and image ID verified.",
+          "inspection_result_path": "/data2/shiyutang/SWE-B-M/task_materials/inspections/20261201T000000Z-workspace-diff/cases/sharkdp__bat-1892/inspection_result.json",
+          "inspection_result_sha256": "c1df82323f9c132fe12eaacba50b000604a8498798d3bcd657b7455d147e7b92"
+        },
+        "analysis": {
+          "path": "sharkdp__bat-1892/analysis/analysis_result.json",
+          "audience": "researcher_only",
+          "sha256": "1e3bfd33c433879c979fa05782a902ec168760102e49c7af5fd7bd49f863403f"
+        }
+      },
+      "domain": "os_infrastructure",
+      "dataset_provenance": {
+        "dataset": "SWE-bench/SWE-bench_Multilingual",
+        "revision_display": "846e647",
+        "full_revision": "not recorded; resolve and verify archive hash",
+        "distribution": "metadata only; issue/patch/fixture code excluded pending license review"
+      },
+      "known_limitations": "Fixed local image/cache availability required; language review manual; Base/Gold evidence external."
+    }
+  ]
+}

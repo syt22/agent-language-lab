@@ -1,0 +1,3 @@
+{
+  "text": "{\n  \"classification\": \"feature_extension\",\n  \"candidate\": true,\n  \"evidence\": {\n    \"request\": \"Add -0 command-line option\",\n    \"existing_behavior\": \"`--nul-output` seems to work\",\n    \"patch\": \"text[1] == '0'\",\n    \"test\": \"$JQ -0 .[]\"\n  },\n  \"alignment\": \"The patch enables the requested `-0` alias for existing NUL-output behavior.\",\n  \"tests\": \"The regression test checks that both `-0` and `--nul-output` produce NUL-separated output; `tests/shtest` is FAIL_TO_PASS.\"\n}"
+}

@@ -1,0 +1,22 @@
+provider: ""
+base_url: ""
+api_mode: ""
+model: ""
+api_key_env: "LAB_API_KEY"
+api_key_file: ""
+
+# Conservative pilot defaults; later authorized runs may adjust these.
+limits:
+  max_steps: 6
+  command_timeout_seconds: 60
+  total_runtime_seconds: 900
+  max_total_tokens: 8000
+  max_retries: 2
+  retry_backoff_seconds: 1
+
+agent:
+  max_consecutive_format_errors: 2
+  output_token_limit: 1200
+
+# Prompt protocol version and digest are recorded in each run's run_config.json
+# and agent_result.json. Credentials and provider choice remain user supplied.

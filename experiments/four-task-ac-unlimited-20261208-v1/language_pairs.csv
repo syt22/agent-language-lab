@@ -1,0 +1,17 @@
+task,arm,repeat,native,alternative,native_tokens,alternative_tokens,unambiguous_qualified,alternative_over_native,conditional_ratio,reason
+jqlang__jq-2919,A,1,jq-A-C-1,jq-A-Rust-1,223910,878964,False,,3.9255236478942432,职责边界有歧义，仅条件性比值
+jqlang__jq-2919,A,2,jq-A-C-2,jq-A-Rust-2,264053,2416300,False,,,native=passed/satisfied; alternative=not_evaluated/insufficient_evidence
+jqlang__jq-2919,C,1,jq-C-C-1,jq-C-Rust-1,46520,41637,False,,,native=test_failed/not_satisfied; alternative=test_failed/not_satisfied
+jqlang__jq-2919,C,2,jq-C-C-2,jq-C-Rust-2,330827,47069,False,,,native=passed/satisfied; alternative=test_failed/not_satisfied
+sharkdp__bat-1892,A,1,bat-A-Rust-1,bat-A-C-1,938264,1320841,True,1.4077498443934755,,qualified
+sharkdp__bat-1892,A,2,bat-A-Rust-2,bat-A-C-2,1732321,1255423,True,0.7247057560348227,,qualified
+sharkdp__bat-1892,C,1,bat-C-Rust-1,bat-C-C-1,1556064,944198,False,,,native=passed/satisfied; alternative=test_failed/satisfied
+sharkdp__bat-1892,C,2,bat-C-Rust-2,bat-C-C-2,1252199,2852865,True,2.2782840427120608,,qualified
+uutils__coreutils-6377,A,1,coreutils-A-Rust-1,coreutils-A-C-1,336678,298563,False,,,native=test_failed/satisfied; alternative=test_failed/satisfied
+uutils__coreutils-6377,A,2,coreutils-A-Rust-2,coreutils-A-C-2,838594,685466,False,,,native=test_failed/satisfied; alternative=test_failed/satisfied
+uutils__coreutils-6377,C,1,coreutils-C-Rust-1,coreutils-C-C-1,1054092,433786,False,,,native=test_failed/satisfied; alternative=test_failed/satisfied
+uutils__coreutils-6377,C,2,coreutils-C-Rust-2,coreutils-C-C-2,758599,707594,False,,,native=test_failed/satisfied; alternative=test_failed/satisfied
+google__gson-2024,A,1,gson-A-Java-1,gson-A-Kotlin-1,137934,3294,False,,,native=passed/satisfied; alternative=build_failed_target_missing/not_satisfied
+google__gson-2024,A,2,gson-A-Java-2,gson-A-Kotlin-2,90472,496043,True,5.482834468122734,,qualified
+google__gson-2024,C,1,gson-C-Java-1,gson-C-Kotlin-1,126752,352916,True,2.784303206261045,,qualified
+google__gson-2024,C,2,gson-C-Java-2,gson-C-Kotlin-2,105148,1177242,True,11.196047475938677,,qualified

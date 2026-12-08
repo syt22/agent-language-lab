@@ -1,0 +1,9 @@
+version: jq-ac-runtime-unlimited-v1
+token_limit:
+  enabled: false
+max_steps: 0
+development_seconds: 3600
+stagnation:
+  version: identical-action-observer-v1
+  mode: record_only
+  threshold: 10

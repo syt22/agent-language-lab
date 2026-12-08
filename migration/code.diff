@@ -1,0 +1,206 @@
+--- source/scripts/workspace_runner.py
++++ published/scripts/workspace_runner.py
+@@ -3,7 +3,7 @@
+ import argparse, datetime, hashlib, json, os, re, shutil, subprocess, sys, time
+ from pathlib import Path, PurePosixPath
+ from run_baselines import parse_tests, classify, sha, write, evaluation_script
+-ROOT=Path(__file__).resolve().parents[1]
++from lab_paths import ROOT, material_path, runs_root
+ 
+ def call(args,timeout=60,check=True):
+     p=subprocess.run(args,capture_output=True,timeout=timeout)
+@@ -17,12 +17,19 @@
+     im=json.loads((ROOT/'config/experiment_images.json').read_text())['images'].get(iid)
+     if not isinstance(im,dict) or not re.fullmatch(r'sha256:[a-f0-9]{64}',im.get('image_id','')):raise ValueError('exact experiment image missing; no fallback')
+     if im.get('execution_ready') is False:raise ValueError('task environment/baseline not accepted')
+-    t=dict(t);t['_workspace_baseline']=im.get('workspace_baseline')
++    t=json.loads(json.dumps(t))
++    t['task_material_dir']=str(material_path(t['task_material_dir']))
++    for source in t['sources'].values():
++        if source.get('path'):
++            source['path']=str(material_path(source['path']))
++            if not Path(source['path']).is_file() or sha(source['path'])!=source['sha256']:
++                raise ValueError('missing or hash-mismatched task material: '+source['path'])
++    t['_workspace_baseline']=im.get('workspace_baseline')
+     return t,im['image_id']
+ 
+ def run_path(path):
+     p=Path(path).resolve()
+-    if (ROOT/'runs').resolve() not in p.parents:raise ValueError('run-dir must be explicitly inside project runs/')
++    if runs_root() not in p.parents:raise ValueError('run-dir must be inside LAB_RUN_ROOT (default repository runs/)')
+     p.mkdir(parents=True,exist_ok=True)
+     mp=p/'input_identity.json'
+     identity={str(q.relative_to(ROOT)):sha(q) for q in (ROOT/'config/tasks.json',ROOT/'config/experiment_images.json',ROOT/'manifests/input_manifest.json')}
+
+--- source/scripts/run_baselines.py
++++ published/scripts/run_baselines.py
+@@ -85,6 +85,8 @@
+             out=run/iid;out.mkdir(parents=True,exist_ok=True)
+             write(out/'result.json',{'instance_id':iid,'status':'blocked_experiment_image_missing','valid_for_experiment_image_baseline':False,'error':'no experiment image mapping; official image fallback is prohibited'})
+             continue
++        from workspace_runner import load_task
++        task,_=load_task(iid)
+         case=Path(task['task_material_dir']);record=json.loads((case/'task_record.json').read_text());official=(case/'eval_script.sh').read_text()
+         testcmd,script=evaluation_script(task)
+         for state in ('base','gold'):
+
+--- source/scripts/run_agent.py
++++ published/scripts/run_agent.py
+@@ -112,7 +112,7 @@
+         self.known=all(isinstance(x,int) for x in vals);self.total=sum(vals) if self.known else None
+ 
+ def safe_provider_config(path,mode):
+-    c=yaml.safe_load(Path(path).read_text()) or {};required=('provider','base_url','api_mode','model','api_key_file')
++    c=yaml.safe_load(Path(path).read_text()) or {};required=('provider','base_url','api_mode','model')
+     missing=[x for x in required if not str(c.get(x,'')).strip()]
+     if mode=='real' and missing:raise ValueError('model configuration incomplete: '+', '.join(missing))
+     if mode=='real' and c['api_mode']!='chat_completions':raise ValueError('mini-SWE-agent v2.4.6 LiteLLM model adapter supports chat_completions only')
+@@ -120,7 +120,11 @@
+ 
+ def read_api_key(provider):
+     from pathlib import Path
+-    p=Path(provider['api_key_file']).expanduser()
++    env_name=provider.get('api_key_env','LAB_API_KEY')
++    if os.environ.get(env_name):return os.environ[env_name]
++    filename=os.environ.get('LAB_API_KEY_FILE') or provider.get('api_key_file')
++    if not filename:raise ValueError('set LAB_API_KEY or LAB_API_KEY_FILE outside repository')
++    p=Path(filename).expanduser()
+     if not p.is_file():raise ValueError('configured API key file is missing')
+     if os.name!='nt' and p.stat().st_mode&0o077:raise ValueError('API key file permissions must be 600')
+     value=p.read_text().strip()
+
+--- source/scripts/check_text_action_fences.py
++++ published/scripts/check_text_action_fences.py
+@@ -15,13 +15,7 @@
+  try:parse(s)
+  except FormatError:return
+  raise AssertionError('ambiguous action accepted')
+-for sample in json.load(open('analysis/text_action_fence_fix_v1/affected_samples.json')):
+- rejected(sample['content'])
+- migrated=sample['content'].replace('```mswea_bash_command','````mswea_bash_command',1)
+- last=migrated.rfind('```');migrated=migrated[:last]+'````'+migrated[last+3:]
+- extracted,proof=parse(migrated)
+- assert 'EOF' in extracted[0]['command'] and 'analysis.md' in extracted[0]['command']
+-raw=json.load(open('analysis/text_action_fence_fix_v1/reproduction.json'))['raw_content']
++raw = "```mswea_bash_command\ncat > /tmp/analysis.md << 'EOF'\n```c\nint unrelated_marker;\n```\nEOF\ncat /tmp/analysis.md\n```"
+ rejected(raw)
+ # Change only the original opening and last closing delimiter.
+ new=raw.replace('```mswea_bash_command','````mswea_bash_command',1)
+@@ -71,8 +65,8 @@
+   x=json.load(open(f))
+   if x['status']=='accepted':assert x['raw_content'][slice(*x['command_range'])]==x['command']
+  # Persist unrelated byte check and production mock evidence before temporary cleanup.
+- evidence=Path('analysis/text_action_fence_fix_v1/fixture-evidence')
+- evidence.mkdir(exist_ok=True)
++ evidence=Path(os.environ.get('LAB_FIXTURE_OUTPUT', 'validation/local/fence-evidence'))
++ evidence.mkdir(parents=True,exist_ok=True)
+  for folder in ['versions','responses','requests']:
+   shutil.copytree(root/folder,evidence/folder,dirs_exist_ok=True)
+  shutil.copy2(root/'trajectory.json',evidence/'trajectory.json')
+
+--- source/scripts/check_self_analysis_c_fixtures.py
++++ published/scripts/check_self_analysis_c_fixtures.py
+@@ -136,29 +136,8 @@
+     else:raise AssertionError('C+B workflow combination was not refused')
+     # A prompt remains exact; C appends its new section without altering fixed language facts.
+     c_instance=SELF_ANALYSIS_PROMPT.format(control_path=CONTROL_PATH)
+-    canonical=(Path('runs/jq-submit-gate-ab-20261206-v1/B-Rust-1/jqlang__jq-2919/initial_messages.json').read_text())
+-    assert 'The pre-specified implementation language for this run is Rust.' in canonical
+-    assert 'The substantive implementation of behavior added or changed relative to Base must be in Rust.' in canonical
+     assert 'fixed implementation-language requirement authoritative' in c_instance
+-    assert base_identity['prompt_version']==identity['prompt_version']
+-    # Re-render A's legacy prompt from the canonical production templates and
+-    # compare it to a saved A request: C did not alter model-visible A text.
+-    task_c,_=load_task('jqlang__jq-2919');a_instance,_=language_condition(task_c,'C')
+-    a_instance=LANGUAGE_PREFIX.format(language='C')+'\n\n'+a_instance+'\n\n'+LANGUAGE_SELF_CHECK.format(language='C')
+-    issue=Path(task_c['sources']['problem_statement']['path']).read_text()
+-    expected=[{'role':'system','content':Template(SYSTEM).render()},
+-              {'role':'user','content':Template(a_instance).render(task=issue,repository_path=task_c['container_repository_path'],task_environment=TASK_ENVIRONMENTS[task_c['instance_id']],command_timeout_seconds=300)}]
+-    saved_a=json.loads(Path('runs/jq-submit-gate-ab-20261206-v1/A-C-1/jqlang__jq-2919/initial_messages.json').read_text())['messages']
+-    # Only the common system action-boundary instructions changed. All task,
+-    # language and C-workflow material must still match the saved baseline.
+-    assert expected[1:]==saved_a[1:]
+-    import ast
+-    prior=ast.parse(Path('analysis/text_action_fence_fix_v1/backup/scripts/run_agent.py').read_text())
+-    old_system=next(ast.literal_eval(n.value) for n in prior.body if isinstance(n,ast.Assign)
+-                    and any(isinstance(t,ast.Name) and t.id=='SYSTEM' for t in n.targets))
+-    assert saved_a[0]['content']==Template(old_system).render()
+-    assert expected[0]['content']!=saved_a[0]['content']
+-    assert 'outer fence must be longer' in expected[0]['content']
++    assert 'outer fence must be longer' in SYSTEM
+     # A real temporary Git repository shows the control file lives outside the
+     # exported candidate diff.
+     repo=root/'temporary-git';(repo/'src').mkdir(parents=True);(repo/'src/main.c').write_text('int main(void) { return 0; }\n')
+
+--- source/tools/feature_screening/src/swe_feature_screening/schemas.py
++++ published/tools/feature_screening/src/swe_feature_screening/schemas.py
+@@ -1,7 +1,7 @@
+ import json
+ from pathlib import Path
+ 
+-SCHEMA_PATH=Path(__file__).resolve().parents[2]/'config/result.schema.json'
++SCHEMA_PATH=Path(__file__).resolve().parent/'resources/config/result.schema.json'
+ SCHEMA=json.loads(SCHEMA_PATH.read_text(encoding='utf-8'))
+ CATEGORIES=['feature_addition','feature_extension','bug_fix','performance_or_refactor','test_build_documentation','unclear']
+ 
+
+--- source/tools/feature_screening/src/swe_feature_screening/prompt_builder.py
++++ published/tools/feature_screening/src/swe_feature_screening/prompt_builder.py
+@@ -3,7 +3,7 @@
+ import json
+ from .schemas import SCHEMA
+ 
+-ROOT=Path(__file__).resolve().parents[2]
++ROOT=Path(__file__).resolve().parent/'resources'
+ PROMPT_DIR=ROOT/'prompts'
+ INITIAL_PLACEHOLDERS=('{{INSTANCE_ID}}','{{RESULT_SCHEMA}}','{{TASK_FIELDS}}')
+ REPAIR_PLACEHOLDERS=('{{INSTANCE_ID}}','{{RESULT_SCHEMA}}','{{VALIDATION_ERRORS}}','{{INVALID_RESPONSE}}','{{ORIGINAL_TASK_FIELDS}}')
+
+--- source/tools/feature_screening/tests/test_core.py
++++ published/tools/feature_screening/tests/test_core.py
+@@ -15,8 +15,9 @@
+ from swe_feature_screening.prompt_builder import load_prompt
+ 
+ def test_dataset():
+-    p='/data2/shiyutang/SWE-B-M/data/swe_bench_multilingual.parquet'
+-    info=inspect(p,EXPECTED_SHA256,'/data2/shiyutang/SWE-B-M/raw/data/test-00000-of-00001.parquet')
++    p=__import__('os').environ.get('LAB_SCREENING_DATASET')
++    if not p: __import__('pytest').skip('set LAB_SCREENING_DATASET for external-data test')
++    info=inspect(p,EXPECTED_SHA256,__import__('os').environ.get('LAB_RAW_DATASET'))
+     assert info['count']==300 and info['valid']
+     assert parse_list('["a", "b"]')==['a','b']
+ 
+
+--- source/tools/multilang_feasibility/src/swe_multilang_feasibility/analysis.py
++++ published/tools/multilang_feasibility/src/swe_multilang_feasibility/analysis.py
+@@ -5,7 +5,7 @@
+ from .evidence import _start_container,_locate_repo
+ from .tools import ReadOnlyRepoTools
+ 
+-ROOT=Path(__file__).resolve().parents[2]
++ROOT=Path(__file__).resolve().parent/'resources'
+ SCHEMA_PATH=ROOT/'schemas/analysis_result.schema.json'
+ SCHEMA=json.loads(SCHEMA_PATH.read_text())
+ 
+
+--- source/archive/four-task-scripts/collect_review.py
++++ published/archive/four-task-scripts/collect_review.py
+@@ -1,6 +1,6 @@
+ from pathlib import Path
+ import json,csv,hashlib,re,collections,subprocess,datetime
+-P=Path('/data2/shiyutang/SWE-B-M/implementation_pilot');R=P/'runs/four-task-ac-unlimited-20261208-v1';O=Path(__file__).parent;m=json.loads((R/'manifest.json').read_text());prompts=json.loads((R/'prompts.json').read_text());sources={};rows=[];usage=[];tools=[];post=[];analyses=[];cleanup=[];boundary=[];issues=[]
++P=Path('ARCHIVE_PROJECT_ROOT');R=P/'runs/four-task-ac-unlimited-20261208-v1';O=Path(__file__).parent;m=json.loads((R/'manifest.json').read_text());prompts=json.loads((R/'prompts.json').read_text());sources={};rows=[];usage=[];tools=[];post=[];analyses=[];cleanup=[];boundary=[];issues=[]
+ def read(p):
+  b=p.read_bytes();sources[str(p.resolve())]=hashlib.sha256(b).hexdigest();return b.decode()
+ def js(p):return json.loads(read(p))
+
+--- source/archive/four-task-scripts/prepare_round.py
++++ published/archive/four-task-scripts/prepare_round.py
+@@ -1,6 +1,6 @@
+ import json,hashlib,sys,difflib
+ from pathlib import Path
+-P=Path('/data2/shiyutang/SWE-B-M/implementation_pilot');R=P/'runs/four-task-ac-unlimited-20261208-v1';O=Path(__file__).parent;sys.path.insert(0,str(P/'scripts'))
++P=Path('ARCHIVE_PROJECT_ROOT');R=P/'runs/four-task-ac-unlimited-20261208-v1';O=Path(__file__).parent;sys.path.insert(0,str(P/'scripts'))
+ import run_agent,yaml
+ from agent_runtime_policy import apply_policy
+ from workspace_runner import load_task

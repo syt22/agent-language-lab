@@ -1,0 +1,1 @@
+{"runtime_policy":"config/runtime-policy.jq-ac-unlimited-v1.yaml","conditions":[{"condition":"jq-A-C-1","instance_id":"jqlang__jq-2919","language":"C","config":"config/agent.qwen.legacy-canonical-500k-v1.yaml"},{"condition":"jq-C-C-1","instance_id":"jqlang__jq-2919","language":"C","config":"config/agent.qwen.legacy-canonical-self-analysis-c-v1.yaml"}]}

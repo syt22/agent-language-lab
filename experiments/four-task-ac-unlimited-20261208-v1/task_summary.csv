@@ -1,0 +1,9 @@
+task,arm,official_pass,language_satisfied,main_endpoint,strict_unambiguous,native_main,alternative_main,total_tokens,requests,format_errors
+jqlang__jq-2919,A,3,3,3,2,2,1,3783227,209,2
+jqlang__jq-2919,C,1,1,1,1,1,0,466053,49,8
+sharkdp__bat-1892,A,4,4,4,4,2,2,5246849,293,2
+sharkdp__bat-1892,C,3,4,3,3,2,1,6605326,319,9
+uutils__coreutils-6377,A,0,4,0,0,0,0,2159301,152,2
+uutils__coreutils-6377,C,0,4,0,0,0,0,2954071,179,3
+google__gson-2024,A,3,3,3,3,2,1,727743,70,3
+google__gson-2024,C,4,4,4,4,2,2,1762058,109,3

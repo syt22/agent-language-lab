@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["instance_id", "feature_task_confirmation", "domain_adaptation", "core_implementation_boundary", "language_binding", "test_applicability", "repository_default_language", "language_plans", "costs_and_risks", "validation_plan", "overall_recommendation", "confidence", "review_reasons", "evidence_references"],
+  "properties": {
+    "instance_id": {"type":"string"},
+    "feature_task_confirmation": {"type":"object","additionalProperties":false,"required":["is_feature_addition_or_extension","reason"],"properties":{"is_feature_addition_or_extension":{"type":["boolean","null"]},"reason":{"type":"string"}}},
+    "domain_adaptation": {"type":"object","additionalProperties":false,"required":["category","scenario"],"properties":{"category":{"enum":["os_infrastructure","other","uncertain"]},"scenario":{"type":"string"}}},
+    "core_implementation_boundary": {"type":"object","additionalProperties":false,"required":["responsibilities","inputs_outputs","callers","scope_limits"],"properties":{"responsibilities":{"type":"array","items":{"type":"string"}},"inputs_outputs":{"type":"string"},"callers":{"type":"array","items":{"type":"string"}},"scope_limits":{"type":"array","items":{"type":"string"}}}},
+    "language_binding": {"type":"array","items":{"type":"object","additionalProperties":false,"required":["binding","evidence_refs","impact"],"properties":{"binding":{"type":"string"},"evidence_refs":{"type":"array","items":{"type":"string"}},"impact":{"type":"string"}}}},
+    "test_applicability": {"type":"object","additionalProperties":false,"required":["external_behavior_or_internal","reuse_potential","adaptations","unknowns"],"properties":{"external_behavior_or_internal":{"enum":["external_behavior","internal_implementation","mixed","uncertain"]},"reuse_potential":{"type":"string"},"adaptations":{"type":"array","items":{"type":"string"}},"unknowns":{"type":"array","items":{"type":"string"}}}},
+    "repository_default_language": {"type":["string","null"]},
+    "language_plans": {"type":"array","items":{"type":"object","additionalProperties":false,"required":["language","substantive_implementation_role","integration_method","wrapper_needed","toolchain_changes","evidence_refs"],"properties":{"language":{"type":"string"},"substantive_implementation_role":{"type":"string"},"integration_method":{"type":"string"},"wrapper_needed":{"type":"string"},"toolchain_changes":{"type":"array","items":{"type":"string"}},"evidence_refs":{"type":"array","items":{"type":"string"}}}}},
+    "costs_and_risks": {"type":"object","additionalProperties":false,"required":["implementation_cost","boundary_cost","risks","assumptions_to_validate"],"properties":{"implementation_cost":{"type":"string"},"boundary_cost":{"type":"string"},"risks":{"type":"array","items":{"type":"string"}},"assumptions_to_validate":{"type":"array","items":{"type":"string"}}}},
+    "validation_plan": {"type":"array","items":{"type":"string"}},
+    "overall_recommendation": {"enum":["recommended","conditionally_suitable","unsuitable","insufficient_evidence"]},
+    "confidence": {"enum":["high","medium","low"]},
+    "review_reasons": {"type":"array","items":{"type":"string"}},
+    "evidence_references": {"type":"array","items":{"type":"string"}}
+  }
+}

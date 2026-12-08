@@ -1,0 +1,2 @@
+FROM sha256:365a610b920fa40adfc709d3e44155f3b41bceaac82294d7f4d97180cf66019a
+COPY supplement /testbed/node_modules/

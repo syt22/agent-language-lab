@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["instance_id", "task_category", "is_feature_candidate", "requirement_clarity", "implementation_alignment", "test_support", "mixed_task", "confidence", "reason", "requirement_evidence", "implementation_evidence", "test_evidence", "review_required", "review_reasons"],
+  "properties": {
+    "instance_id": {"type": "string"},
+    "task_category": {"enum": ["feature_addition", "feature_extension", "bug_fix", "performance_or_refactor", "test_build_documentation", "unclear"]},
+    "is_feature_candidate": {"type": "boolean"},
+    "requirement_clarity": {"enum": ["explicit", "implicit", "unclear"]},
+    "implementation_alignment": {"enum": ["direct", "partial", "indirect", "unclear"]},
+    "test_support": {"enum": ["present_and_relevant", "present_but_partial", "present_but_not_relevant", "absent", "unclear"]},
+    "mixed_task": {"type": "boolean"}, "confidence": {"enum": ["high", "medium", "low"]}, "reason": {"type": "string"},
+    "requirement_evidence": {"$ref": "#/$defs/evidence"}, "implementation_evidence": {"$ref": "#/$defs/evidence"}, "test_evidence": {"$ref": "#/$defs/evidence"},
+    "review_required": {"type": "boolean"}, "review_reasons": {"type": "array", "items": {"type": "string"}}
+  },
+  "$defs": {"evidence": {"type": "array", "items": {"type": "object", "required": ["source", "quote", "explanation"], "properties": {"source": {"enum": ["problem_statement", "hints_text", "patch", "test_patch", "FAIL_TO_PASS", "PASS_TO_PASS"]}, "file_path": {"type": "string"}, "quote": {"type": "string"}, "explanation": {"type": "string"}}, "additionalProperties": false}}},
+  "additionalProperties": false
+}

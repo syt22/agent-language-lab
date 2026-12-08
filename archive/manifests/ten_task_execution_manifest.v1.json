@@ -1,0 +1,930 @@
+{
+  "schema_version": "execution-v1",
+  "ready": true,
+  "real_model_requests_during_preparation": 0,
+  "conditions": [
+    {
+      "condition_id": "caddyserver__caddy-6051--go",
+      "instance_id": "caddyserver__caddy-6051",
+      "implementation_language": "Go",
+      "native_language": "Go",
+      "domain": "os_infrastructure",
+      "base_commit": "4181c79a8130a59c40c76437e15265452422ccb1"
+    },
+    {
+      "condition_id": "caddyserver__caddy-6051--c",
+      "instance_id": "caddyserver__caddy-6051",
+      "implementation_language": "C",
+      "native_language": "Go",
+      "domain": "os_infrastructure",
+      "base_commit": "4181c79a8130a59c40c76437e15265452422ccb1"
+    },
+    {
+      "condition_id": "uutils__coreutils-6377--rust",
+      "instance_id": "uutils__coreutils-6377",
+      "implementation_language": "Rust",
+      "native_language": "Rust",
+      "domain": "os_infrastructure",
+      "base_commit": "e2aa2c74408d46da900cad4a0b764c8760a300ff"
+    },
+    {
+      "condition_id": "uutils__coreutils-6377--c",
+      "instance_id": "uutils__coreutils-6377",
+      "implementation_language": "C",
+      "native_language": "Rust",
+      "domain": "os_infrastructure",
+      "base_commit": "e2aa2c74408d46da900cad4a0b764c8760a300ff"
+    },
+    {
+      "condition_id": "google__gson-2024--java",
+      "instance_id": "google__gson-2024",
+      "implementation_language": "Java",
+      "native_language": "Java",
+      "domain": "other",
+      "base_commit": "16b42ff5805074126c2e5484450c182773e408a2"
+    },
+    {
+      "condition_id": "google__gson-2024--kotlin",
+      "instance_id": "google__gson-2024",
+      "implementation_language": "Kotlin",
+      "native_language": "Java",
+      "domain": "other",
+      "base_commit": "16b42ff5805074126c2e5484450c182773e408a2"
+    },
+    {
+      "condition_id": "axios__axios-5316--javascript",
+      "instance_id": "axios__axios-5316",
+      "implementation_language": "JavaScript",
+      "native_language": "JavaScript",
+      "domain": "os_infrastructure",
+      "base_commit": "65e8d1e28ce829f47a837e45129730e541950d3c"
+    },
+    {
+      "condition_id": "axios__axios-5316--typescript",
+      "instance_id": "axios__axios-5316",
+      "implementation_language": "TypeScript",
+      "native_language": "JavaScript",
+      "domain": "os_infrastructure",
+      "base_commit": "65e8d1e28ce829f47a837e45129730e541950d3c"
+    },
+    {
+      "condition_id": "fluent__fluentd-3641--ruby",
+      "instance_id": "fluent__fluentd-3641",
+      "implementation_language": "Ruby",
+      "native_language": "Ruby",
+      "domain": "os_infrastructure",
+      "base_commit": "296f02180749bee4c22605474cd95194b04012d8"
+    },
+    {
+      "condition_id": "fluent__fluentd-3641--c",
+      "instance_id": "fluent__fluentd-3641",
+      "implementation_language": "C",
+      "native_language": "Ruby",
+      "domain": "os_infrastructure",
+      "base_commit": "296f02180749bee4c22605474cd95194b04012d8"
+    },
+    {
+      "condition_id": "jqlang__jq-2919--c",
+      "instance_id": "jqlang__jq-2919",
+      "implementation_language": "C",
+      "native_language": "C",
+      "domain": "os_infrastructure",
+      "base_commit": "7f547827e47b5ade563a293329deb4226496d72f"
+    },
+    {
+      "condition_id": "jqlang__jq-2919--rust",
+      "instance_id": "jqlang__jq-2919",
+      "implementation_language": "Rust",
+      "native_language": "C",
+      "domain": "os_infrastructure",
+      "base_commit": "7f547827e47b5ade563a293329deb4226496d72f"
+    },
+    {
+      "condition_id": "sharkdp__bat-1892--rust",
+      "instance_id": "sharkdp__bat-1892",
+      "implementation_language": "Rust",
+      "native_language": "Rust",
+      "domain": "os_infrastructure",
+      "base_commit": "59d4cfb75c1a17a26b2b38956ee08d8c53f04e04"
+    },
+    {
+      "condition_id": "sharkdp__bat-1892--c",
+      "instance_id": "sharkdp__bat-1892",
+      "implementation_language": "C",
+      "native_language": "Rust",
+      "domain": "os_infrastructure",
+      "base_commit": "59d4cfb75c1a17a26b2b38956ee08d8c53f04e04"
+    },
+    {
+      "condition_id": "facebook__docusaurus-9183--typescript",
+      "instance_id": "facebook__docusaurus-9183",
+      "implementation_language": "TypeScript",
+      "native_language": "TypeScript",
+      "domain": "other",
+      "base_commit": "b96004e77ebfb23e7349fa495d2177008186bd42"
+    },
+    {
+      "condition_id": "facebook__docusaurus-9183--javascript",
+      "instance_id": "facebook__docusaurus-9183",
+      "implementation_language": "JavaScript",
+      "native_language": "TypeScript",
+      "domain": "other",
+      "base_commit": "b96004e77ebfb23e7349fa495d2177008186bd42"
+    },
+    {
+      "condition_id": "preactjs__preact-4152--javascript",
+      "instance_id": "preactjs__preact-4152",
+      "implementation_language": "JavaScript",
+      "native_language": "JavaScript",
+      "domain": "other",
+      "base_commit": "9c5a82efcc3dcbd0035c694817a3022d81264687"
+    },
+    {
+      "condition_id": "preactjs__preact-4152--typescript",
+      "instance_id": "preactjs__preact-4152",
+      "implementation_language": "TypeScript",
+      "native_language": "JavaScript",
+      "domain": "other",
+      "base_commit": "9c5a82efcc3dcbd0035c694817a3022d81264687"
+    },
+    {
+      "condition_id": "rubocop__rubocop-13653--ruby",
+      "instance_id": "rubocop__rubocop-13653",
+      "implementation_language": "Ruby",
+      "native_language": "Ruby",
+      "domain": "other",
+      "base_commit": "34beb4adc7d00bf828031783d860441c1aed659a"
+    },
+    {
+      "condition_id": "rubocop__rubocop-13653--python",
+      "instance_id": "rubocop__rubocop-13653",
+      "implementation_language": "Python",
+      "native_language": "Ruby",
+      "domain": "other",
+      "base_commit": "34beb4adc7d00bf828031783d860441c1aed659a"
+    }
+  ],
+  "tasks": [
+    {
+      "instance_id": "caddyserver__caddy-6051",
+      "image_id": "sha256:12e0aed2e82a932875ad22cdc8dc2061b3d3959b6f294ab9422f739c3354d77a",
+      "base_commit": "4181c79a8130a59c40c76437e15265452422ccb1",
+      "domain": "os_infrastructure",
+      "languages": [
+        "Go",
+        "C"
+      ],
+      "prompt_identities": {
+        "Go": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "Go",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "60188c94be258d098e1cb5428cf280f618c1ba0a08e3c1257e2ff63a0ca94a0b"
+        },
+        "C": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "C",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "499b993d21ab85f0c4de29530c26d5e4bdc36d4eac7c50ac93694e632e297b8a"
+        }
+      },
+      "evaluation_command": "(go test -v ./caddyconfig/caddyfile) | cat",
+      "adapted_script_sha256": "f3a90a0f85cad66e4219b4f133b09f9d9e4b9bb5f0dd9690c6a401213fb129ee",
+      "workspace_baseline": null
+    },
+    {
+      "instance_id": "uutils__coreutils-6377",
+      "image_id": "sha256:fea744ee96fdfee7b351bebe86ac0dcdf4f6bde6dbe62317461bd19b8535da3f",
+      "base_commit": "e2aa2c74408d46da900cad4a0b764c8760a300ff",
+      "domain": "os_infrastructure",
+      "languages": [
+        "Rust",
+        "C"
+      ],
+      "prompt_identities": {
+        "Rust": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "Rust",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "287079d5ab4bd603b024532d704154b605110c6bb69026a62cb9db7aadccb7d0"
+        },
+        "C": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "C",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "499b993d21ab85f0c4de29530c26d5e4bdc36d4eac7c50ac93694e632e297b8a"
+        }
+      },
+      "evaluation_command": "(cargo test test_env --no-fail-fast) | cat",
+      "adapted_script_sha256": "b22e45e0ccebc8a7e9f47e7de676cf3babdd5b0d8e848126b3915992b0b92603",
+      "workspace_baseline": null
+    },
+    {
+      "instance_id": "google__gson-2024",
+      "image_id": "sha256:ab841649ca94c2562e523630548658456eba4cd78b8c4a382c5d837de15590fd",
+      "base_commit": "16b42ff5805074126c2e5484450c182773e408a2",
+      "domain": "other",
+      "languages": [
+        "Java",
+        "Kotlin"
+      ],
+      "prompt_identities": {
+        "Java": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "Java",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "8b8e4f6ef4d6eba37c525cd313a8292476fb5968a582af43d7362879fb1fb48c"
+        },
+        "Kotlin": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "Kotlin",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "33d296853f245f1c4e954cba1c57873df6892046cb0e78652e65f3dff3987c4e"
+        }
+      },
+      "evaluation_command": "(mvnd test -B -T 1C -pl gson -Dtest=com.google.gson.functional.FieldNamingTest#testUpperCaseWithUnderscores && mvnd test -B -T 1C -pl gson -Dtest=com.google.gson.functional.NamingPolicyTest#testGsonWithUpperCaseUnderscorePolicySerialization && mvnd test -B -T 1C -pl gson -Dtest=com.google.gson.functional.NamingPolicyTest#testGsonWithUpperCaseUnderscorePolicyDeserialiation) | cat",
+      "adapted_script_sha256": "2aeb18deab5ba685ac852a8cb698b2194373c2c0aa183518a02b373ce7ae0fb8",
+      "workspace_baseline": null
+    },
+    {
+      "instance_id": "axios__axios-5316",
+      "image_id": "sha256:0ac4a6535df6d61ebf5bd1631b0a7de1ce4ba881319f0348fcbf9fed6cce584f",
+      "base_commit": "65e8d1e28ce829f47a837e45129730e541950d3c",
+      "domain": "os_infrastructure",
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "prompt_identities": {
+        "JavaScript": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "JavaScript",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "03e6a8b44d3da07d74e26018e198ee28144c26a46e5274932b625cb5b7a53952"
+        },
+        "TypeScript": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "TypeScript",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "3286e8d37f38027e76743add8626391bb2e1cbfc459390295c19eb0bde70dda4"
+        }
+      },
+      "evaluation_command": "(npx mocha test/unit/adapters/http.js -R tap -g 'FormData') | cat",
+      "adapted_script_sha256": "1b7f9bc4a91001fc4cea3085233076f1b8a12ba1f115b4c3bc2cf11ba0943e8b",
+      "workspace_baseline": null
+    },
+    {
+      "instance_id": "fluent__fluentd-3641",
+      "image_id": "sha256:979c141ac5a5d74fa6fa05b79956de59cd3c7b3f5e3a8c23b617465759027d8c",
+      "base_commit": "296f02180749bee4c22605474cd95194b04012d8",
+      "domain": "os_infrastructure",
+      "languages": [
+        "Ruby",
+        "C"
+      ],
+      "prompt_identities": {
+        "Ruby": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "Ruby",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "5d94985652ca9b6f14d957d945e119c4267e8e2842fe69f8024f3498090006bd"
+        },
+        "C": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "C",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "499b993d21ab85f0c4de29530c26d5e4bdc36d4eac7c50ac93694e632e297b8a"
+        }
+      },
+      "evaluation_command": "(bundle exec ruby test/test_supervisor.rb -v) | cat",
+      "adapted_script_sha256": "3de782cd91ebf653467beb6c4029311abf25bde60c15d7e7f5bc84127d44b099",
+      "workspace_baseline": null
+    },
+    {
+      "instance_id": "jqlang__jq-2919",
+      "image_id": "sha256:dbb14ac3545865d60af66cdd5bc48a76353b021135794f5203418819a3bceb39",
+      "base_commit": "7f547827e47b5ade563a293329deb4226496d72f",
+      "domain": "os_infrastructure",
+      "languages": [
+        "C",
+        "Rust"
+      ],
+      "prompt_identities": {
+        "C": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "C",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "499b993d21ab85f0c4de29530c26d5e4bdc36d4eac7c50ac93694e632e297b8a"
+        },
+        "Rust": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "Rust",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "287079d5ab4bd603b024532d704154b605110c6bb69026a62cb9db7aadccb7d0"
+        }
+      },
+      "evaluation_command": "git submodule update --init\nautoreconf -fi\n./configure --with-oniguruma=builtin\nmake clean\ntouch src/parser.y src/lexer.l\nmake -j$(nproc)\n\n(make check) | cat",
+      "adapted_script_sha256": "003eeafa8b1ec97d7cf25075fdaea079cb60f85f84b8245fe4e104309d297727",
+      "workspace_baseline": {
+        "status": " M modules/oniguruma\n",
+        "full_diff_sha256": "95614532f2c8263c79bfffe3ba858a4d0ec96fa7a5efb56d5da0da9b86d856f1",
+        "evidence": "runs/ten-task-readiness-20261202/jqlang__jq-2919",
+        "submodule_sha256": "ff2d1b96bb12272cb32fc1db1d94f188b8847e4b9d32f7cbbf5a28779efe0817"
+      }
+    },
+    {
+      "instance_id": "sharkdp__bat-1892",
+      "image_id": "sha256:f31a5b8d6ec697073e6cb9a42d81b3ce6afd12e846b3d10ee394949c4ddf0478",
+      "base_commit": "59d4cfb75c1a17a26b2b38956ee08d8c53f04e04",
+      "domain": "os_infrastructure",
+      "languages": [
+        "Rust",
+        "C"
+      ],
+      "prompt_identities": {
+        "Rust": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "Rust",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "287079d5ab4bd603b024532d704154b605110c6bb69026a62cb9db7aadccb7d0"
+        },
+        "C": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "C",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "499b993d21ab85f0c4de29530c26d5e4bdc36d4eac7c50ac93694e632e297b8a"
+        }
+      },
+      "evaluation_command": "(RUSTFLAGS=-Awarnings cargo test --package bat --test integration_tests ignored_suffix_arg) | cat",
+      "adapted_script_sha256": "fb294f8d702fbfa5264be97a9b3a61a1b9f8394b90a9e806222b76283e7a76bd",
+      "workspace_baseline": null
+    },
+    {
+      "instance_id": "facebook__docusaurus-9183",
+      "image_id": "sha256:39613108947e31ae391740b6345098378cabc846973abb59d6e2bcb93aca38a3",
+      "base_commit": "b96004e77ebfb23e7349fa495d2177008186bd42",
+      "domain": "other",
+      "languages": [
+        "TypeScript",
+        "JavaScript"
+      ],
+      "prompt_identities": {
+        "TypeScript": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "TypeScript",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "3286e8d37f38027e76743add8626391bb2e1cbfc459390295c19eb0bde70dda4"
+        },
+        "JavaScript": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "JavaScript",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "03e6a8b44d3da07d74e26018e198ee28144c26a46e5274932b625cb5b7a53952"
+        }
+      },
+      "evaluation_command": "(yarn test packages/docusaurus-theme-classic/src/__tests__/options.test.ts --verbose) | cat",
+      "adapted_script_sha256": "346dde2ed5eb385af4dd1810e02da4167a2b814daa1efe67935005bc75abf303",
+      "workspace_baseline": {
+        "status": " M package.json\n",
+        "full_diff_sha256": "948eaf11d1bd735075a9f0f2bd76297064d675f559578f3b15442efdd49b5e83",
+        "evidence": "runs/ten-task-readiness-20261202/facebook__docusaurus-9183",
+        "submodule_sha256": null
+      }
+    },
+    {
+      "instance_id": "preactjs__preact-4152",
+      "image_id": "sha256:9032dc9e9d98de49c561208ca57497af297b6e261aeb5c35e2cd95cf99753df6",
+      "base_commit": "9c5a82efcc3dcbd0035c694817a3022d81264687",
+      "domain": "other",
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "prompt_identities": {
+        "JavaScript": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "JavaScript",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "03e6a8b44d3da07d74e26018e198ee28144c26a46e5274932b625cb5b7a53952"
+        },
+        "TypeScript": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "TypeScript",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "3286e8d37f38027e76743add8626391bb2e1cbfc459390295c19eb0bde70dda4"
+        }
+      },
+      "evaluation_command": "(COVERAGE=false BABEL_NO_MODULES=true npx karma start karma.conf.js --single-run --grep=\"test/browser/components.test.js\") | cat",
+      "adapted_script_sha256": "4dc553ffe34378630172bfb28727649c624e9fae4443e14c27586bd76642a4cd",
+      "workspace_baseline": null
+    },
+    {
+      "instance_id": "rubocop__rubocop-13653",
+      "image_id": "sha256:fdd91d576451fd91e451a721430e35d1ed7162a1bbdf1e5f9682374805e664f6",
+      "base_commit": "34beb4adc7d00bf828031783d860441c1aed659a",
+      "domain": "other",
+      "languages": [
+        "Ruby",
+        "Python"
+      ],
+      "prompt_identities": {
+        "Ruby": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "Ruby",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "5d94985652ca9b6f14d957d945e119c4267e8e2842fe69f8024f3498090006bd"
+        },
+        "Python": {
+          "experiment_mode": "specified_language",
+          "requested_implementation_language": "Python",
+          "language_condition_template_version": "1.0.0",
+          "language_condition_template_sha256": "bfd9f3ebd06557f62fd9e247caf1737a5a8a7acea8c5f7e14f664b29b20a9320",
+          "language_compliance_status": "not_reviewed",
+          "prompt_version": "0.4.0-language-1.0.0",
+          "prompt_sha256": "33574c3c9e4f2aacef7d07038821a3e3e78a98fef1632980cc37b7bddb5a2d84"
+        }
+      },
+      "evaluation_command": "(bundle exec rspec spec/rubocop/cop/style/access_modifier_declarations_spec.rb --no-color --format json | sed -n '/^{/,$p' | \\\n  jq -r '.examples | group_by(.description) | .[] |\n    if any(select(.status == \"failed\")) then\n      (.[0] | \"\\(.description) - failed\")\n    else\n      (.[0] | \"\\(.description) - \\(.status)\")\n    end') | cat",
+      "adapted_script_sha256": "d58c2f92bfcc3a2a7749f784493bebd971946660b0375b7e33b8ccb97bed2929",
+      "workspace_baseline": null
+    }
+  ],
+  "framework": {
+    "version": "2.4.6",
+    "commit": "a83fcae82d2a08f0ee0c688f9d137b3566c097f8"
+  },
+  "limits": {
+    "max_steps": 0,
+    "command_timeout_seconds": 300,
+    "request_timeout_seconds": 300,
+    "total_runtime_seconds": 3600,
+    "max_total_tokens": 500000,
+    "max_retries": 2,
+    "retry_backoff_seconds": 1
+  },
+  "step_limit_enabled": false,
+  "effective_step_limit": 0,
+  "concurrency_maximum": 2,
+  "batch_default_concurrency": 1,
+  "files": [
+    {
+      "path": "archive://research-source/implementation_pilot/.venv-agent/lib/python3.12/site-packages/minisweagent/agents/default.py",
+      "sha256": "e8ef8aa365942d739c2ec5cb0879f60f377d2dc2de8ec670aaedf3bafb45a4c2",
+      "size_bytes": 8043
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/config/agent.qwen.unlimited-500k.yaml",
+      "sha256": "7dea8dd4ebf880dd59eba777d8f6fd34395db8b3d7f3f17c766731083c06a954",
+      "size_bytes": 464
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/config/conditions.ten-task-v1.json",
+      "sha256": "f24a8dd002e8a5a2ba67a72272e174ce4aafe6de3e1afa925abb96ea899784fd",
+      "size_bytes": 5838
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/config/experiment_images.json",
+      "sha256": "3d56a7af41d7ce2aba06d80fa3d16cec765c9b00ec645fd5bf3ef77eed3c06c7",
+      "size_bytes": 10318
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/config/preact_test_identifiers.json",
+      "sha256": "1d7f5fb3cbe61d192ea0fb7ce03a60f51510b481427570df526e453e3ef047c8",
+      "size_bytes": 14264
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/config/tasks.json",
+      "sha256": "46e18a14dba799b5da0ef7b98e8501dcfe45cb31ab0468898947792956639ac8",
+      "size_bytes": 33781
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/manifests/input_manifest.json",
+      "sha256": "8f70e1b5e34c682cfd686466fc59d55483708d07f66d1151cbeb557043791c0a",
+      "size_bytes": 26831
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/runs/ten-task-readiness-20261202/backup/experiment_images.json",
+      "sha256": "a83f25c6f2dfcec082dae5a51d64fd210049b79f11c4a5c93d0e72f132c0cd3b",
+      "size_bytes": 4358
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/runs/ten-task-readiness-20261202/backup/run_agent.py",
+      "sha256": "2c68f28676fb421dda5ee5a4811695185e0c3383f1b0fdf0cebeb7c0ff09179a",
+      "size_bytes": 19435
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/runs/ten-task-readiness-20261202/final_entry_acceptance.json",
+      "sha256": "f99ca387a7e9f1ebd4cf2252673a844b99eece22c0708184894a036ab30c3a4c",
+      "size_bytes": 29198
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/runs/ten-task-readiness-20261202/official_javascript_parsers.py",
+      "sha256": "87e907b21b54b08b84a4819fa8b7214f7df5f4eb93be586dfea1d5cd2245eb1a",
+      "size_bytes": 30686
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/runs/ten-task-readiness-20261202/official_parser_source.json",
+      "sha256": "be9ae67913f4213a3fc5b50f9651f7a12f97356cf960492ed4a724bc6c9d5a7e",
+      "size_bytes": 110
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/runs/ten-task-readiness-20261202/preact_base_supplement.json",
+      "sha256": "7595a11fd27a9d6449b11c346837ad1cc9a40fc0f0221a3c931e3f85dcf34d28",
+      "size_bytes": 60501
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/runs/ten-task-readiness-20261202/preact_gold_supplement.json",
+      "sha256": "90449f02af991e1c652ee0cdb2b1437e85c1241523ebe463bc2b944f476f3fd0",
+      "size_bytes": 60501
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/scripts/agent_deadline.py",
+      "sha256": "fd8efea147278663e4c4d09020ae32d68fc9e9ce2b79c367ed47d73119b98007",
+      "size_bytes": 800
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/scripts/agent_environment.py",
+      "sha256": "983ecaaed131c01728d11874a3d2cf18a163bf5ec30f8d2f71bdc277e00aa936",
+      "size_bytes": 3404
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/scripts/agent_models.py",
+      "sha256": "da086375871d888bfee4d759d1e79a280b3eca8e2fbddfa0a8b4bba93568b7d9",
+      "size_bytes": 11704
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/scripts/check_agent_fixtures.py",
+      "sha256": "2ed61377f8ee72aa81c4057cee90e0fdc1a335b85d22b457120e325c4bb09071",
+      "size_bytes": 17964
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/scripts/check_inputs.py",
+      "sha256": "2c068053aca646c086b823752041a99b4829b9b14ad97e8099bf63176b2cd761",
+      "size_bytes": 7399
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/scripts/check_language_fixtures.py",
+      "sha256": "3ef5cf7c04c220e8eaa9f42d76650cd5fd8cd2c5d2511eb7c96da769ffe798a1",
+      "size_bytes": 7258
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/scripts/check_step3.py",
+      "sha256": "ea5829226016be358d615d7d643d63090444dbc158cfb5421b20edcf637c38bb",
+      "size_bytes": 1386
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/scripts/check_step3_export.py",
+      "sha256": "5e81dce9e641fc3e6886541f171cb09ff8b93182c2d39da0e36e6fecf33220f1",
+      "size_bytes": 3968
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/scripts/check_ten_readiness.py",
+      "sha256": "258e5897a6afe791dfd8d4868358660040dea7662d01c460e2292cec68d06027",
+      "size_bytes": 5574
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/scripts/preact_results.py",
+      "sha256": "e109e1419daa48dc645192837527477c2ff19de05ce4f6799c7f7561e7e8f78e",
+      "size_bytes": 2703
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/scripts/run_agent.py",
+      "sha256": "743a05679d47f58d22d4b414a6635925c9ceeee52d37d1fafbc97becb4724b16",
+      "size_bytes": 24182
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/scripts/run_baselines.py",
+      "sha256": "2afa08dfd1b124101b6bb1480d82ee5324d27cae2c13c3aa7a4320cda9845ca0",
+      "size_bytes": 15032
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/scripts/run_twenty_conditions.py",
+      "sha256": "afce78174f7ff23d4a2f03b7360523ae44df1bbb7c0ed797bf3911028feab99a",
+      "size_bytes": 2939
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/scripts/summarize_language_runs.py",
+      "sha256": "7de39dd4d30472ed2356b17f554f281c0f3b4f7e9e0aa6cd575757c756196c50",
+      "size_bytes": 5397
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/scripts/workspace_runner.py",
+      "sha256": "606f822b87f12015547b748b4491fa9028ccc0e65eea964d2d22389ce276267c",
+      "size_bytes": 19201
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/axios__axios-5316/eval_script.sh",
+      "sha256": "b40f0996dc686f21d6c8d2424d2c3adee4a9d0bcac38a52d673f79dfe65d2362",
+      "size_bytes": 6952
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/axios__axios-5316/gold.patch",
+      "sha256": "9964d25dcca678755b13dfbd56389d30e5e10287bfb949ae176629e06ca18e62",
+      "size_bytes": 11042
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/axios__axios-5316/problem_statement.md",
+      "sha256": "38b0a0cecc18528c658fd2a013a02b7ab1cd9e1d40d7a97a7a0c5ba3ac20b0bc",
+      "size_bytes": 1658
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/axios__axios-5316/task_record.json",
+      "sha256": "5640a33a10e877829372f49c95d6e7466ee72ea1aa97fb275f8512739a7d0560",
+      "size_bytes": 27893
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/axios__axios-5316/test.patch",
+      "sha256": "2cd54d173c5f156d09458faeec216c7771c9521c04727deedbfbbd89ecceca9d",
+      "size_bytes": 6419
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/caddyserver__caddy-6051/eval_script.sh",
+      "sha256": "75809dc6a2c8d09db9fadb15b8074e772da2cc67af19a54c8ef3571480a806b2",
+      "size_bytes": 2324
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/caddyserver__caddy-6051/gold.patch",
+      "sha256": "65538536ebeb5adb690005aa44f4e5bc117912be79f0f8f997acdb584c5a02b2",
+      "size_bytes": 583
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/caddyserver__caddy-6051/problem_statement.md",
+      "sha256": "c8aa91f461a0bf20567dfeb9fb5a87c249e4cf5361ac8a5a4decd954f0594143",
+      "size_bytes": 545
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/caddyserver__caddy-6051/task_record.json",
+      "sha256": "f4165801a00c4324732d8e1fb498e307be2c6b5cfc9bd6580763c78ce653e836",
+      "size_bytes": 6941
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/caddyserver__caddy-6051/test.patch",
+      "sha256": "3050b9b9f89af9b2ceb2015081b37877500d25e0896af344a4f9fe7c0815044e",
+      "size_bytes": 1808
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/facebook__docusaurus-9183/eval_script.sh",
+      "sha256": "1a3bc7d93a1fbfcd98bde1c4d4a80dabbf1e795eba87c1f924854f191d30cd45",
+      "size_bytes": 2690
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/facebook__docusaurus-9183/gold.patch",
+      "sha256": "3f4e1289d46607c4ef7a8a2eee2638af3c13ed84d3f68a3e0e3fe29928bd45bf",
+      "size_bytes": 3254
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/facebook__docusaurus-9183/problem_statement.md",
+      "sha256": "513dc0ea120662123e5c0a6160c122d708a97b925d32c328f1127f8c152f2834",
+      "size_bytes": 1584
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/facebook__docusaurus-9183/task_record.json",
+      "sha256": "12b4c670041cc55831c9f312ad611e4efebbdcf066b3adc9f9e09f7ac4238e76",
+      "size_bytes": 14952
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/facebook__docusaurus-9183/test.patch",
+      "sha256": "a459c4ae2d8b4691888538f71ccc1edd2571a6e47555bd5deac876fb09031615",
+      "size_bytes": 1961
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/fluent__fluentd-3641/eval_script.sh",
+      "sha256": "8dabe16cf94330b89f5dcd390c2cfd44d6b6549e407c2b489080ef5d4b2639d2",
+      "size_bytes": 3759
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/fluent__fluentd-3641/gold.patch",
+      "sha256": "d26571c0d2d5c9e9baa771d650bbe3b0a228d754f80f19d78a4fe310d929f6be",
+      "size_bytes": 604
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/fluent__fluentd-3641/problem_statement.md",
+      "sha256": "13187b5d3551d91f119371c939406edfa014635ea722852b550bb621337e02be",
+      "size_bytes": 2393
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/fluent__fluentd-3641/task_record.json",
+      "sha256": "d00bb2caa2ee95d5d29e177b049b2175c7610680a56cc0f94b2c0f970fdd6ed6",
+      "size_bytes": 13828
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/fluent__fluentd-3641/test.patch",
+      "sha256": "5e62d32e6700e81daeb6fdc07a9ef28e781959c1eacfa07310bb7369c232ae72",
+      "size_bytes": 3258
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/google__gson-2024/eval_script.sh",
+      "sha256": "b45d4e582751d24557396b0a663dbebbdda9e831e000177ac09f9baea1a84de4",
+      "size_bytes": 4891
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/google__gson-2024/gold.patch",
+      "sha256": "49c1cb078bfb3efc733bd9e9e90b2f6a6f9bf31039c47cde8de929230ec0e5bb",
+      "size_bytes": 3809
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/google__gson-2024/problem_statement.md",
+      "sha256": "7b3a51f7d20d0f976a698f108bb44ea498fc2b3587c6c30cf86c7f7dfbba8b50",
+      "size_bytes": 931
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/google__gson-2024/task_record.json",
+      "sha256": "2985389223d86ae95941decac858a8139edf1633bdb91b81e47bc51a6de65a12",
+      "size_bytes": 14683
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/google__gson-2024/test.patch",
+      "sha256": "fd87a27ae75c93a951fc731884480b6b2abd162509843641a4d660fcae2f530c",
+      "size_bytes": 3714
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/eval_script.sh",
+      "sha256": "06dced07a6e7be9222d1c20e6c76bf15734d18d201614e2bc5d90674c54b21dd",
+      "size_bytes": 1165
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/gold.patch",
+      "sha256": "03b9a1520f9ed85585e26a1913ff1ad1d9a1e6c207e4fea6112d11ed2d156f54",
+      "size_bytes": 2604
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/problem_statement.md",
+      "sha256": "93cd68e27a3147a0b52eb7e12985f61ad78c0424ab4af9686bc309c6adf51b1f",
+      "size_bytes": 1447
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/task_record.json",
+      "sha256": "04ede2b515f13bc847a8e039aa41219d279eeab05777fa74358c28104a0b5f91",
+      "size_bytes": 8829
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/jqlang__jq-2919/test.patch",
+      "sha256": "1afca9c7dfc0bf8d9be65fe7a899fc872c95211ae1969346a41ae6021136bb3a",
+      "size_bytes": 581
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/preactjs__preact-4152/eval_script.sh",
+      "sha256": "5c4621fc588cb4fdd02d9b9b48976eacacfc7b9f8a176ee18e3f2d558b705ca3",
+      "size_bytes": 1359
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/preactjs__preact-4152/gold.patch",
+      "sha256": "0356ace9fd3ba5e602b543c468e5a4314f78d912fd3cb51d72168a6967465687",
+      "size_bytes": 525
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/preactjs__preact-4152/problem_statement.md",
+      "sha256": "1f1bf4f4ae2a13e12324e89a3ecd8f768d7234d4fd4c867661507eaabc205f6f",
+      "size_bytes": 1016
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/preactjs__preact-4152/task_record.json",
+      "sha256": "8642ef19398ceb0c59bc4ddcd98c61428f3589c59c0e274361f1da5cea8db350",
+      "size_bytes": 12490
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/preactjs__preact-4152/test.patch",
+      "sha256": "ccc7edec55657d8cb7d61e23d8342ae9c58b6f316777a67dccfa5a4547729296",
+      "size_bytes": 765
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/rubocop__rubocop-13653/eval_script.sh",
+      "sha256": "ca7b6349ab3e2b426a36c93c3232b3579fc86d241128e5353e8cd1ab77eeb2f5",
+      "size_bytes": 2329
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/rubocop__rubocop-13653/gold.patch",
+      "sha256": "b0abe19de5ad6a480ad7b33cf8379d3c5de24000f864d18b24c382d65202850d",
+      "size_bytes": 3477
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/rubocop__rubocop-13653/problem_statement.md",
+      "sha256": "08f3695568363febb3db6b2345642da72dace5aafdddc0b6eaeaac9b4f8ad719",
+      "size_bytes": 974
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/rubocop__rubocop-13653/task_record.json",
+      "sha256": "b5dc26ee1e36632834d4aa1261212c69871cd3c809a8d1e7cb4e69617f90c1d0",
+      "size_bytes": 16275
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/rubocop__rubocop-13653/test.patch",
+      "sha256": "cb38a2aa75125caeeb839a35085bbae63d9b997b7d644d22893e3eb9cfb6d93c",
+      "size_bytes": 1471
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/sharkdp__bat-1892/eval_script.sh",
+      "sha256": "92bc4f31a52edaefaa4990da6e6f760fac3b1be713db55219e5586b4f6e43e1e",
+      "size_bytes": 2594
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/sharkdp__bat-1892/gold.patch",
+      "sha256": "0dcab87a1e788331f83977ab8a1f57002ab6adda336e2a579ce5c1334ff61cca",
+      "size_bytes": 11236
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/sharkdp__bat-1892/problem_statement.md",
+      "sha256": "d25880dcd765b90dc00fa2832bfa872410fba678e06a7a3cc8d71489010d122c",
+      "size_bytes": 505
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/sharkdp__bat-1892/task_record.json",
+      "sha256": "040498605c5563785b86b69634112fc6e9f83fa3f3c7257f3d2f741a112369bd",
+      "size_bytes": 17555
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/sharkdp__bat-1892/test.patch",
+      "sha256": "122442b2c98d7309aa219c1cd0f879b9b1f5bc4a492cf89fdd750402165cbe73",
+      "size_bytes": 1907
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/uutils__coreutils-6377/eval_script.sh",
+      "sha256": "ec26136096eb73c8229a70e33ea83ef7bd171efb6efcffa56553bbd7d38bd8ee",
+      "size_bytes": 5085
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/uutils__coreutils-6377/gold.patch",
+      "sha256": "8f6fc2ae48564b8b1a8dcf9afe94fb827a8cb6dc1ae7bf0e0ffd2f053034cabe",
+      "size_bytes": 6195
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/uutils__coreutils-6377/problem_statement.md",
+      "sha256": "6665620b3685bb37274231f9521a63b08c73992c6b781df5c16f6dd5dd45f2c5",
+      "size_bytes": 135
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/uutils__coreutils-6377/task_record.json",
+      "sha256": "6ef863a041deefb52e6586edfe863917f85d6cf3c005af34e12504b0c2d6c0b9",
+      "size_bytes": 21421
+    },
+    {
+      "path": "archive://research-source/task_materials/runs/20261128T085753Z-93301b9e/cases/uutils__coreutils-6377/test.patch",
+      "sha256": "0b3014c03871fc53d42abcd9b03774fd797d153b646cb21fc46cc59b0d66cb61",
+      "size_bytes": 4589
+    },
+    {
+      "path": "archive://research-source/implementation_pilot/.venv-agent/lib/python3.12/site-packages/minisweagent/models/litellm_textbased_model.py",
+      "sha256": "395bc9bc4a06c18577e73b21c5465f9d22a6d0cc45b006f3d7c9fdaae399e732",
+      "size_bytes": 2114
+    }
+  ],
+  "credential_policy": "Only config file identity recorded; no credential file included or read",
+  "time_scope": "Agent development only, model requests/retries/commands included; container create/export/final evaluation/cleanup excluded; synchronous deadline boundaries documented in unlimited_steps_experiment_setup.md"
+}

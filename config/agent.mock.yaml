@@ -1,0 +1,17 @@
+mode: mock
+provider: ""
+base_url: ""
+api_mode: ""
+model: ""
+api_key_env: "LAB_API_KEY"
+api_key_file: ""
+limits:
+  max_steps: 6
+  command_timeout_seconds: 60
+  total_runtime_seconds: 900
+  max_total_tokens: 8000
+  max_retries: 2
+  retry_backoff_seconds: 1
+agent:
+  max_consecutive_format_errors: 2
+  output_token_limit: 1200
